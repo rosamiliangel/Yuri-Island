@@ -1,0 +1,54 @@
+{
+  "id": "ev_e25f1a6c272a9ecc9d3ee0954138c23b568800fa1681d166ddb7adfba3ec5dec",
+  "subject": {
+    "kind": "text",
+    "sha256": "3e70bca8462244cb7fb9c92b53a49fb46cfaabe2504467876334d843bc095c73",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 100,
+    "offset": 1450,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhuas-html\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 44135,
+    "lines": 100,
+    "more": true,
+    "offset": 1450,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhuas-html\\capture.json",
+    "replaced_sequences": 0,
+    "text": "      \"tag\": \"a\",\n      \"text\": \"Mangas\"\n    },\n    {\n      \"background\": \"#482535\",\n      \"box\": {\n        \"h\": 40,\n        \"w\": 88,\n        \"x\": 449,\n        \"y\": 15\n      },\n      \"class\": \"nav-link active\",\n      \"color\": \"#ee83a9\",\n      \"depth\": 5,\n      \"font\": \"14.4px 700\",\n      \"href\": \"https://yuri-island.com/manhuas.html\",\n      \"tag\": \"a\",\n      \"text\": \"Manhuas\"\n    },\n    {\n      \"box\": {\n        \"h\": 40,\n        \"w\": 91,\n        \"x\": 542,\n        \"y\": 15\n      },\n      \"class\": \"nav-link\",\n      \"color\": \"#d7acbe\",\n      \"depth\": 5,\n      \"font\": \"14.4px 700\",\n      \"href\": \"https://yuri-island.com/manhwas.html\",\n      \"tag\": \"a\",\n      \"text\": \"Manhwas\"\n    },\n    {\n      \"box\": {\n        \"h\": 40,\n        \"w\": 48,\n        \"x\": 638,\n        \"y\": 15\n      },\n      \"class\": \"nav-link\",\n      \"color\": \"#d7acbe\",\n      \"depth\": 5,\n      \"font\": \"14.4px 700\",\n      \"href\": \"https://yuri-island.com/oel.html\",\n      \"tag\": \"a\",\n      \"text\": \"Oel\"\n    },\n    {\n      \"box\": {\n        \"h\": 40,\n        \"w\": 88,\n        \"x\": 691,\n        \"y\": 15\n      },\n      \"class\": \"nav-link\",\n      \"color\": \"#d7acbe\",\n      \"depth\": 5,\n      \"font\": \"14.4px 700\",\n      \"href\": \"https://yuri-island.com/ricolinos.html\",\n      \"tag\": \"a\",\n      \"text\": \"Ricolinos\"\n    },\n    {\n      \"box\": {\n        \"h\": 40,\n        \"w\": 89,\n        \"x\": 783,\n        \"y\": 15\n      },\n      \"class\": \"nav-link\",\n      \"color\": \"#d7acbe\",\n      \"depth\": 5,\n      \"font\": \"14.4px 700\",\n      \"href\": \"https://yuri-island.com/favoritos.html\",\n      \"tag\": \"a\",\n      \"text\": \"Favoritos\"\n    },\n    {\n      \"box\": {\n        \"h\": 40,\n        \"w\": 58,\n        \"x\": 877,\n        \"y\": 15\n      },\n      \"class\": \"nav-link\",\n      \"color\": \"#d7acbe\",\n      \"depth\": 5,\n      \"font\": \"14.4px 700\",\n      \"href\": \"https://yuri-island.com/staff.html\",\n      \"tag\": \"a\",\n      \"text\": \"Staff\"\n    },\n    {\n      \"box\": {\n        \"h\": 40,\n        \"w\": 172,\n        \"x\": 299,\n        \"y\": 60\n",
+    "total_lines": 2192
+  },
+  "summary": "capture.json: lines 1451–1550 of 2192 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 100,
+    "total": 2192,
+    "next_offset": 1550
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhuas-html\\capture.json"
+    }
+  ],
+  "links": []
+}

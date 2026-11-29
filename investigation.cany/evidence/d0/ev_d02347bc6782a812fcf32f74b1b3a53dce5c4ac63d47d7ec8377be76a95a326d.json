@@ -1,0 +1,54 @@
+{
+  "id": "ev_d02347bc6782a812fcf32f74b1b3a53dce5c4ac63d47d7ec8377be76a95a326d",
+  "subject": {
+    "kind": "text",
+    "sha256": "fc2ed2818ce77ac4a3650173e5c0ad893b3483f980464e9bc1ee618f925dbd5c",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 130,
+    "offset": 1320,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\manhwas-html\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 31656,
+    "lines": 130,
+    "more": true,
+    "offset": 1320,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\manhwas-html\\capture.json",
+    "replaced_sequences": 0,
+    "text": "      \"color\": \"#fff0f5\",\n      \"depth\": 5,\n      \"font\": \"48px 600\",\n      \"id\": \"page-title\",\n      \"tag\": \"h1\",\n      \"text\": \"Manhwas\"\n    },\n    {\n      \"box\": {\n        \"h\": 50,\n        \"w\": 530,\n        \"x\": 144,\n        \"y\": 410\n      },\n      \"color\": \"#d7acbe\",\n      \"depth\": 5,\n      \"font\": \"16px 400\",\n      \"tag\": \"p\",\n      \"text\": \"Mangas, Manhuas, Manhwas, Oel y Ricolinos en un solo lugar: un rincón para tu próxima lectura.\"\n    },\n    {\n      \"alt\": \"Ilustración floral original\",\n      \"box\": {\n        \"h\": 360,\n        \"w\": 360,\n        \"x\": 922,\n        \"y\": 205\n      },\n      \"class\": \"intro-art\",\n      \"color\": \"#fff0f5\",\n      \"depth\": 4,\n      \"font\": \"16px 400\",\n      \"src\": \"http://127.0.0.1:62421/covers/hero.svg\",\n      \"tag\": \"img\"\n    },\n    {\n      \"box\": {\n        \"h\": 588,\n        \"w\": 1212,\n        \"x\": 107,\n        \"y\": 622\n      },\n      \"class\": \"library\",\n      \"color\": \"#fff0f5\",\n      \"depth\": 3,\n      \"font\": \"16px 400\",\n      \"id\": \"favoritos\",\n      \"role\": \"region\",\n      \"tag\": \"div\",\n      \"text\": \"⌕ Filtrar por estado Todos los estados En emisión Finalizada Pausada Ordenar obras Más recientes Título A–Z Más capítulos Biblioteca (1) Manhwa Manhwa En emisión ♡ All's Nice! Yuri · Drama 16 capítulo\"\n    },\n    {\n      \"box\": {\n        \"h\": 24,\n        \"w\": 719,\n        \"x\": 144,\n        \"y\": 633\n      },\n      \"color\": \"#fff0f5\",\n      \"depth\": 6,\n      \"font\": \"14.4px 400\",\n      \"id\": \"search\",\n      \"name\": \"\",\n      \"placeholder\": \"Busca por título, autora o género…\",\n      \"tag\": \"input\",\n      \"type\": \"search\"\n    },\n    {\n      \"background\": \"#321b27\",\n      \"box\": {\n        \"h\": 20,\n        \"w\": 184,\n        \"x\": 904,\n        \"y\": 635\n      },\n      \"color\": \"#fff0f5\",\n      \"depth\": 6,\n      \"font\": \"14.4px 400\",\n      \"id\": \"status\",\n      \"name\": \"\",\n      \"placeholder\": \"\",\n      \"tag\": \"select\",\n      \"text\": \"Todos los estados En emisión Finalizada Pausada\",\n      \"type\": \"select-one\"\n    },\n    {\n      \"background\": \"#321b27\",\n      \"box\": {\n        \"h\": 20,\n        \"w\": 184,\n        \"x\": 1124,\n        \"y\": 635\n      },\n      \"color\": \"#fff0f5\",\n      \"depth\": 6,\n      \"font\": \"14.4px 400\",\n      \"id\": \"sort\",\n      \"name\": \"\",\n      \"placeholder\": \"\",\n      \"tag\": \"select\",\n      \"text\": \"Más recientes Título A–Z Más capítulos\",\n      \"type\": \"select-one\"\n    },\n    {\n      \"box\": {\n        \"h\": 36,\n        \"w\": 125,\n        \"x\": 107,\n        \"y\": 692\n      },\n      \"color\": \"#fff0f5\",\n      \"depth\": 5,\n      \"font\": \"23px 600\",\n      \"id\": \"library-heading\",\n      \"tag\": \"h2\",\n      \"text\": \"Biblioteca (1)\"\n    },\n    {\n      \"background\": \"#321b27\",\n      \"box\": {\n        \"h\": 468,\n        \"w\": 226,\n        \"x\": 107,\n        \"y\": 742\n      },\n      \"class\": \"card\",\n      \"color\": \"#fff0f5\",\n      \"depth\": 5,\n      \"display\": \"block\",\n      \"font\": \"16px 400\",\n",
+    "total_lines": 1604
+  },
+  "summary": "capture.json: lines 1321–1450 of 1604 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 130,
+    "total": 1604,
+    "next_offset": 1450
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\manhwas-html\\capture.json"
+    }
+  ],
+  "links": []
+}

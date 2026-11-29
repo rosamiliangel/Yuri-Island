@@ -1,0 +1,54 @@
+{
+  "id": "ev_e65466c8e993b97921de8ea21ab63690bc117f079361658e4fcb08675b70b426",
+  "subject": {
+    "kind": "script",
+    "sha256": "50721b446816c0eb87be4b4c487636cce91b83af745839c9da8102f4b440a0be",
+    "name": "app.js"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 5,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\app.js"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 14721,
+    "lines": 5,
+    "more": true,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\app.js",
+    "replaced_sequences": 0,
+    "text": "const books = [\n  { id: 'lemon-pie-night', title: 'Lemon Pie Night', type: 'Manga', status: 'En emisión', genre: 'Yuri · Drama', chapters: 5, visits: 45, author: 'Yuri Island', cover: 'covers/lemon-pie-night.jpg', description: 'Una historia de romance y decisiones bajo las luces de una noche especial.', added: 7 },\n  { id: 'programmed-love', title: 'Progammed To Love you', type: 'Manhua', status: 'En emisión', genre: \"Sci-Fi · Romance Girls' Love\", chapters: 4, visits: 21, author: 'Yuri Island', cover: 'covers/cover-peach.svg', description: 'Entre líneas de código y sentimientos, una nueva forma de amor comienza a aparecer.', added: 6 },\n  { id: 'falling-asleep', title: 'Falling Asleep Together', type: 'Manhua', status: 'En emisión', genre: 'Yuri · Drama', chapters: 4, visits: 47, author: 'Yuri Island', cover: 'covers/cover-lilac.svg', description: 'Una historia tranquila sobre la cercanía, el descanso y los sentimientos compartidos.', added: 5 },\n  { id: 'forbidden-girl', title: 'With That Forbidden Girl In A Forbidden Place', type: 'Manga', status: 'Finalizada', genre: 'Yuri · Drama', chapters: 4, visits: 49, author: 'Yuri Island', cover: 'covers/with-that-forbidden-girl.jpg', description: 'Dos chicas se encuentran en un lugar donde cada instante puede cambiarlo todo.', added: 4 },\n",
+    "total_lines": 286
+  },
+  "summary": "app.js: lines 1–5 of 286 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 5,
+    "total": 286,
+    "next_offset": 5
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\app.js"
+    }
+  ],
+  "links": []
+}

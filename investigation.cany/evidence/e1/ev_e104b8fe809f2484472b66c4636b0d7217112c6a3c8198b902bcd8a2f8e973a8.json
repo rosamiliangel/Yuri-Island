@@ -1,0 +1,54 @@
+{
+  "id": "ev_e104b8fe809f2484472b66c4636b0d7217112c6a3c8198b902bcd8a2f8e973a8",
+  "subject": {
+    "kind": "text",
+    "sha256": "83c6ef42be9b90ec6b350e345b6ee79da72671598447d363c5af3325e5c1fc86",
+    "name": "styles.css"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 25,
+    "offset": 65,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\styles.css"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 22974,
+    "lines": 25,
+    "more": true,
+    "offset": 65,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\styles.css",
+    "replaced_sequences": 0,
+    "text": ".toolbar .search-field { flex: 1 1 220px; }\n.toolbar .select-wrap { flex: 0 1 210px; }\n.search-field, .select-wrap { display: flex; min-width: 0; min-height: 46px; align-items: center; gap: 9px; padding: 0 14px; border: 1px solid rgba(255, 240, 245, .13); border-radius: var(--radius-small); color: var(--muted); background: var(--surface); }\n.search-field:focus-within, .select-wrap:focus-within { border-color: var(--pink); box-shadow: 0 0 0 3px rgba(238, 131, 169, .12); }\n.search-field > span { font-size: 24px; line-height: 1; }\n.search-field input { width: 100%; min-width: 0; border: 0; outline: 0; color: var(--text); background: transparent; font-size: 14.4px; }\n.search-field input::placeholder { color: #d7acbe; opacity: .8; }\n.select-wrap { padding-right: 10px; }\n.select-wrap select { width: 100%; min-width: 0; border: 0; outline: 0; color: var(--text); background: var(--surface); font-size: 14.4px; cursor: pointer; }\n.select-wrap option { color: var(--text); background: var(--surface); }\n.section-line { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; margin: 0 0 14px; }\n.section-line h2 { margin: 0; font-size: 23px; font-weight: 600; }\n.section-line h2 span, #category-label { color: var(--muted); font-family: \"DM Sans\", system-ui, sans-serif; font-size: 14.4px; font-weight: 400; }\n#category-label { text-align: right; }\n.grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; align-items: stretch; }\nbody[data-page=\"mangas\"] .grid { max-width: 466px; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-inline: auto; }\nbody[data-page=\"manhuas\"] .grid { max-width: 946px; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-inline: auto; }\nbody[data-page=\"manhwas\"] .grid { max-width: 226px; grid-template-columns: minmax(0, 1fr); margin-inline: auto; }\n.card { min-width: 0; overflow: hidden; border: 1px solid rgba(255, 240, 245, .08); border-radius: var(--radius-card); background: var(--surface); transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease; }\n.card:hover { transform: translateY(-3px); border-color: rgba(238, 131, 169, .45); box-shadow: 0 12px 28px rgba(0, 0, 0, .2); }\n.cover-hit { display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: pointer; text-align: left; }\n.cover { position: relative; width: 100%; aspect-ratio: .69; overflow: hidden; background: var(--surface-raised); }\n.cover img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s ease; }\n.card:hover .cover img { transform: scale(1.035); }\n.cover-type { position: absolute; top: 10px; left: 10px; padding: 4px 9px; border: 1px solid rgba(255, 240, 245, .19); border-radius: var(--radius-pill); color: var(--text); background: rgba(33, 16, 25, .75); font-size: 12px; }\n",
+    "total_lines": 299
+  },
+  "summary": "styles.css: lines 66–90 of 299 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 25,
+    "total": 299,
+    "next_offset": 90
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\styles.css"
+    }
+  ],
+  "links": []
+}

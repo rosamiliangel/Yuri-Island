@@ -1,0 +1,53 @@
+{
+  "id": "ev_284e46111ca8ee0e096ffc7dbeafa84b18a5e2025e599ddfc468b7130a76c04c",
+  "subject": {
+    "kind": "text",
+    "sha256": "2929896cebd8620e6f5be0b19242bce0183d0f1eba9450a11f167304f1a8c3b7",
+    "name": "README.md"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 100,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\mangas-html\\README.md"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 3408,
+    "lines": 91,
+    "more": false,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\mangas-html\\README.md",
+    "replaced_sequences": 0,
+    "text": "# Capture of http://127.0.0.1:58494/mangas.html\n\n- Title: Mangas · Yuri Island\n- Description: Explora historias ilustradas por capítulos.\n- Page size at the first width: 1425×1524 CSS px\n\n## Files\n\n- `screenshot-1440.png` — 1440×1524 px screenshot\n- `screenshot-768.png` — 768×1586 px screenshot\n- `screenshot-390.png` — 390×1700 px screenshot\n- `capture.json` — design tokens, breakpoints, the layout at each width (`layouts`), layout outline (positions in CSS px), headings, links, forms, assets and visible text\n\n## Design at a glance\n\n- Fonts: `\"DM Sans\", system-ui, sans-serif`, `\"Playfair Display\", Georgia, serif`\n- Text sizes: `14.4px`, `16px`, `12.48px`, `12.16px`, `12px`, `20px`, `11.68px`, `21.6px`\n- Text colours: `#d7acbe`, `#fff0f5`, `#ee83a9`, `#ff85d0`, `#ffffff`, `#e4c9e3`\n- Backgrounds: `#321b27`, `#211019`, `#482535`, `#211019bf`, `#321b27f0`, `#ee83a91f`\n- Corner radii: `30px`, `50%`, `9px`, `15px`, `22px`\n- Spacing (padding, gaps, margins): `6px`, `10px`, `9px`, `12px`, `14px`, `1px`, `8px`, `24px`, `28px`, `2px`\n- Content widths: `1260px`, `760px`, `530px`, `466px`\n- Font files: 1\n\n## Breakpoints\n\nIts CSS switches layout at: max-width 530px, max-width 600px, max-width 700px, max-width 760px, min-width 761px, max-width 1050px\n\n## Layout at each width\n\n### 1440 px (no sideways scroll)\n\nHeadings 48/23/0 px, text 16 px.\n\n- header: padding 0 0 0 0, column 1260 px at x 83, background #321b27f0\n- nav: padding 0 0 0 0, gap 5\n- main \"Mangas\": padding 30 24 90 24, 3 per row, column 1260 px at x 83\n- section \"Mangas\": padding 28 36 28 36, gap 28, column 760 px at x 144, background #322040cf\n- section \"Biblioteca (2)\": padding 0 0 0 0, 3 per row, column 466 px at x 480\n- article: padding 0 0 0 0, background #321b27\n- article: padding 0 0 0 0, background #321b27\n- footer: padding 35 20 35 20, background #321b27\n\n### 768 px (no sideways scroll)\n\nHeadings 32/23/0 px, text 16 px.\n\n- header: padding 0 0 0 0, 2 per row, column 1260 px at x 0, background #321b27f0\n- nav: padding 0 0 0 0, gap 5, 2 per row\n- main \"Mangas\": padding 30 24 90 24, 3 per row, column 1260 px at x 0\n- section \"Mangas\": padding 28 36 28 36, gap 28, column 760 px at x 61, background #322040cf\n- section \"Biblioteca (2)\": padding 0 0 0 0, 3 per row, column 511 px at x 121\n- article: padding 0 0 0 0, background #321b27\n- article: padding 0 0 0 0, background #321b27\n- footer: padding 35 20 35 20, background #321b27\n\n### 390 px (no sideways scroll)\n\nHeadings 32/22/0 px, text 14 px.\n\n- header: padding 0 0 0 0, 3 per row, column 1260 px at x 0, background #321b27f0\n- nav: padding 0 0 0 0, gap 3, 3 per row\n- main \"Mangas\": padding 18 14 70 14, 2 per row, column 1260 px at x 0\n- section \"Mangas\": padding 24 20 24 20, gap 28, column 760 px at x 56, background #322040cf\n- section \"Biblioteca (2)\": padding 0 0 0 0, 2 per row, column 511 px at x 14\n- article: padding 0 0 0 0, background #321b27\n- article: padding 0 0 0 0, background #321b27\n- footer: padding 35 20 35 20, 2 per row, background #321b27\n\n## Page health\n\nIt loaded without script errors or failed requests.\n\n## Accessibility\n\nLanguage: es. Controls without a name: 0. Pictures without alt text: 0.\n\n## Headings\n\n- Mangas\n  - Biblioteca (2)\n    - Aún no hay historias aquí\n  - Comentarios\n  - Staff\n    - Objetivo del staff\n    - Miembros\n  - Acerca de Yuri Island\n  - Contacto\n  - \n    - Capítulos\n  - Entra a tu cuenta\n",
+    "total_lines": 91
+  },
+  "summary": "README.md: lines 1–91 of 91 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 91,
+    "total": 91
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\mangas-html\\README.md"
+    }
+  ],
+  "links": []
+}

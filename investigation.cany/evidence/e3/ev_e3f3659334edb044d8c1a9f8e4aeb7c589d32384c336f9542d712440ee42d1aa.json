@@ -1,0 +1,871 @@
+{
+  "id": "ev_e3f3659334edb044d8c1a9f8e4aeb7c589d32384c336f9542d712440ee42d1aa",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:54078/mangas.html"
+  },
+  "operation": "web_page_show",
+  "params": {
+    "endpoint": "http://127.0.0.1:54079",
+    "sensitive_value_declarations": 0
+  },
+  "result": {
+    "accessibility": {
+      "nodes": [
+        {
+          "name": "Mangas · Yuri Island",
+          "role": "RootWebArea"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "",
+          "role": "banner"
+        },
+        {
+          "name": "",
+          "role": "main"
+        },
+        {
+          "name": "",
+          "role": "contentinfo"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "",
+          "role": "status"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Yuri Island, inicio",
+          "role": "link"
+        },
+        {
+          "name": "Secciones",
+          "role": "navigation"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "Mangas",
+          "role": "region"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "",
+          "role": "LabelText"
+        },
+        {
+          "name": "",
+          "role": "LabelText"
+        },
+        {
+          "name": "",
+          "role": "LabelText"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "",
+          "role": "paragraph"
+        },
+        {
+          "name": "",
+          "role": "paragraph"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Discord ↗",
+          "role": "link"
+        },
+        {
+          "name": "Facebook ↗",
+          "role": "link"
+        },
+        {
+          "name": "Logo de Yuri Island",
+          "role": "image"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Yuri Island",
+          "role": "StaticText"
+        },
+        {
+          "name": "Inicio",
+          "role": "link"
+        },
+        {
+          "name": "Mangas",
+          "role": "link"
+        },
+        {
+          "name": "Manhuas",
+          "role": "link"
+        },
+        {
+          "name": "Manhwas",
+          "role": "link"
+        },
+        {
+          "name": "Oel",
+          "role": "link"
+        },
+        {
+          "name": "Ricolinos",
+          "role": "link"
+        },
+        {
+          "name": "Favoritos",
+          "role": "link"
+        },
+        {
+          "name": "Staff",
+          "role": "link"
+        },
+        {
+          "name": "Acerca de Yuri Island",
+          "role": "link"
+        },
+        {
+          "name": "Contacto",
+          "role": "link"
+        },
+        {
+          "name": "Comunidad",
+          "role": "link"
+        },
+        {
+          "name": "Entrar o crear una cuenta",
+          "role": "button"
+        },
+        {
+          "name": "Cambiar tema",
+          "role": "button"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "Yuri Island: historias para disfrutar",
+          "role": "image"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Buscar obras",
+          "role": "searchbox"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Filtrar por estado",
+          "role": "StaticText"
+        },
+        {
+          "name": "Filtrar por estado",
+          "role": "combobox"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Ordenar obras",
+          "role": "StaticText"
+        },
+        {
+          "name": "Ordenar obras",
+          "role": "combobox"
+        },
+        {
+          "name": "Biblioteca (2)",
+          "role": "heading"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "",
+          "role": "article"
+        },
+        {
+          "name": "",
+          "role": "article"
+        },
+        {
+          "name": "Todos los derechos reservados a Yuri Island",
+          "role": "StaticText"
+        },
+        {
+          "name": "Visitas a la web: 1437",
+          "role": "StaticText"
+        },
+        {
+          "name": "Una visita por navegador al día. Las visitas por obra aparecen en sus fichas.",
+          "role": "StaticText"
+        },
+        {
+          "name": "Discord ↗",
+          "role": "StaticText"
+        },
+        {
+          "name": "Facebook ↗",
+          "role": "StaticText"
+        },
+        {
+          "name": "Yuri Island",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Inicio",
+          "role": "StaticText"
+        },
+        {
+          "name": "Mangas",
+          "role": "StaticText"
+        },
+        {
+          "name": "Manhuas",
+          "role": "StaticText"
+        },
+        {
+          "name": "Manhwas",
+          "role": "StaticText"
+        },
+        {
+          "name": "Oel",
+          "role": "StaticText"
+        },
+        {
+          "name": "Ricolinos",
+          "role": "StaticText"
+        },
+        {
+          "name": "Favoritos",
+          "role": "StaticText"
+        },
+        {
+          "name": "Staff",
+          "role": "StaticText"
+        },
+        {
+          "name": "Acerca de Yuri Island",
+          "role": "StaticText"
+        },
+        {
+          "name": "Contacto",
+          "role": "StaticText"
+        },
+        {
+          "name": "Comunidad",
+          "role": "StaticText"
+        },
+        {
+          "name": "Entrar",
+          "role": "StaticText"
+        },
+        {
+          "name": "☼",
+          "role": "StaticText"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "Mangas",
+          "role": "heading"
+        },
+        {
+          "name": "",
+          "role": "paragraph"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "Filtrar por estado",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "",
+          "role": "MenuListPopup"
+        },
+        {
+          "name": "Ordenar obras",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "",
+          "role": "MenuListPopup"
+        },
+        {
+          "name": "Biblioteca ",
+          "role": "StaticText"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "Manga",
+          "role": "StaticText"
+        },
+        {
+          "name": "Abrir Lemon Pie Night",
+          "role": "button"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "En emisión",
+          "role": "StaticText"
+        },
+        {
+          "name": "Guardar Lemon Pie Night en favoritos",
+          "role": "button"
+        },
+        {
+          "name": "Lemon Pie Night",
+          "role": "button"
+        },
+        {
+          "name": "",
+          "role": "paragraph"
+        },
+        {
+          "name": "5 capítulos · 45 visitas",
+          "role": "StaticText"
+        },
+        {
+          "name": "Abrir With That Forbidden Girl In A Forbidden Place",
+          "role": "button"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Finalizada",
+          "role": "StaticText"
+        },
+        {
+          "name": "Guardar With That Forbidden Girl In A Forbidden Place en favoritos",
+          "role": "button"
+        },
+        {
+          "name": "With That Forbidden Girl In A Forbidden Place",
+          "role": "button"
+        },
+        {
+          "name": "",
+          "role": "paragraph"
+        },
+        {
+          "name": "4 capítulos · 49 visitas",
+          "role": "StaticText"
+        },
+        {
+          "name": "Todos los derechos reservados a Yuri Island",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Visitas a la web: 1437",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Una visita por navegador al día. Las visitas por obra aparecen en sus fichas.",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Discord ↗",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Facebook ↗",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Inicio",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Mangas",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Manhuas",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Manhwas",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Oel",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Ricolinos",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Favoritos",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Staff",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Acerca de Yuri Island",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Contacto",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Comunidad",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Entrar",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "☼",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "✿ BIBLIOTECA ILUSTRADA",
+          "role": "StaticText"
+        },
+        {
+          "name": "Mangas",
+          "role": "StaticText"
+        },
+        {
+          "name": "Mangas, Manhuas, Manhwas, Oel y Ricolinos en un solo lugar: un rincón para tu próxima lectura.",
+          "role": "StaticText"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Todos los estados",
+          "role": "option"
+        },
+        {
+          "name": "En emisión",
+          "role": "option"
+        },
+        {
+          "name": "Finalizada",
+          "role": "option"
+        },
+        {
+          "name": "Pausada",
+          "role": "option"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Más recientes",
+          "role": "option"
+        },
+        {
+          "name": "Título A–Z",
+          "role": "option"
+        },
+        {
+          "name": "Más capítulos",
+          "role": "option"
+        },
+        {
+          "name": "Biblioteca ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "(2)",
+          "role": "StaticText"
+        },
+        {
+          "name": "Manga",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "En emisión",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "♡",
+          "role": "StaticText"
+        },
+        {
+          "name": "Lemon Pie Night",
+          "role": "StaticText"
+        },
+        {
+          "name": "Yuri · Drama",
+          "role": "StaticText"
+        },
+        {
+          "name": "5 capítulos · 45 visitas",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "Finalizada",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "♡",
+          "role": "StaticText"
+        },
+        {
+          "name": "With That Forbidden Girl In A Forbidden Place",
+          "role": "StaticText"
+        },
+        {
+          "name": "Yuri · Drama",
+          "role": "StaticText"
+        },
+        {
+          "name": "4 capítulos · 49 visitas",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "✿ BIBLIOTECA ILUSTRADA",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Mangas",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Mangas, Manhuas, Manhwas, Oel y Ricolinos ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "en un solo lugar: un rincón para tu próxima ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "lectura.",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "(2)",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Portada ilustrada de Lemon Pie Night",
+          "role": "image"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Manga",
+          "role": "StaticText"
+        },
+        {
+          "name": "♡",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Lemon Pie Night",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Yuri · Drama",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Portada ilustrada de With That Forbidden Girl In A Forbidden Place",
+          "role": "image"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Manga",
+          "role": "StaticText"
+        },
+        {
+          "name": "♡",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "With That ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Forbidden Girl In ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "A Forbidden Place",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Yuri · Drama",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Manga",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Manga",
+          "role": "InlineTextBox"
+        }
+      ]
+    },
+    "console": {
+      "count": 0,
+      "entries": [],
+      "has_text": true
+    },
+    "dom": {
+      "attribute_names": [
+        "alt",
+        "aria-current",
+        "aria-hidden",
+        "aria-label",
+        "aria-labelledby",
+        "aria-live",
+        "aria-pressed",
+        "charset",
+        "class",
+        "content",
+        "crossorigin",
+        "data-book-id",
+        "data-favorite-id",
+        "data-favorites-link",
+        "data-open-book",
+        "data-page",
+        "data-page-link",
+        "height",
+        "hidden",
+        "href",
+        "id",
+        "lang",
+        "loading",
+        "name",
+        "placeholder",
+        "rel",
+        "role",
+        "src",
+        "target",
+        "title",
+        "type",
+        "value",
+        "width"
+      ],
+      "elements_by_name": {
+        "a": 15,
+        "article": 6,
+        "body": 1,
+        "button": 10,
+        "dialog": 1,
+        "div": 15,
+        "footer": 1,
+        "h1": 1,
+        "h2": 6,
+        "h3": 3,
+        "head": 1,
+        "header": 1,
+        "html": 1,
+        "img": 4,
+        "input": 1,
+        "label": 3,
+        "li": 3,
+        "link": 5,
+        "main": 1,
+        "meta": 4,
+        "nav": 1,
+        "option": 7,
+        "p": 11,
+        "script": 1,
+        "section": 2,
+        "select": 2,
+        "small": 3,
+        "span": 15,
+        "title": 1,
+        "ul": 1
+      },
+      "text_nodes": 71,
+      "total_nodes": 200,
+      "truncated": false
+    },
+    "dropped_events": 0,
+    "frame_origins": [
+      "http://127.0.0.1:54078"
+    ],
+    "network": {
+      "request_count": 0,
+      "requests": []
+    },
+    "origin": "http://127.0.0.1:54078/mangas.html",
+    "resources": [
+      {
+        "mime_type": "font/woff2",
+        "type": "Font",
+        "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2"
+      },
+      {
+        "mime_type": "font/woff2",
+        "type": "Font",
+        "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgA.woff2"
+      },
+      {
+        "mime_type": "image/jpeg",
+        "type": "Image",
+        "url": "http://127.0.0.1:54078/covers/with-that-forbidden-girl.jpg"
+      },
+      {
+        "mime_type": "image/png",
+        "type": "Image",
+        "url": "http://127.0.0.1:54078/covers/yuri-island-logo.png"
+      },
+      {
+        "mime_type": "image/jpeg",
+        "type": "Image",
+        "url": "http://127.0.0.1:54078/covers/lemon-pie-night.jpg"
+      }
+    ],
+    "scripts": [
+      {
+        "length": 14662,
+        "source_map_url": null,
+        "url": "http://127.0.0.1:54078/app.js"
+      }
+    ],
+    "scripts_truncated": false,
+    "secret_redactions": 0,
+    "storage_keys": {
+      "areas": [],
+      "note": "key names only; values are never read"
+    },
+    "watch_ms": 100,
+    "websockets": null
+  },
+  "summary": "Inspected http://127.0.0.1:54078/mangas.html: 1 script(s), 0 request outline(s), 1 frame origin(s).",
+  "confidence": "observed",
+  "authority": "earlier-record",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "passive_snapshot",
+      "message": "A passive observation of one moment in a live page; it shows what happened during the window, not everything the page can do."
+    },
+    {
+      "code": "values_not_kept",
+      "message": "Cookies, authorization headers and storage values are never kept; JSON bodies are reduced to outlines and declared secrets are redacted."
+    }
+  ],
+  "coverage": {
+    "status": "partial"
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:54078/mangas.html"
+    }
+  ],
+  "links": []
+}

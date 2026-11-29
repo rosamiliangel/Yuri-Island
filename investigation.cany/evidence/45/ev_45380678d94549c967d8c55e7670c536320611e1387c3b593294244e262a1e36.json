@@ -1,0 +1,97 @@
+{
+  "id": "ev_45380678d94549c967d8c55e7670c536320611e1387c3b593294244e262a1e36",
+  "subject": {
+    "kind": "website",
+    "name": "https://yuri-island.com/"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "https://yuri-island.com/",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Edg/158.0.4370.45",
+    "facts": {
+      "elements": 302,
+      "forms": 3,
+      "height": 2821,
+      "images": 10,
+      "lang": "es",
+      "links": 21,
+      "ready": "complete",
+      "title": "Inicio · Yuri Island",
+      "url": "https://yuri-island.com/",
+      "width": 1425
+    },
+    "health": {
+      "errors": [],
+      "failed_requests": [
+        {
+          "status": 500,
+          "type": "Image",
+          "url": "https://yuri-island.com/api/media/d3582460-9be4-45a5-8352-bc82321ccf26"
+        },
+        {
+          "status": 500,
+          "type": "Image",
+          "url": "https://yuri-island.com/api/media/b247802f-c0dc-4e55-a43a-62d048cf6aca"
+        },
+        {
+          "status": 500,
+          "type": "Image",
+          "url": "https://yuri-island.com/api/media/cf31187b-3e3e-4b6b-86b7-142fc3ef3ac8"
+        },
+        {
+          "status": 500,
+          "type": "Image",
+          "url": "https://yuri-island.com/api/media/000810ef-8a5c-48f9-a5de-e2ff7981da8b"
+        },
+        {
+          "status": 500,
+          "type": "Image",
+          "url": "https://yuri-island.com/api/media/4b42ca40-600f-4692-a15d-bdfdcb418426"
+        },
+        {
+          "status": 500,
+          "type": "Image",
+          "url": "https://yuri-island.com/api/media/e9d50285-3cd7-4bc7-b9f4-57d7f3836aea"
+        },
+        {
+          "status": 500,
+          "type": "Image",
+          "url": "https://yuri-island.com/api/media/1d6cb86f-9f42-4649-b437-5930ab04720d"
+        }
+      ]
+    },
+    "title": "Inicio · Yuri Island",
+    "url": "https://yuri-island.com/"
+  },
+  "summary": "Opened https://yuri-island.com/: \"Inicio · Yuri Island\". While loading: 0 error(s), 7 failed request(s).",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "private_profile",
+      "message": "A fresh private browser: pages behind a login show their signed-out state."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://yuri-island.com/"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ev_d18b0c21dcc761490933387c373d2227e805f8e2308144199aed777ff43e4f43",
+  "subject": {
+    "kind": "text",
+    "sha256": "fe930e8b514fcf1d273351682a47b5b9c91ae59c8738c21892567e736aa872b0",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 40,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 66122,
+    "lines": 40,
+    "more": true,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\capture.json",
+    "replaced_sequences": 0,
+    "text": "{\n  \"a11y\": {\n    \"images_without_alt\": 0,\n    \"landmarks\": {\n      \"banner\": 1,\n      \"contentinfo\": 1,\n      \"main\": 1,\n      \"navigation\": 1\n    },\n    \"lang\": \"es\",\n    \"unnamed_controls\": 0,\n    \"unnamed_examples\": []\n  },\n  \"assets\": {\n    \"background_images\": [],\n    \"fonts\": [\n      \"https://fonts.googleapis.com/css2\"\n    ],\n    \"images\": [\n      {\n        \"alt\": \"\",\n        \"h\": 500,\n        \"src\": \"https://yuri-island.com/yuri-island-logo.png\",\n        \"w\": 500\n      },\n      {\n        \"alt\": \"\",\n        \"h\": 500,\n        \"src\": \"https://yuri-island.com/yuri-island-logo.png\",\n        \"w\": 500\n      },\n      {\n        \"alt\": \"Yuri Island: disfruta de las delicias del yuri\",\n        \"h\": 500,\n        \"src\": \"https://yuri-island.com/yuri-island-logo.png\",\n        \"w\": 500\n      },\n      {\n        \"alt\": \"Portada de Lemon Pie Night\",\n        \"h\": 0,\n",
+    "total_lines": 3204
+  },
+  "summary": "capture.json: lines 1–40 of 3204 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 40,
+    "total": 3204,
+    "next_offset": 40
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\capture.json"
+    }
+  ],
+  "links": []
+}

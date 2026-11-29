@@ -1,0 +1,61 @@
+{
+  "id": "ev_5383dc2958d8368a854badf0ea389485c15d6352ffeb3b85d28dab84cd499048",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:60314/"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "http://127.0.0.1:60314/",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Edg/158.0.4370.45",
+    "facts": {
+      "elements": 253,
+      "forms": 0,
+      "height": 2795,
+      "images": 10,
+      "lang": "es",
+      "links": 23,
+      "ready": "complete",
+      "title": "Inicio · Yuri Island",
+      "url": "http://127.0.0.1:60314/",
+      "width": 1425
+    },
+    "health": {
+      "errors": [],
+      "failed_requests": []
+    },
+    "title": "Inicio · Yuri Island",
+    "url": "http://127.0.0.1:60314/"
+  },
+  "summary": "Opened http://127.0.0.1:60314/: \"Inicio · Yuri Island\".",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "private_profile",
+      "message": "A fresh private browser: pages behind a login show their signed-out state."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:60314/"
+    }
+  ],
+  "links": []
+}

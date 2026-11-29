@@ -1,0 +1,512 @@
+{
+  "id": "ev_22283f4020736e41470c73f5157ef32ee289552d0b3565240bed95a65dc3991a",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:62615/mangas.html"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": false,
+    "visitor_view": false,
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 0,
+      "headings": 12,
+      "images": 5,
+      "links": 13,
+      "outline": 58
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 13,
+          "value": "#321b27"
+        },
+        {
+          "count": 2,
+          "value": "#211019"
+        },
+        {
+          "count": 2,
+          "value": "#482535"
+        },
+        {
+          "count": 2,
+          "value": "#211019bf"
+        },
+        {
+          "count": 1,
+          "value": "#321b27f0"
+        },
+        {
+          "count": 1,
+          "value": "#ee83a91f"
+        },
+        {
+          "count": 1,
+          "value": "#322040cf"
+        }
+      ],
+      "css_variables": {
+        "--blue": "#5865f2",
+        "--bright": "#ff85d0",
+        "--lilac": "#e4c9e3",
+        "--muted": "#d7acbe",
+        "--overlay": "#321b27f0",
+        "--page": "#211019",
+        "--pink": "#ee83a9",
+        "--purple": "#322040cf",
+        "--radius-card": "15px",
+        "--radius-large": "22px",
+        "--radius-medium": "12px",
+        "--radius-pill": "30px",
+        "--radius-small": "9px",
+        "--surface": "#321b27",
+        "--surface-raised": "#482535",
+        "--text": "#fff0f5"
+      },
+      "font_faces": [
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "700"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 12,
+          "value": "14.4px"
+        },
+        {
+          "count": 9,
+          "value": "16px"
+        },
+        {
+          "count": 8,
+          "value": "14px"
+        },
+        {
+          "count": 4,
+          "value": "20.8px"
+        },
+        {
+          "count": 3,
+          "value": "12.48px"
+        },
+        {
+          "count": 3,
+          "value": "12.16px"
+        },
+        {
+          "count": 2,
+          "value": "12px"
+        },
+        {
+          "count": 2,
+          "value": "20px"
+        },
+        {
+          "count": 2,
+          "value": "11.68px"
+        },
+        {
+          "count": 1,
+          "value": "21.6px"
+        },
+        {
+          "count": 1,
+          "value": "21px"
+        },
+        {
+          "count": 1,
+          "value": "48px"
+        },
+        {
+          "count": 1,
+          "value": "24px"
+        },
+        {
+          "count": 1,
+          "value": "23px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 38,
+          "value": "400"
+        },
+        {
+          "count": 7,
+          "value": "700"
+        },
+        {
+          "count": 5,
+          "value": "600"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 38,
+          "value": "\"DM Sans\", system-ui, sans-serif"
+        },
+        {
+          "count": 12,
+          "value": "\"Playfair Display\", Georgia, serif"
+        }
+      ],
+      "max_widths": [
+        {
+          "count": 4,
+          "value": "1260px"
+        },
+        {
+          "count": 3,
+          "value": "530px"
+        },
+        {
+          "count": 1,
+          "value": "760px"
+        },
+        {
+          "count": 1,
+          "value": "700px"
+        }
+      ],
+      "radii": [
+        {
+          "count": 12,
+          "value": "30px"
+        },
+        {
+          "count": 6,
+          "value": "15px"
+        },
+        {
+          "count": 4,
+          "value": "50%"
+        },
+        {
+          "count": 3,
+          "value": "9px"
+        },
+        {
+          "count": 1,
+          "value": "22px"
+        }
+      ],
+      "shadows": [],
+      "spacing": [
+        {
+          "count": 30,
+          "value": "6px"
+        },
+        {
+          "count": 24,
+          "value": "10px"
+        },
+        {
+          "count": 13,
+          "value": "9px"
+        },
+        {
+          "count": 13,
+          "value": "24px"
+        },
+        {
+          "count": 13,
+          "value": "14px"
+        },
+        {
+          "count": 9,
+          "value": "8px"
+        },
+        {
+          "count": 9,
+          "value": "12px"
+        },
+        {
+          "count": 8,
+          "value": "1px"
+        },
+        {
+          "count": 8,
+          "value": "22px"
+        },
+        {
+          "count": 6,
+          "value": "2px"
+        },
+        {
+          "count": 6,
+          "value": "4px"
+        },
+        {
+          "count": 5,
+          "value": "20px"
+        },
+        {
+          "count": 4,
+          "value": "5px"
+        },
+        {
+          "count": 4,
+          "value": "28px"
+        },
+        {
+          "count": 4,
+          "value": "-1px"
+        },
+        {
+          "count": 4,
+          "value": "3px"
+        },
+        {
+          "count": 2,
+          "value": "36px"
+        },
+        {
+          "count": 2,
+          "value": "18px"
+        },
+        {
+          "count": 2,
+          "value": "35px"
+        },
+        {
+          "count": 2,
+          "value": "16px"
+        },
+        {
+          "count": 1,
+          "value": "30px"
+        },
+        {
+          "count": 1,
+          "value": "90px"
+        },
+        {
+          "count": 1,
+          "value": "32px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 28,
+          "value": "#d7acbe"
+        },
+        {
+          "count": 15,
+          "value": "#fff0f5"
+        },
+        {
+          "count": 3,
+          "value": "#ffffff"
+        },
+        {
+          "count": 2,
+          "value": "#ff85d0"
+        },
+        {
+          "count": 1,
+          "value": "#ee83a9"
+        },
+        {
+          "count": 1,
+          "value": "#e4c9e3"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes/mangas-html",
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 1661,
+        "sha256": "9f24f81f3c1b452e46697f9568574677ef5db89aab48f66385341be05706549b",
+        "width": 1440
+      },
+      {
+        "css_width": 768,
+        "cut": false,
+        "file": "screenshot-768.png",
+        "height": 1663,
+        "sha256": "92c96c7ddff3e602d8ee144f8fc1ec2f109106a52e84a9d2955f28b9064199d2",
+        "width": 768
+      },
+      {
+        "css_width": 390,
+        "cut": false,
+        "file": "screenshot-390.png",
+        "height": 1784,
+        "sha256": "57377b16ae43c2e6d3d7894524981f132046135026699fd208f9d1aef5e4a56d",
+        "width": 390
+      }
+    ],
+    "title": "Lecturas Florales · Mangas",
+    "url": "http://127.0.0.1:62615/mangas.html"
+  },
+  "summary": "Captured http://127.0.0.1:62615/mangas.html: 3 screenshot(s), 58 outline items, 12 headings, 5 images, 13 links, 0 forms → C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes/mangas-html.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "cross_origin_css",
+      "message": "CSS custom properties and breakpoints from cross-origin stylesheets can't be read."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:62615/mangas.html"
+    },
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes/mangas-html"
+    }
+  ],
+  "links": []
+}

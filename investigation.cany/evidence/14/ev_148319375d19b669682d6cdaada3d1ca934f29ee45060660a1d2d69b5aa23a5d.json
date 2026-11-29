@@ -1,0 +1,54 @@
+{
+  "id": "ev_148319375d19b669682d6cdaada3d1ca934f29ee45060660a1d2d69b5aa23a5d",
+  "subject": {
+    "kind": "text",
+    "sha256": "3e70bca8462244cb7fb9c92b53a49fb46cfaabe2504467876334d843bc095c73",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 100,
+    "offset": 1900,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhuas-html\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 44135,
+    "lines": 100,
+    "more": true,
+    "offset": 1900,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhuas-html\\capture.json",
+    "replaced_sequences": 0,
+    "text": "      \"box\": {\n        \"h\": 24,\n        \"w\": 27,\n        \"x\": 538,\n        \"y\": 1097\n      },\n      \"class\": \"heart\",\n      \"color\": \"#ee83a9\",\n      \"depth\": 7,\n      \"font\": \"21.6px 700\",\n      \"tag\": \"button\",\n      \"text\": \"♡\"\n    },\n    {\n      \"box\": {\n        \"h\": 29,\n        \"w\": 180,\n        \"x\": 368,\n        \"y\": 1121\n      },\n      \"class\": \"card-title\",\n      \"color\": \"#fff0f5\",\n      \"depth\": 6,\n      \"font\": \"16px 700\",\n      \"tag\": \"button\",\n      \"text\": \"Falling Asleep Together\"\n    },\n    {\n      \"box\": {\n        \"h\": 19,\n        \"w\": 196,\n        \"x\": 368,\n        \"y\": 1152\n      },\n      \"color\": \"#d7acbe\",\n      \"depth\": 6,\n      \"font\": \"12.48px 400\",\n      \"tag\": \"p\",\n      \"text\": \"Yuri · Drama\"\n    },\n    {\n      \"background\": \"#321b27\",\n      \"box\": {\n        \"h\": 468,\n        \"w\": 226,\n        \"x\": 599,\n        \"y\": 746\n      },\n      \"class\": \"card\",\n      \"color\": \"#fff0f5\",\n      \"depth\": 4,\n      \"display\": \"block\",\n      \"font\": \"16px 400\",\n      \"tag\": \"article\"\n    },\n    {\n      \"box\": {\n        \"h\": 337,\n        \"w\": 224,\n        \"x\": 600,\n        \"y\": 747\n      },\n      \"class\": \"cover-hit\",\n      \"color\": \"#000000\",\n      \"depth\": 5,\n      \"font\": \"16px 400\",\n      \"tag\": \"button\",\n      \"text\": \"Manhua\"\n    },\n    {\n      \"alt\": \"Portada de On a Leash - Epilogos\",\n      \"box\": {\n        \"h\": 337,\n        \"w\": 224,\n        \"x\": 600,\n        \"y\": 747\n      },\n      \"color\": \"#000000\",\n      \"depth\": 7,\n      \"font\": \"16px 400\",\n      \"src\": \"https://yuri-island.com/api/media/d3582460-9be4-45a5-8352-bc82321ccf26\",\n      \"tag\": \"img\"\n    },\n    {\n      \"box\": {\n        \"h\": 24,\n        \"w\": 27,\n        \"x\": 784,\n        \"y\": 1097\n      },\n      \"class\": \"heart\",\n      \"color\": \"#ee83a9\",\n      \"depth\": 7,\n      \"font\": \"21.6px 700\",\n      \"tag\": \"button\",\n      \"text\": \"♡\"\n    },\n    {\n      \"box\": {\n        \"h\": 29,\n",
+    "total_lines": 2192
+  },
+  "summary": "capture.json: lines 1901–2000 of 2192 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 100,
+    "total": 2192,
+    "next_offset": 2000
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhuas-html\\capture.json"
+    }
+  ],
+  "links": []
+}

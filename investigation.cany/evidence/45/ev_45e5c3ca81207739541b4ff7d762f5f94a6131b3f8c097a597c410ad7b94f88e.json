@@ -1,0 +1,54 @@
+{
+  "id": "ev_45e5c3ca81207739541b4ff7d762f5f94a6131b3f8c097a597c410ad7b94f88e",
+  "subject": {
+    "kind": "text",
+    "sha256": "50bb3e9a606c6ba139e6bf178abad0b4105740774936c7c4a3d3564cf495a7a1",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 200,
+    "offset": 260,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\mangas-html\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 35451,
+    "lines": 200,
+    "more": true,
+    "offset": 260,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\mangas-html\\capture.json",
+    "replaced_sequences": 0,
+    "text": "      },\n      {\n        \"family\": \"Playfair Display\",\n        \"status\": \"unloaded\",\n        \"style\": \"normal\",\n        \"weight\": \"600\"\n      },\n      {\n        \"family\": \"Playfair Display\",\n        \"status\": \"unloaded\",\n        \"style\": \"normal\",\n        \"weight\": \"600\"\n      },\n      {\n        \"family\": \"Playfair Display\",\n        \"status\": \"loaded\",\n        \"style\": \"normal\",\n        \"weight\": \"600\"\n      },\n      {\n        \"family\": \"Playfair Display\",\n        \"status\": \"unloaded\",\n        \"style\": \"normal\",\n        \"weight\": \"700\"\n      },\n      {\n        \"family\": \"Playfair Display\",\n        \"status\": \"unloaded\",\n        \"style\": \"normal\",\n        \"weight\": \"700\"\n      },\n      {\n        \"family\": \"Playfair Display\",\n        \"status\": \"unloaded\",\n        \"style\": \"normal\",\n        \"weight\": \"700\"\n      },\n      {\n        \"family\": \"Playfair Display\",\n        \"status\": \"unloaded\",\n        \"style\": \"normal\",\n        \"weight\": \"700\"\n      }\n    ],\n    \"font_sizes\": [\n      {\n        \"count\": 14,\n        \"value\": \"14.4px\"\n      },\n      {\n        \"count\": 9,\n        \"value\": \"16px\"\n      },\n      {\n        \"count\": 3,\n        \"value\": \"12.48px\"\n      },\n      {\n        \"count\": 3,\n        \"value\": \"12.16px\"\n      },\n      {\n        \"count\": 2,\n        \"value\": \"12px\"\n      },\n      {\n        \"count\": 2,\n        \"value\": \"20px\"\n      },\n      {\n        \"count\": 2,\n        \"value\": \"11.68px\"\n      },\n      {\n        \"count\": 1,\n        \"value\": \"21.6px\"\n      },\n      {\n        \"count\": 1,\n        \"value\": \"20.8px\"\n      },\n      {\n        \"count\": 1,\n        \"value\": \"48px\"\n      },\n      {\n        \"count\": 1,\n        \"value\": \"24px\"\n      },\n      {\n        \"count\": 1,\n        \"value\": \"23px\"\n      }\n    ],\n    \"font_weights\": [\n      {\n        \"count\": 32,\n        \"value\": \"400\"\n      },\n      {\n        \"count\": 5,\n        \"value\": \"600\"\n      },\n      {\n        \"count\": 3,\n        \"value\": \"700\"\n      }\n    ],\n    \"fonts\": [\n      {\n        \"count\": 35,\n        \"value\": \"\\\"DM Sans\\\", system-ui, sans-serif\"\n      },\n      {\n        \"count\": 5,\n        \"value\": \"\\\"Playfair Display\\\", Georgia, serif\"\n      }\n    ],\n    \"max_widths\": [\n      {\n        \"count\": 2,\n        \"value\": \"1260px\"\n      },\n      {\n        \"count\": 2,\n        \"value\": \"760px\"\n      },\n      {\n        \"count\": 1,\n        \"value\": \"530px\"\n      },\n      {\n        \"count\": 1,\n        \"value\": \"472px\"\n      }\n    ],\n    \"radii\": [\n      {\n        \"count\": 14,\n        \"value\": \"30px\"\n      },\n      {\n        \"count\": 4,\n        \"value\": \"50%\"\n      },\n      {\n        \"count\": 3,\n        \"value\": \"9px\"\n      },\n      {\n        \"count\": 2,\n        \"value\": \"15px\"\n      },\n      {\n        \"count\": 1,\n        \"value\": \"22px\"\n      }\n    ],\n    \"shadows\": [],\n    \"spacing\": [\n      {\n        \"count\": 34,\n        \"value\": \"6px\"\n      },\n      {\n        \"count\": 28,\n        \"value\": \"10px\"\n      },\n      {\n        \"count\": 13,\n        \"value\": \"9px\"\n      },\n      {\n        \"count\": 9,\n        \"value\": \"12px\"\n      },\n      {\n        \"count\": 8,\n        \"value\": \"1px\"\n      },\n      {\n        \"count\": 7,\n        \"value\": \"14px\"\n      },\n      {\n        \"count\": 6,\n        \"value\": \"20px\"\n      },\n      {\n        \"count\": 6,\n        \"value\": \"8px\"\n      },\n      {\n        \"count\": 6,\n        \"value\": \"24px\"\n      },\n      {\n        \"count\": 6,\n        \"value\": \"28px\"\n      },\n",
+    "total_lines": 1804
+  },
+  "summary": "capture.json: lines 261–460 of 1804 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 200,
+    "total": 1804,
+    "next_offset": 460
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\mangas-html\\capture.json"
+    }
+  ],
+  "links": []
+}

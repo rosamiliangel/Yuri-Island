@@ -1,0 +1,484 @@
+{
+  "id": "ev_d86bcaeed58b217c0a938e888c96345e9fde474c9e05508fa3f5179e1a0fcafc",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:59870/manhuas.html"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": false,
+    "visitor_view": false,
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 0,
+      "headings": 12,
+      "images": 7,
+      "links": 15,
+      "outline": 56
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 10,
+          "value": "#321b27"
+        },
+        {
+          "count": 5,
+          "value": "#482535"
+        },
+        {
+          "count": 4,
+          "value": "#211019bf"
+        },
+        {
+          "count": 2,
+          "value": "#211019"
+        },
+        {
+          "count": 1,
+          "value": "#321b27f0"
+        },
+        {
+          "count": 1,
+          "value": "#322040cf"
+        }
+      ],
+      "css_variables": {
+        "--blue": "#5865f2",
+        "--bright": "#ff85d0",
+        "--lilac": "#e4c9e3",
+        "--muted": "#d7acbe",
+        "--overlay": "#321b27f0",
+        "--page": "#211019",
+        "--pink": "#ee83a9",
+        "--purple": "#322040cf",
+        "--radius-card": "15px",
+        "--radius-large": "22px",
+        "--radius-medium": "12px",
+        "--radius-pill": "30px",
+        "--radius-small": "9px",
+        "--surface": "#321b27",
+        "--surface-raised": "#482535",
+        "--text": "#fff0f5"
+      },
+      "font_faces": [
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "700"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 14,
+          "value": "14.4px"
+        },
+        {
+          "count": 11,
+          "value": "16px"
+        },
+        {
+          "count": 5,
+          "value": "12.48px"
+        },
+        {
+          "count": 5,
+          "value": "12.16px"
+        },
+        {
+          "count": 4,
+          "value": "12px"
+        },
+        {
+          "count": 4,
+          "value": "21.6px"
+        },
+        {
+          "count": 4,
+          "value": "11.68px"
+        },
+        {
+          "count": 2,
+          "value": "24px"
+        },
+        {
+          "count": 1,
+          "value": "20.8px"
+        },
+        {
+          "count": 1,
+          "value": "48px"
+        },
+        {
+          "count": 1,
+          "value": "23px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 26,
+          "value": "400"
+        },
+        {
+          "count": 20,
+          "value": "700"
+        },
+        {
+          "count": 6,
+          "value": "600"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 45,
+          "value": "\"DM Sans\", system-ui, sans-serif"
+        },
+        {
+          "count": 7,
+          "value": "\"Playfair Display\", Georgia, serif"
+        }
+      ],
+      "max_widths": [
+        {
+          "count": 2,
+          "value": "1260px"
+        },
+        {
+          "count": 2,
+          "value": "760px"
+        },
+        {
+          "count": 1,
+          "value": "530px"
+        },
+        {
+          "count": 1,
+          "value": "964px"
+        }
+      ],
+      "radii": [
+        {
+          "count": 15,
+          "value": "30px"
+        },
+        {
+          "count": 6,
+          "value": "50%"
+        },
+        {
+          "count": 4,
+          "value": "15px"
+        },
+        {
+          "count": 3,
+          "value": "9px"
+        },
+        {
+          "count": 1,
+          "value": "22px"
+        }
+      ],
+      "shadows": [],
+      "spacing": [
+        {
+          "count": 40,
+          "value": "6px"
+        },
+        {
+          "count": 26,
+          "value": "10px"
+        },
+        {
+          "count": 19,
+          "value": "12px"
+        },
+        {
+          "count": 17,
+          "value": "9px"
+        },
+        {
+          "count": 12,
+          "value": "1px"
+        },
+        {
+          "count": 12,
+          "value": "4px"
+        },
+        {
+          "count": 10,
+          "value": "2px"
+        },
+        {
+          "count": 9,
+          "value": "14px"
+        },
+        {
+          "count": 8,
+          "value": "24px"
+        },
+        {
+          "count": 8,
+          "value": "3px"
+        },
+        {
+          "count": 6,
+          "value": "28px"
+        },
+        {
+          "count": 6,
+          "value": "8px"
+        },
+        {
+          "count": 4,
+          "value": "-1px"
+        },
+        {
+          "count": 4,
+          "value": "20px"
+        },
+        {
+          "count": 2,
+          "value": "5px"
+        },
+        {
+          "count": 2,
+          "value": "36px"
+        },
+        {
+          "count": 2,
+          "value": "35px"
+        },
+        {
+          "count": 1,
+          "value": "120px"
+        },
+        {
+          "count": 1,
+          "value": "30px"
+        },
+        {
+          "count": 1,
+          "value": "90px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 30,
+          "value": "#d7acbe"
+        },
+        {
+          "count": 7,
+          "value": "#fff0f5"
+        },
+        {
+          "count": 6,
+          "value": "#ee83a9"
+        },
+        {
+          "count": 4,
+          "value": "#ff85d0"
+        },
+        {
+          "count": 4,
+          "value": "#ffffff"
+        },
+        {
+          "count": 1,
+          "value": "#e4c9e3"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes/manhuas-html",
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 1498,
+        "sha256": "05d775a699fcc1eac925685a5d15c09b771382259b37172ca50aa772e18d33d6",
+        "width": 1440
+      },
+      {
+        "css_width": 768,
+        "cut": false,
+        "file": "screenshot-768.png",
+        "height": 1574,
+        "sha256": "9866593f0380bd2f520cbe02082b0ae9f1a9a24336a284e3bdfd6be59845704c",
+        "width": 768
+      },
+      {
+        "css_width": 390,
+        "cut": false,
+        "file": "screenshot-390.png",
+        "height": 2071,
+        "sha256": "3fac15285b72eac7df8e8b52d1bcb894b91d0994819b5b286a5505076a5b3ed1",
+        "width": 390
+      }
+    ],
+    "title": "Manhuas · Yuri Island",
+    "url": "http://127.0.0.1:59870/manhuas.html"
+  },
+  "summary": "Captured http://127.0.0.1:59870/manhuas.html: 3 screenshot(s), 56 outline items, 12 headings, 7 images, 15 links, 0 forms → C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes/manhuas-html.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "cross_origin_css",
+      "message": "CSS custom properties and breakpoints from cross-origin stylesheets can't be read."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:59870/manhuas.html"
+    },
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes/manhuas-html"
+    }
+  ],
+  "links": []
+}

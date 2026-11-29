@@ -1,0 +1,72 @@
+{
+  "id": "ev_75b46c7eb32cf7bd3fecae788a5c0e6412de0451f26c20977b28cb00854747cb",
+  "subject": {
+    "kind": "text",
+    "sha256": "e831d7e109cf628d1833f4058afc3f237b8921f6e88c91d52e64af8de2c978af",
+    "name": "capture.json"
+  },
+  "operation": "native_bytes_find",
+  "params": {
+    "encoding": "utf8",
+    "limit": 100,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\mangas-html\\capture.json",
+    "pattern": null,
+    "text": "\"layouts\""
+  },
+  "result": {
+    "file_size": 33532,
+    "limit": 100,
+    "match_cap_reached": false,
+    "matches": [
+      {
+        "bytes": "226c61796f75747322",
+        "file_offset": 10102,
+        "file_offset_hex": "0x2776",
+        "length": 9,
+        "matched": "utf8"
+      }
+    ],
+    "native_container": null,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\mangas-html\\capture.json",
+    "searched_for": [
+      {
+        "kind": "utf8",
+        "length": 9
+      }
+    ],
+    "total_matches": 1
+  },
+  "summary": "1 match(es) for utf8 in capture.json; showing 1 from #0.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "file_bytes_only",
+      "message": "The file's bytes are searched as stored: compressed, encrypted or packed regions and data built at run time are not seen, so no match is not proof of absence."
+    },
+    {
+      "code": "no_addresses",
+      "message": "This file is not a readable ELF, PE or Mach-O program, so matches carry file offsets only."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "file_offset",
+      "value": "0x2776"
+    }
+  ],
+  "links": []
+}

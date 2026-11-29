@@ -1,0 +1,73 @@
+{
+  "id": "ev_be155d84b35ffc2bace617c00d7d7dc945bd9f5cb98e8982d143cce48f6b8b33",
+  "subject": {
+    "kind": "website",
+    "name": "https://yuri-island.com/"
+  },
+  "operation": "core_evidence_browse",
+  "params": {
+    "show": {
+      "kind": "summary"
+    },
+    "source": {
+      "evidence_id": "ev_45380678d94549c967d8c55e7670c536320611e1387c3b593294244e262a1e36",
+      "kind": "saved"
+    }
+  },
+  "result": {
+    "coverage": {
+      "at_end": true,
+      "examined": 1,
+      "next_offset": null,
+      "status": "all-in-view",
+      "total": 1
+    },
+    "from_evidence": "ev_45380678d94549c967d8c55e7670c536320611e1387c3b593294244e262a1e36",
+    "from_tool": "web_site_open",
+    "shown": {
+      "carries_target_content": false,
+      "confidence": "observed",
+      "coverage": {
+        "examined": 1,
+        "status": "complete",
+        "total": 1
+      },
+      "evidence_id": "ev_45380678d94549c967d8c55e7670c536320611e1387c3b593294244e262a1e36",
+      "limitations": [
+        {
+          "code": "private_profile",
+          "message": "A fresh private browser: pages behind a login show their signed-out state."
+        }
+      ],
+      "lists": {
+        "errors": 0,
+        "failed_requests": 7
+      },
+      "operation": "web_site_open",
+      "subject": {
+        "kind": "website",
+        "name": "https://yuri-island.com/"
+      },
+      "summary": "Opened https://yuri-island.com/: \"Inicio · Yuri Island\". While loading: 0 error(s), 7 failed request(s)."
+    }
+  },
+  "summary": "Part of web_site_open evidence (all-in-view).",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [],
+  "links": [
+    "ev_45380678d94549c967d8c55e7670c536320611e1387c3b593294244e262a1e36"
+  ]
+}

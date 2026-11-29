@@ -1,0 +1,54 @@
+{
+  "id": "ev_3004cdb34e999383ba6da4455d93641755c27b1d5993f9512a50d2fe1f54c4fe",
+  "subject": {
+    "kind": "text",
+    "sha256": "f98de5dca2c4b07c371137446f763dfade9abd2b09a28115029e6cf1114b0fef",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 100,
+    "offset": 1680,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\mangas-html\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 38272,
+    "lines": 100,
+    "more": true,
+    "offset": 1680,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\mangas-html\\capture.json",
+    "replaced_sequences": 0,
+    "text": "      \"depth\": 5,\n      \"font\": \"16px 400\",\n      \"tag\": \"button\",\n      \"text\": \"Manga\"\n    },\n    {\n      \"alt\": \"Portada de Lemon Pie Night\",\n      \"box\": {\n        \"h\": 337,\n        \"w\": 224,\n        \"x\": 108,\n        \"y\": 747\n      },\n      \"color\": \"#000000\",\n      \"depth\": 7,\n      \"font\": \"16px 400\",\n      \"src\": \"https://yuri-island.com/api/media/e9d50285-3cd7-4bc7-b9f4-57d7f3836aea\",\n      \"tag\": \"img\"\n    },\n    {\n      \"box\": {\n        \"h\": 24,\n        \"w\": 27,\n        \"x\": 291,\n        \"y\": 1097\n      },\n      \"class\": \"heart\",\n      \"color\": \"#ee83a9\",\n      \"depth\": 7,\n      \"font\": \"21.6px 700\",\n      \"tag\": \"button\",\n      \"text\": \"♡\"\n    },\n    {\n      \"box\": {\n        \"h\": 29,\n        \"w\": 127,\n        \"x\": 122,\n        \"y\": 1120\n      },\n      \"class\": \"card-title\",\n      \"color\": \"#fff0f5\",\n      \"depth\": 6,\n      \"font\": \"16px 700\",\n      \"tag\": \"button\",\n      \"text\": \"Lemon Pie Night\"\n    },\n    {\n      \"box\": {\n        \"h\": 19,\n        \"w\": 196,\n        \"x\": 122,\n        \"y\": 1152\n      },\n      \"color\": \"#d7acbe\",\n      \"depth\": 6,\n      \"font\": \"12.48px 400\",\n      \"tag\": \"p\",\n      \"text\": \"Yuri · Drama\"\n    },\n    {\n      \"background\": \"#321b27\",\n      \"box\": {\n        \"h\": 488,\n        \"w\": 226,\n        \"x\": 353,\n        \"y\": 746\n      },\n      \"class\": \"card\",\n      \"color\": \"#fff0f5\",\n      \"depth\": 4,\n      \"display\": \"block\",\n      \"font\": \"16px 400\",\n      \"tag\": \"article\"\n    },\n    {\n      \"box\": {\n        \"h\": 337,\n        \"w\": 224,\n        \"x\": 354,\n        \"y\": 747\n      },\n      \"class\": \"cover-hit\",\n      \"color\": \"#000000\",\n      \"depth\": 5,\n      \"font\": \"16px 400\",\n      \"tag\": \"button\",\n      \"text\": \"Manga\"\n    },\n    {\n      \"alt\": \"Portada de With That Forbidden Girl In A Forbidden Place\",\n      \"box\": {\n        \"h\": 337,\n        \"w\": 224,\n        \"x\": 354,\n        \"y\": 747\n      },\n      \"color\": \"#000000\",\n      \"depth\": 7,\n      \"font\": \"16px 400\",\n",
+    "total_lines": 1908
+  },
+  "summary": "capture.json: lines 1681–1780 of 1908 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 100,
+    "total": 1908,
+    "next_offset": 1780
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\mangas-html\\capture.json"
+    }
+  ],
+  "links": []
+}

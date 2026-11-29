@@ -1,0 +1,16 @@
+{
+  "id": "unk_ca311d2f6e14d7ad",
+  "revision": 5,
+  "question": "¿El sitio original protege la ruta de administración con autorización del lado del servidor?",
+  "severity": "high",
+  "domain": "security",
+  "status": "resolved",
+  "probes": [
+    "Una revisión autorizada del middleware y las reglas de acceso del servidor que protege la ruta de administración."
+  ],
+  "evidence_for": [
+    "ev_45380678d94549c967d8c55e7670c536320611e1387c3b593294244e262a1e36"
+  ],
+  "evidence_against": [],
+  "resolution": "La persona confirmó que el servidor protege la ruta de administración. El problema era la pestaña pública que permitía a cualquier visitante iniciar el intento de acceso; la reconstrucción no muestra esa pestaña ni ofrece un formulario de Admin."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ev_33d4ca41201c99d970d68405cc625e90edcea158da7f670f0daff516862f2994",
+  "subject": {
+    "kind": "text",
+    "sha256": "f98de5dca2c4b07c371137446f763dfade9abd2b09a28115029e6cf1114b0fef",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 100,
+    "offset": 580,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\mangas-html\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 38272,
+    "lines": 100,
+    "more": true,
+    "offset": 580,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\mangas-html\\capture.json",
+    "replaced_sequences": 0,
+    "text": "        \"count\": 1,\n        \"value\": \"#e4c9e3\"\n      }\n    ]\n  },\n  \"forms\": [\n    {\n      \"action\": \"\",\n      \"fields\": [\n        {\n          \"label\": \"Deja tu comentario\",\n          \"name\": \"\",\n          \"placeholder\": \"¿Qué te pareció este capítulo?\",\n          \"required\": false,\n          \"tag\": \"textarea\",\n          \"type\": \"textarea\"\n        },\n        {\n          \"label\": \"\",\n          \"name\": \"\",\n          \"placeholder\": \"\",\n          \"required\": false,\n          \"tag\": \"button\",\n          \"type\": \"submit\"\n        }\n      ],\n      \"method\": \"get\"\n    },\n    {\n      \"action\": \"\",\n      \"fields\": [\n        {\n          \"label\": \"Tu nombre\",\n          \"name\": \"\",\n          \"placeholder\": \"\",\n          \"required\": true,\n          \"tag\": \"input\",\n          \"type\": \"text\"\n        },\n        {\n          \"label\": \"Tu correo\",\n          \"name\": \"\",\n          \"placeholder\": \"\",\n          \"required\": true,\n          \"tag\": \"input\",\n          \"type\": \"email\"\n        },\n        {\n          \"label\": \"Asunto\",\n          \"name\": \"\",\n          \"placeholder\": \"\",\n          \"required\": true,\n          \"tag\": \"input\",\n          \"type\": \"text\"\n        },\n        {\n          \"label\": \"Mensaje\",\n          \"name\": \"\",\n          \"placeholder\": \"\",\n          \"required\": true,\n          \"tag\": \"textarea\",\n          \"type\": \"textarea\"\n        },\n        {\n          \"label\": \"\",\n          \"name\": \"\",\n          \"placeholder\": \"\",\n          \"required\": false,\n          \"tag\": \"button\",\n          \"type\": \"submit\"\n        }\n      ],\n      \"method\": \"get\"\n    },\n    {\n      \"action\": \"\",\n      \"fields\": [\n        {\n          \"label\": \"Nombre\",\n          \"name\": \"\",\n          \"placeholder\": \"\",\n          \"required\": false,\n          \"tag\": \"input\",\n          \"type\": \"text\"\n        },\n        {\n          \"label\": \"Correo electrónico\",\n          \"name\": \"\",\n          \"placeholder\": \"\",\n          \"required\": true,\n          \"tag\": \"input\",\n          \"type\": \"email\"\n        },\n        {\n          \"label\": \"Contraseña\",\n          \"name\": \"\",\n          \"placeholder\": \"\",\n          \"required\": true,\n          \"tag\": \"input\",\n          \"type\": \"password\"\n",
+    "total_lines": 1908
+  },
+  "summary": "capture.json: lines 581–680 of 1908 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 100,
+    "total": 1908,
+    "next_offset": 680
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\mangas-html\\capture.json"
+    }
+  ],
+  "links": []
+}

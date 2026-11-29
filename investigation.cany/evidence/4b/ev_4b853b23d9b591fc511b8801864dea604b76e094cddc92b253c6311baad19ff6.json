@@ -1,0 +1,54 @@
+{
+  "id": "ev_4b853b23d9b591fc511b8801864dea604b76e094cddc92b253c6311baad19ff6",
+  "subject": {
+    "kind": "text",
+    "sha256": "6adba36e273f0ab56c80f7de5878c03e29776f7939cfc35d9f1cb6b1040fd317",
+    "name": "styles.css"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 70,
+    "offset": 70,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\styles.css"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 24150,
+    "lines": 70,
+    "more": true,
+    "offset": 70,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\styles.css",
+    "replaced_sequences": 0,
+    "text": ".search-field input::placeholder { color: #d7acbe; opacity: .8; }\n.select-wrap { padding-right: 10px; }\n.select-wrap select { width: 100%; min-width: 0; border: 0; outline: 0; color: var(--text); background: var(--surface); font-size: 14.4px; cursor: pointer; }\n.select-wrap option { color: var(--text); background: var(--surface); }\n.section-line { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; margin: 0 0 14px; }\n.section-line h2 { margin: 0; font-size: 23px; font-weight: 600; }\n.section-line h2 span, #category-label { color: var(--muted); font-family: \"DM Sans\", system-ui, sans-serif; font-size: 14.4px; font-weight: 400; }\n#category-label { text-align: right; }\n.grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; align-items: stretch; }\nbody[data-page=\"mangas\"] .grid { max-width: 466px; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-inline: auto; }\nbody[data-page=\"manhuas\"] .grid { max-width: 946px; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-inline: auto; }\nbody[data-page=\"manhwas\"] .grid { max-width: 226px; grid-template-columns: minmax(0, 1fr); margin-inline: auto; }\n@media (min-width: 1051px) {\n  .header-inner { gap: 14px; padding: 0 24px; }\n  .brand { color: var(--pink); font-size: 24px; font-weight: 700; letter-spacing: -.35px; }\n  .nav { position: relative; top: -1px; width: 673px; flex: 0 0 673px; justify-content: flex-start; }\n  .nav-link { min-height: 40px; padding-right: 11px; padding-left: 11px; font-weight: 700; }\n  .nav-link.active { border-color: transparent; color: var(--pink); background: var(--surface-raised); }\n  .header-actions { gap: 12px; margin-left: auto; padding-right: 120px; }\n  .account-button { width: 161px; min-height: 24px; padding: 0; border: 0; border-radius: 0; color: var(--pink); background: transparent; font-weight: 700; }\n  .account-button:hover { border: 0; color: var(--bright); background: transparent; }\n  body[data-page=\"mangas\"] .grid { max-width: 472px; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-inline: 0; }\n  body[data-page=\"manhuas\"] .grid { max-width: 964px; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin-inline: 0; }\n  body[data-page=\"manhwas\"] .grid { max-width: 226px; grid-template-columns: minmax(0, 1fr); margin-inline: 0; }\n}\n.card { min-width: 0; overflow: hidden; border: 1px solid rgba(255, 240, 245, .08); border-radius: var(--radius-card); background: var(--surface); transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease; }\n.card:hover { transform: translateY(-3px); border-color: rgba(238, 131, 169, .45); box-shadow: 0 12px 28px rgba(0, 0, 0, .2); }\n.cover-hit { display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: pointer; text-align: left; }\n.cover { position: relative; width: 100%; aspect-ratio: .69; overflow: hidden; background: var(--surface-raised); }\n.cover img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s ease; }\n.card:hover .cover img { transform: scale(1.035); }\n.cover-type { position: absolute; top: 10px; left: 10px; padding: 4px 9px; border: 1px solid rgba(255, 240, 245, .19); border-radius: var(--radius-pill); color: var(--text); background: rgba(33, 16, 25, .75); font-size: 12px; }\n.card-info { padding: 12px; }\n.card-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; color: var(--muted); font-size: 12.16px; }\n.status-dot { display: inline-flex; align-items: center; gap: 3px; }\n.status-dot::before { width: 6px; height: 6px; border-radius: 50%; background: var(--pink); content: \"\"; }\n.heart { display: grid; width: 30px; height: 30px; flex: 0 0 auto; place-items: center; border: 0; border-radius: 50%; color: #ff85d0; background: transparent; cursor: pointer; font-size: 21.6px; font-weight: 700; line-height: 1; }\n.heart:hover, .heart.is-favorite { color: var(--bright); background: rgba(255, 133, 208, .1); }\n.card-title { display: block; width: 100%; margin: 4px 0 2px; padding: 0; border: 0; color: #ffffff; background: none; cursor: pointer; font-family: \"Playfair Display\", Georgia, serif; font-size: 16px; font-weight: 600; line-height: 1.35; text-align: left; }\n.card-title:hover { color: var(--pink); }\n.card-info p { min-height: 22px; margin: 2px 0 8px; color: var(--muted); font-size: 12.48px; }\n.card-info small { color: var(--muted); font-size: 11.68px; }\n.empty { padding: 36px 16px; border: 1px dashed rgba(238, 131, 169, .32); border-radius: var(--radius-card); background: rgba(50, 27, 39, .55); text-align: center; }\n.empty[hidden] { display: none; }\n.empty > span { color: var(--pink); font-size: 28px; }\n.empty h3 { margin: 8px 0 4px; font-size: 20px; }\n.empty p { margin-bottom: 14px; color: var(--muted); font-size: 14px; }\n.button { display: inline-flex; min-height: 42px; align-items: center; justify-content: center; gap: 8px; padding: 9px 15px; border: 1px solid transparent; border-radius: var(--radius-small); color: var(--text); font-size: 14px; font-weight: 600; text-decoration: none; cursor: pointer; transition: transform .15s ease, background .15s ease, border-color .15s ease; }\n.button:hover { transform: translateY(-1px); }\n.button.secondary { border-color: rgba(238, 131, 169, .3); background: rgba(72, 37, 53, .58); }\n.button.secondary:hover { border-color: var(--pink); background: var(--surface-raised); }\n.button.primary { color: #321b27; background: var(--pink); }\n.button.primary:hover { background: #f39ab8; }\n\n.community { width: 100%; max-width: 1260px; margin: 41px auto 55px; padding: 32px 24px; }\n.community-heading { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-bottom: 35px; }\n.community-heading h2 { margin: 6px 0 8px; font-size: 25.6px; line-height: 1.2; }\n.notes h2 { margin: 6px 0 8px; font-size: 23px; line-height: 1.25; }\n.community-heading p, .notes p { max-width: 700px; margin-bottom: 0; color: var(--muted); }\n.community-flower { color: var(--bright); font-size: 48px; }\n.community-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }\n.community-card { min-width: 0; min-height: 335px; padding: 26px; border: 1px solid rgba(255, 240, 245, .09); border-radius: var(--radius-card); background: var(--surface); }\n.community-card:nth-child(2) { background: var(--surface); }\n.community-bottom .button.primary { color: #ffffff; }\n.button.primary.yi-social-discord { background: #5865f2; }\n.button.primary.yi-social-discord:hover { background: #727cf5; }\n.button.primary.yi-social-facebook { background: #0866dc; }\n.button.primary.yi-social-facebook:hover { background: #287be3; }\n.community-icon { display: grid; width: 42px; height: 42px; place-items: center; border-radius: var(--radius-medium); color: var(--pink); background: var(--surface-raised); font-size: 23px; }\n.channel-label { display: block; margin-top: 14px; color: var(--pink); font-size: 12px; font-weight: 700; letter-spacing: .1em; }\n",
+    "total_lines": 310
+  },
+  "summary": "styles.css: lines 71–140 of 310 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 70,
+    "total": 310,
+    "next_offset": 140
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\styles.css"
+    }
+  ],
+  "links": []
+}

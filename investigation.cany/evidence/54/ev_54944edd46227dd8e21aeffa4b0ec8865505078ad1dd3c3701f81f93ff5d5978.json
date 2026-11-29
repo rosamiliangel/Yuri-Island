@@ -1,0 +1,54 @@
+{
+  "id": "ev_54944edd46227dd8e21aeffa4b0ec8865505078ad1dd3c3701f81f93ff5d5978",
+  "subject": {
+    "kind": "script",
+    "sha256": "87898f4d10ac7aadeee869bc083c6a86e374ff6d98d7bb8d3e0eef2f1b466adf",
+    "name": "app.js"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 100,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\app.js"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 11227,
+    "lines": 100,
+    "more": true,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\app.js",
+    "replaced_sequences": 0,
+    "text": "const books = [\n  { id: 'lemon-pie-night', title: 'Lemon Pie Night', type: 'Manga', status: 'En emisión', genre: 'Yuri · Drama', chapters: 5, visits: 45, author: 'Yuri Island', cover: 'covers/cover-rose.svg', description: 'Una historia de romance y decisiones bajo las luces de una noche especial.', added: 7 },\n  { id: 'programmed-love', title: 'Progammed To Love you', type: 'Manhua', status: 'En emisión', genre: \"Sci-Fi · Romance Girls' Love\", chapters: 4, visits: 21, author: 'Yuri Island', cover: 'covers/cover-peach.svg', description: 'Entre líneas de código y sentimientos, una nueva forma de amor comienza a aparecer.', added: 6 },\n  { id: 'falling-asleep', title: 'Falling Asleep Together', type: 'Manhua', status: 'En emisión', genre: 'Yuri · Drama', chapters: 4, visits: 47, author: 'Yuri Island', cover: 'covers/cover-lilac.svg', description: 'Una historia tranquila sobre la cercanía, el descanso y los sentimientos compartidos.', added: 5 },\n  { id: 'forbidden-girl', title: 'With That Forbidden Girl In A Forbidden Place', type: 'Manga', status: 'Finalizada', genre: 'Yuri · Drama', chapters: 4, visits: 49, author: 'Yuri Island', cover: 'covers/cover-blue.svg', description: 'Dos chicas se encuentran en un lugar donde cada instante puede cambiarlo todo.', added: 4 },\n  { id: 'alls-nice', title: \"All's Nice!\", type: 'Manhwa', status: 'En emisión', genre: 'Yuri · Drama', chapters: 16, visits: 66, author: 'Yuri Island', cover: 'covers/cover-sunset.svg', description: 'Una nueva historia yuri llega a la biblioteca de Yuri Island.', added: 3 },\n  { id: 'on-a-leash', title: 'On a Leash - Epilogos', type: 'Manhua', status: 'Finalizada', genre: 'Yuri · Drama', chapters: 15, visits: 54, author: 'Yuri Island', cover: 'covers/cover-green.svg', description: 'Un epílogo sobre los vínculos, el camino recorrido y lo que viene después.', added: 2 },\n  { id: 'let-loose', title: 'Let Loose', type: 'Manhua', status: 'En emisión', genre: 'Yuri · Romance', chapters: 13, visits: 73, author: 'Yuri Island', cover: 'covers/cover-night.svg', description: 'Una historia yuri sobre aprender a soltar el miedo y avanzar juntas.', added: 1 }\n];\n\nconst page = document.body.dataset.page || 'inicio';\nconst categoryForPage = { mangas: 'Manga', manhuas: 'Manhua', manhwas: 'Manhwa' };\nconst grid = document.querySelector('#grid');\nconst search = document.querySelector('#search');\nconst statusFilter = document.querySelector('#status');\nconst sortSelect = document.querySelector('#sort');\nconst count = document.querySelector('#count');\nconst categoryLabel = document.querySelector('#category-label');\nconst empty = document.querySelector('#empty');\nconst dialog = document.querySelector('#story-dialog');\nconst accountDialog = document.querySelector('#account-dialog');\nconst favorites = new Set(JSON.parse(localStorage.getItem('yuri-island:favorites') || '[]'));\nlet favoritesOnly = false;\nlet activeBook = null;\nlet toastTimer;\n\nconst pageTitles = { inicio: 'Descubre tu próxima historia yuri a leer', mangas: 'Mangas', manhuas: 'Manhuas', manhwas: 'Manhwas' };\nconst pageDescriptions = { inicio: 'Mangas, Manhuas, Manhwas, Oel y Ricolinos en un solo lugar.', mangas: 'Mangas, Manhuas, Manhwas, Oel y Ricolinos en un solo lugar: un rincón para tu próxima lectura.', manhuas: 'Mangas, Manhuas, Manhwas, Oel y Ricolinos en un solo lugar: un rincón para tu próxima lectura.', manhwas: 'Mangas, Manhuas, Manhwas, Oel y Ricolinos en un solo lugar: un rincón para tu próxima lectura.'}\ndocument.querySelector('#page-title').textContent = pageTitles[page] || pageTitles.inicio;\ndocument.querySelector('.intro p').textContent = pageDescriptions[page] || pageDescriptions.inicio;\ndocument.querySelectorAll('[data-page-link]').forEach((link) => {\n  if (link.dataset.pageLink === page) {\n    link.classList.add('active');\n    link.setAttribute('aria-current', 'page');\n  }\n});\ndocument.querySelector('.library')?.setAttribute('id', 'favoritos');\n\nfunction normalized(value) {\n  return value.toLocaleLowerCase('es').normalize('NFD').replace(/[\\u0300-\\u036f]/g, '');\n}\n\nfunction getVisibleBooks() {\n  const term = normalized(search.value.trim());\n  const category = categoryForPage[page];\n  let visible = books.filter((book) => {\n    const matchesCategory = !category || book.type === category;\n    const matchesStatus = statusFilter.value === 'Todos' || book.status === statusFilter.value;\n    const matchesTerm = !term || normalized(`${book.title} ${book.author} ${book.genre} ${book.type}`).includes(term);\n    const matchesFavorite = !favoritesOnly || favorites.has(book.id);\n    return matchesCategory && matchesStatus && matchesTerm && matchesFavorite;\n  });\n\n  if (sortSelect.value === 'title') visible = visible.toSorted((a, b) => a.title.localeCompare(b.title, 'es'));\n  if (sortSelect.value === 'chapters') visible = visible.toSorted((a, b) => b.chapters - a.chapters);\n  return visible;\n}\n\nfunction createCard(book) {\n  const article = document.createElement('article');\n  article.className = 'card';\n  article.dataset.bookId = book.id;\n\n  const coverButton = document.createElement('button');\n  coverButton.type = 'button';\n  coverButton.className = 'cover-hit';\n  coverButton.setAttribute('aria-label', `Abrir ${book.title}`);\n  const cover = document.createElement('div');\n  cover.className = 'cover';\n  const image = document.createElement('img');\n  image.src = book.cover;\n  image.alt = `Portada ilustrada de ${book.title}`;\n  image.loading = 'eager';\n  const type = document.createElement('span');\n  type.className = 'cover-type';\n  type.textContent = book.type;\n  cover.append(image, type);\n  coverButton.append(cover);\n\n  const info = document.createElement('div');\n  info.className = 'card-info';\n  const top = document.createElement('div');\n  top.className = 'card-top';\n  const state = document.createElement('span');\n  state.className = 'status-dot';\n  state.textContent = book.status;\n  const heart = document.createElement('button');\n  heart.type = 'button';\n  heart.className = `heart${favorites.has(book.id) ? ' is-favorite' : ''}`;\n  heart.dataset.favoriteId = book.id;\n  heart.setAttribute('aria-label', favorites.has(book.id) ? `Quitar ${book.title} de favoritos` : `Guardar ${book.title} en favoritos`);\n  heart.setAttribute('aria-pressed', String(favorites.has(book.id)));\n  heart.textContent = favorites.has(book.id) ? '♥' : '♡';\n  top.append(state, heart);\n\n  const title = document.createElement('button');\n  title.type = 'button';\n  title.className = 'card-title';\n  title.dataset.openBook = book.id;\n  title.textContent = book.title;\n",
+    "total_lines": 218
+  },
+  "summary": "app.js: lines 1–100 of 218 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 100,
+    "total": 218,
+    "next_offset": 100
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\app.js"
+    }
+  ],
+  "links": []
+}

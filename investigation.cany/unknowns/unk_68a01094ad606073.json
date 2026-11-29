@@ -1,0 +1,17 @@
+{
+  "id": "unk_68a01094ad606073",
+  "revision": 2,
+  "question": "¿Se pueden recuperar las portadas originales a partir de los recursos disponibles sin permiso adicional?",
+  "severity": "medium",
+  "domain": "web",
+  "status": "resolved",
+  "probes": [
+    "Comprobar si la captura incluye archivos de portada locales legibles y no fallidos",
+    "Confirmar si la persona tiene permiso para reutilizar las portadas"
+  ],
+  "evidence_for": [
+    "ev_45380678d94549c967d8c55e7670c536320611e1387c3b593294244e262a1e36"
+  ],
+  "evidence_against": [],
+  "resolution": "Las únicas portadas originales que aparecen en la evidencia son siete imágenes remotas que responden con error 500, y no hay archivos de portadas fuente utilizables en la captura. Como no se confirmó permiso de reutilización, se crearon ilustraciones SVG originales locales para las tarjetas."
+}

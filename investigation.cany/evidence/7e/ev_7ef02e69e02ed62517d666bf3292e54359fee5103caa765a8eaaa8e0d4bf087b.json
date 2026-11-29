@@ -1,0 +1,54 @@
+{
+  "id": "ev_7ef02e69e02ed62517d666bf3292e54359fee5103caa765a8eaaa8e0d4bf087b",
+  "subject": {
+    "kind": "text",
+    "sha256": "f98de5dca2c4b07c371137446f763dfade9abd2b09a28115029e6cf1114b0fef",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 80,
+    "offset": 750,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\mangas-html\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 38272,
+    "lines": 80,
+    "more": true,
+    "offset": 750,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\mangas-html\\capture.json",
+    "replaced_sequences": 0,
+    "text": "  \"lang\": \"es\",\n  \"layouts\": [\n    {\n      \"blocks\": [\n        {\n          \"background\": \"#321b27f0\",\n          \"column\": {\n            \"max_w\": 1260,\n            \"pad\": [\n              24,\n              24\n            ],\n            \"w\": 1260,\n            \"x\": 83\n          },\n          \"h\": 117,\n          \"pad\": [\n            0,\n            0,\n            0,\n            0\n          ],\n          \"per_row\": 1,\n          \"tag\": \"header\",\n          \"w\": 1425,\n          \"y\": 0\n        },\n        {\n          \"gap\": 5,\n          \"h\": 86,\n          \"pad\": [\n            0,\n            0,\n            0,\n            0\n          ],\n          \"per_row\": 2,\n          \"tag\": \"nav\",\n          \"w\": 673,\n          \"y\": 15\n        },\n        {\n          \"column\": {\n            \"max_w\": 1260,\n            \"pad\": [\n              24,\n              24\n            ],\n            \"w\": 1260,\n            \"x\": 83\n          },\n          \"h\": 1208,\n          \"heading\": \"Mangas\",\n          \"pad\": [\n            30,\n            24,\n            90,\n            24\n          ],\n          \"per_row\": 2,\n          \"tag\": \"main\",\n          \"w\": 1260,\n          \"y\": 117\n        },\n        {\n          \"column\": {\n            \"max_w\": 760,\n            \"pad\": [\n              0,\n              0\n            ],\n            \"w\": 446,\n            \"x\": 144\n          },\n          \"gap\": 28,\n          \"h\": 418,\n          \"heading\": \"Mangas\",\n          \"pad\": [\n            28,\n            36,\n",
+    "total_lines": 1908
+  },
+  "summary": "capture.json: lines 751–830 of 1908 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 80,
+    "total": 1908,
+    "next_offset": 830
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\mangas-html\\capture.json"
+    }
+  ],
+  "links": []
+}

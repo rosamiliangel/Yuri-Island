@@ -1,0 +1,54 @@
+{
+  "id": "ev_ee2890b57024f2b393ae2daaf6ae6d95a29d8c6240c5c6f4de48085012d6a41a",
+  "subject": {
+    "kind": "text",
+    "sha256": "f98de5dca2c4b07c371137446f763dfade9abd2b09a28115029e6cf1114b0fef",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 80,
+    "offset": 1750,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\mangas-html\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 38272,
+    "lines": 80,
+    "more": true,
+    "offset": 1750,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\mangas-html\\capture.json",
+    "replaced_sequences": 0,
+    "text": "      \"depth\": 4,\n      \"display\": \"block\",\n      \"font\": \"16px 400\",\n      \"tag\": \"article\"\n    },\n    {\n      \"box\": {\n        \"h\": 337,\n        \"w\": 224,\n        \"x\": 354,\n        \"y\": 747\n      },\n      \"class\": \"cover-hit\",\n      \"color\": \"#000000\",\n      \"depth\": 5,\n      \"font\": \"16px 400\",\n      \"tag\": \"button\",\n      \"text\": \"Manga\"\n    },\n    {\n      \"alt\": \"Portada de With That Forbidden Girl In A Forbidden Place\",\n      \"box\": {\n        \"h\": 337,\n        \"w\": 224,\n        \"x\": 354,\n        \"y\": 747\n      },\n      \"color\": \"#000000\",\n      \"depth\": 7,\n      \"font\": \"16px 400\",\n      \"src\": \"https://yuri-island.com/api/media/1d6cb86f-9f42-4649-b437-5930ab04720d\",\n      \"tag\": \"img\"\n    },\n    {\n      \"box\": {\n        \"h\": 24,\n        \"w\": 27,\n        \"x\": 538,\n        \"y\": 1097\n      },\n      \"class\": \"heart\",\n      \"color\": \"#ee83a9\",\n      \"depth\": 7,\n      \"font\": \"21.6px 700\",\n      \"tag\": \"button\",\n      \"text\": \"♡\"\n    },\n    {\n      \"box\": {\n        \"h\": 50,\n        \"w\": 196,\n        \"x\": 368,\n        \"y\": 1121\n      },\n      \"class\": \"card-title\",\n      \"color\": \"#fff0f5\",\n      \"depth\": 6,\n      \"font\": \"16px 700\",\n      \"tag\": \"button\",\n      \"text\": \"With That Forbidden Girl In A Forbidden Place\"\n    },\n    {\n      \"box\": {\n        \"h\": 19,\n        \"w\": 196,\n        \"x\": 368,\n        \"y\": 1173\n      },\n      \"color\": \"#d7acbe\",\n      \"depth\": 6,\n      \"font\": \"12.48px 400\",\n      \"tag\": \"p\",\n      \"text\": \"Yuri · Drama\"\n    },\n    {\n      \"background\": \"#321b27\",\n      \"box\": {\n        \"h\": 202,\n        \"w\": 1425,\n        \"x\": 0,\n",
+    "total_lines": 1908
+  },
+  "summary": "capture.json: lines 1751–1830 of 1908 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 80,
+    "total": 1908,
+    "next_offset": 1830
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\mangas-html\\capture.json"
+    }
+  ],
+  "links": []
+}

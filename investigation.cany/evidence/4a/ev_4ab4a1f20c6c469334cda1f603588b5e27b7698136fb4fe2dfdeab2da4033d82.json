@@ -1,0 +1,54 @@
+{
+  "id": "ev_4ab4a1f20c6c469334cda1f603588b5e27b7698136fb4fe2dfdeab2da4033d82",
+  "subject": {
+    "kind": "text",
+    "sha256": "50bb3e9a606c6ba139e6bf178abad0b4105740774936c7c4a3d3564cf495a7a1",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 100,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\mangas-html\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 35451,
+    "lines": 100,
+    "more": true,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\mangas-html\\capture.json",
+    "replaced_sequences": 0,
+    "text": "{\n  \"a11y\": {\n    \"images_without_alt\": 0,\n    \"landmarks\": {\n      \"banner\": 1,\n      \"contentinfo\": 1,\n      \"main\": 1,\n      \"navigation\": 1\n    },\n    \"lang\": \"es\",\n    \"unnamed_controls\": 0,\n    \"unnamed_examples\": []\n  },\n  \"assets\": {\n    \"background_images\": [],\n    \"fonts\": [\n      \"https://fonts.googleapis.com/css2\"\n    ],\n    \"images\": [\n      {\n        \"alt\": \"Logo de Yuri Island\",\n        \"h\": 500,\n        \"src\": \"http://127.0.0.1:63998/covers/yuri-island-logo.png\",\n        \"w\": 500\n      },\n      {\n        \"alt\": \"Ilustración floral original\",\n        \"h\": 150,\n        \"src\": \"http://127.0.0.1:63998/covers/hero.svg\",\n        \"w\": 150\n      },\n      {\n        \"alt\": \"Portada ilustrada de Lemon Pie Night\",\n        \"h\": 150,\n        \"src\": \"http://127.0.0.1:63998/covers/cover-rose.svg\",\n        \"w\": 104\n      },\n      {\n        \"alt\": \"Portada ilustrada de With That Forbidden Girl In A Forbidden Place\",\n        \"h\": 150,\n        \"src\": \"http://127.0.0.1:63998/covers/cover-blue.svg\",\n        \"w\": 104\n      },\n      {\n        \"alt\": \"\",\n        \"h\": 150,\n        \"src\": \"http://127.0.0.1:63998/covers/cover-rose.svg\",\n        \"w\": 104\n      }\n    ],\n    \"inline_scripts\": 0,\n    \"requests\": [\n      {\n        \"bytes\": 0,\n        \"type\": \"link\",\n        \"url\": \"https://fonts.googleapis.com/css2\"\n      },\n      {\n        \"bytes\": 23530,\n        \"type\": \"link\",\n        \"url\": \"http://127.0.0.1:63998/styles.css\"\n      },\n      {\n        \"bytes\": 11527,\n        \"type\": \"script\",\n        \"url\": \"http://127.0.0.1:63998/app.js\"\n      },\n      {\n        \"bytes\": 173701,\n        \"type\": \"img\",\n        \"url\": \"http://127.0.0.1:63998/covers/yuri-island-logo.png\"\n      },\n      {\n        \"bytes\": 1684,\n        \"type\": \"img\",\n        \"url\": \"http://127.0.0.1:63998/covers/cover-rose.svg\"\n      },\n      {\n        \"bytes\": 1476,\n        \"type\": \"img\",\n        \"url\": \"http://127.0.0.1:63998/covers/hero.svg\"\n      },\n      {\n        \"bytes\": 1684,\n        \"type\": \"img\",\n        \"url\": \"http://127.0.0.1:63998/covers/cover-blue.svg\"\n      }\n    ],\n    \"scripts\": [\n      \"http://127.0.0.1:63998/app.js\"\n    ],\n    \"stylesheets\": [\n      \"https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap\",\n      \"http://127.0.0.1:63998/styles.css\"\n    ]\n  },\n  \"breakpoints\": [\n    {\n      \"count\": 1,\n      \"px\": 530,\n",
+    "total_lines": 1804
+  },
+  "summary": "capture.json: lines 1–100 of 1804 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 100,
+    "total": 1804,
+    "next_offset": 100
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\mangas-html\\capture.json"
+    }
+  ],
+  "links": []
+}

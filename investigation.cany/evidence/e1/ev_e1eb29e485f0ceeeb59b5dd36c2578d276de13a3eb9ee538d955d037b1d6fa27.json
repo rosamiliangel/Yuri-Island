@@ -1,0 +1,51 @@
+{
+  "id": "ev_e1eb29e485f0ceeeb59b5dd36c2578d276de13a3eb9ee538d955d037b1d6fa27",
+  "subject": {
+    "kind": "website",
+    "name": "https://yuri-island.com/"
+  },
+  "operation": "web_coverage_measure",
+  "params": {
+    "endpoint": "http://127.0.0.1:51558",
+    "limit": 1000,
+    "offset": 0,
+    "watch_ms": 10000
+  },
+  "result": {
+    "origin": "https://yuri-island.com/",
+    "scripts": [],
+    "scripts_total": 0,
+    "scripts_with_execution": 0
+  },
+  "summary": "Coverage on https://yuri-island.com/: 0 of 0 script(s) executed code during the window.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "window_only",
+      "message": "Coverage reflects only what ran during the observation window; code triggered by later interaction is not counted."
+    },
+    {
+      "code": "discarded",
+      "message": "Precise coverage is reset on read and stopped afterwards, so the measurement is not repeatable from this record."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 0,
+    "total": 0
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://yuri-island.com/"
+    }
+  ],
+  "links": []
+}

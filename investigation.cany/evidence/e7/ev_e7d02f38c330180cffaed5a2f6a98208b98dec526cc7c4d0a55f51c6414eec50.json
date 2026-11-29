@@ -1,0 +1,528 @@
+{
+  "id": "ev_e7d02f38c330180cffaed5a2f6a98208b98dec526cc7c4d0a55f51c6414eec50",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:50817/index.html"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": false,
+    "visitor_view": false,
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 0,
+      "headings": 18,
+      "images": 10,
+      "links": 23,
+      "outline": 115
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 20,
+          "value": "#321b27"
+        },
+        {
+          "count": 10,
+          "value": "#482535"
+        },
+        {
+          "count": 7,
+          "value": "#211019bf"
+        },
+        {
+          "count": 3,
+          "value": "#48253594"
+        },
+        {
+          "count": 2,
+          "value": "#211019"
+        },
+        {
+          "count": 2,
+          "value": "#322040cf"
+        },
+        {
+          "count": 2,
+          "value": "#5865f2"
+        },
+        {
+          "count": 1,
+          "value": "#321b27f0"
+        },
+        {
+          "count": 1,
+          "value": "#ee83a91f"
+        }
+      ],
+      "css_variables": {
+        "--blue": "#5865f2",
+        "--bright": "#ff85d0",
+        "--lilac": "#e4c9e3",
+        "--muted": "#d7acbe",
+        "--overlay": "#321b27f0",
+        "--page": "#211019",
+        "--pink": "#ee83a9",
+        "--purple": "#322040cf",
+        "--radius-card": "15px",
+        "--radius-large": "22px",
+        "--radius-medium": "12px",
+        "--radius-pill": "30px",
+        "--radius-small": "9px",
+        "--surface": "#321b27",
+        "--surface-raised": "#482535",
+        "--text": "#fff0f5"
+      },
+      "font_faces": [
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "700"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 29,
+          "value": "14px"
+        },
+        {
+          "count": 16,
+          "value": "16px"
+        },
+        {
+          "count": 13,
+          "value": "14.4px"
+        },
+        {
+          "count": 11,
+          "value": "20px"
+        },
+        {
+          "count": 10,
+          "value": "12px"
+        },
+        {
+          "count": 9,
+          "value": "12.48px"
+        },
+        {
+          "count": 8,
+          "value": "12.16px"
+        },
+        {
+          "count": 7,
+          "value": "11.68px"
+        },
+        {
+          "count": 6,
+          "value": "23px"
+        },
+        {
+          "count": 4,
+          "value": "20.8px"
+        },
+        {
+          "count": 2,
+          "value": "48px"
+        },
+        {
+          "count": 1,
+          "value": "21.6px"
+        },
+        {
+          "count": 1,
+          "value": "21px"
+        },
+        {
+          "count": 1,
+          "value": "24px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 81,
+          "value": "400"
+        },
+        {
+          "count": 20,
+          "value": "600"
+        },
+        {
+          "count": 17,
+          "value": "700"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 95,
+          "value": "\"DM Sans\", system-ui, sans-serif"
+        },
+        {
+          "count": 23,
+          "value": "\"Playfair Display\", Georgia, serif"
+        }
+      ],
+      "max_widths": [
+        {
+          "count": 6,
+          "value": "1260px"
+        },
+        {
+          "count": 4,
+          "value": "700px"
+        },
+        {
+          "count": 2,
+          "value": "530px"
+        },
+        {
+          "count": 1,
+          "value": "760px"
+        }
+      ],
+      "radii": [
+        {
+          "count": 18,
+          "value": "30px"
+        },
+        {
+          "count": 15,
+          "value": "15px"
+        },
+        {
+          "count": 10,
+          "value": "50%"
+        },
+        {
+          "count": 8,
+          "value": "9px"
+        },
+        {
+          "count": 3,
+          "value": "12px"
+        },
+        {
+          "count": 1,
+          "value": "22px"
+        }
+      ],
+      "shadows": [],
+      "spacing": [
+        {
+          "count": 54,
+          "value": "6px"
+        },
+        {
+          "count": 33,
+          "value": "9px"
+        },
+        {
+          "count": 33,
+          "value": "8px"
+        },
+        {
+          "count": 29,
+          "value": "12px"
+        },
+        {
+          "count": 26,
+          "value": "10px"
+        },
+        {
+          "count": 24,
+          "value": "4px"
+        },
+        {
+          "count": 18,
+          "value": "1px"
+        },
+        {
+          "count": 18,
+          "value": "14px"
+        },
+        {
+          "count": 17,
+          "value": "24px"
+        },
+        {
+          "count": 16,
+          "value": "2px"
+        },
+        {
+          "count": 14,
+          "value": "3px"
+        },
+        {
+          "count": 14,
+          "value": "26px"
+        },
+        {
+          "count": 11,
+          "value": "22px"
+        },
+        {
+          "count": 10,
+          "value": "15px"
+        },
+        {
+          "count": 7,
+          "value": "16px"
+        },
+        {
+          "count": 6,
+          "value": "18px"
+        },
+        {
+          "count": 5,
+          "value": "20px"
+        },
+        {
+          "count": 5,
+          "value": "28px"
+        },
+        {
+          "count": 4,
+          "value": "5px"
+        },
+        {
+          "count": 4,
+          "value": "-1px"
+        },
+        {
+          "count": 3,
+          "value": "30px"
+        },
+        {
+          "count": 3,
+          "value": "32px"
+        },
+        {
+          "count": 2,
+          "value": "36px"
+        },
+        {
+          "count": 2,
+          "value": "35px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 50,
+          "value": "#d7acbe"
+        },
+        {
+          "count": 32,
+          "value": "#fff0f5"
+        },
+        {
+          "count": 12,
+          "value": "#ffffff"
+        },
+        {
+          "count": 8,
+          "value": "#ee83a9"
+        },
+        {
+          "count": 8,
+          "value": "#ff85d0"
+        },
+        {
+          "count": 8,
+          "value": "#e4c9e3"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes/index-html",
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 2888,
+        "sha256": "983c69f71073e2086fcaae807965dbb06cb97828441c1d783a721333f955c6ec",
+        "width": 1440
+      },
+      {
+        "css_width": 768,
+        "cut": false,
+        "file": "screenshot-768.png",
+        "height": 3001,
+        "sha256": "1519a0843ac65e74474e7540694fe147ff3e394b42774e2a6d97a996bb43b5be",
+        "width": 768
+      },
+      {
+        "css_width": 390,
+        "cut": false,
+        "file": "screenshot-390.png",
+        "height": 4624,
+        "sha256": "e95fc5be1897e038143a431dc25d241822d7d7afffeb7a7d596a8567cbdef164",
+        "width": 390
+      }
+    ],
+    "title": "Inicio · Yuri Island",
+    "url": "http://127.0.0.1:50817/index.html"
+  },
+  "summary": "Captured http://127.0.0.1:50817/index.html: 3 screenshot(s), 115 outline items, 18 headings, 10 images, 23 links, 0 forms → C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes/index-html.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "cross_origin_css",
+      "message": "CSS custom properties and breakpoints from cross-origin stylesheets can't be read."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:50817/index.html"
+    },
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes/index-html"
+    }
+  ],
+  "links": []
+}

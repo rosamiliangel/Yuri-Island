@@ -1,0 +1,61 @@
+{
+  "id": "ev_1b1c0eb81bf05995b1c290c1137e2bd17238d96fa6d62a1e6bbd0275370f8ded",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:49703/index.html"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "http://127.0.0.1:49703/index.html",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Edg/158.0.4370.45",
+    "facts": {
+      "elements": 219,
+      "forms": 0,
+      "height": 2432,
+      "images": 8,
+      "lang": "es",
+      "links": 19,
+      "ready": "complete",
+      "title": "Lecturas Florales · Inicio",
+      "url": "http://127.0.0.1:49703/index.html",
+      "width": 1425
+    },
+    "health": {
+      "errors": [],
+      "failed_requests": []
+    },
+    "title": "Lecturas Florales · Inicio",
+    "url": "http://127.0.0.1:49703/index.html"
+  },
+  "summary": "Opened http://127.0.0.1:49703/index.html: \"Lecturas Florales · Inicio\".",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "private_profile",
+      "message": "A fresh private browser: pages behind a login show their signed-out state."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:49703/index.html"
+    }
+  ],
+  "links": []
+}

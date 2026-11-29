@@ -1,0 +1,21 @@
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-28T23:31:41Z","tool":"project_pins_list","ts":1795908701}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-28T23:31:47Z","tool":"project_pins_list","ts":1795908707}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-28T23:31:48Z","tool":"project_pins_list","ts":1795908708}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-28T23:31:48Z","tool":"project_pins_list","ts":1795908708}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-28T23:31:49Z","tool":"project_pins_list","ts":1795908709}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-28T23:31:54Z","tool":"project_pins_list","ts":1795908714}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-28T23:32:05Z","tool":"project_pins_list","ts":1795908725}
+{"kind":"user_message","text":"Your last run stopped before it finished (it was paused, or the app or the computer stopped). Everything you made so far is in app/. Pick up where you left off: see what's done and what's left (your checklist and core_unknowns_show), finish the task, then build it again, fix any errors. Craft Anything checks your build after your turn. Reply with 1-3 plain sentences on what you did.","time":"2026-11-28T23:32:05Z","ts":1795908725}
+{"caller":"agent","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-28T23:32:05Z","tool":"core_investigation_show","ts":1795908725}
+{"backend":"Gemini (Google AI Studio)","code":"engine_missing","kind":"error","message":"Gemini answered 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.","time":"2026-11-28T23:32:08Z","ts":1795908728}
+{"backend":"Gemini (Google AI Studio)","cache_read_tokens":0,"cache_write_tokens":0,"cost_usd":null,"effort":"high","input_tokens":81484,"kind":"model_turn","model":"gemini-3.8-flash","output_tokens":30,"stop_reason":"tool_use","time":"2026-11-28T23:33:23Z","ts":1795908803}
+{"caller":"agent","duration_ms":43,"kind":"tool_call","ok":true,"params":{"limit":5,"offset":4,"path":"capture/page.html"},"time":"2026-11-28T23:33:23Z","tool":"build_file_read","ts":1795908803}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-28T23:33:37Z","tool":"project_pins_list","ts":1795908817}
+{"backend":"Gemini (Google AI Studio)","cache_read_tokens":0,"cache_write_tokens":0,"cost_usd":null,"effort":"high","input_tokens":83575,"kind":"model_turn","model":"gemini-3.8-flash","output_tokens":36,"stop_reason":"tool_use","time":"2026-11-28T23:37:44Z","ts":1795909064}
+{"caller":"agent","duration_ms":84,"kind":"tool_call","ok":true,"params":{"limit":300,"offset":0,"path":"capture/how-it-works.md"},"time":"2026-11-28T23:37:44Z","tool":"build_file_read","ts":1795909064}
+{"backend":"Gemini (Google AI Studio)","cache_read_tokens":83633,"cache_write_tokens":0,"cost_usd":null,"effort":"high","input_tokens":4255,"kind":"model_turn","model":"gemini-3.8-flash","output_tokens":32,"stop_reason":"tool_use","time":"2026-11-28T23:39:04Z","ts":1795909144}
+{"caller":"agent","duration_ms":32,"kind":"tool_call","ok":true,"params":{"limit":150,"offset":0,"path":"capture/capture.json"},"time":"2026-11-28T23:39:04Z","tool":"build_file_read","ts":1795909144}
+{"backend":"Gemini (Google AI Studio)","cache_read_tokens":0,"cache_write_tokens":0,"cost_usd":null,"effort":"high","input_tokens":39998,"kind":"model_turn","model":"gemini-3.8-flash","output_tokens":22,"stop_reason":"tool_use","time":"2026-11-28T23:42:25Z","ts":1795909345}
+{"caller":"agent","duration_ms":66,"kind":"tool_call","ok":true,"params":{"depth":4,"path":"capture"},"time":"2026-11-28T23:42:25Z","tool":"build_files_list","ts":1795909345}
+{"caller":"ui","duration_ms":1,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-28T23:43:20Z","tool":"project_pins_list","ts":1795909400}
+{"caller":"ui","duration_ms":0,"kind":"tool_call","ok":true,"params":{},"time":"2026-11-28T23:43:43Z","tool":"project_pins_list","ts":1795909423}

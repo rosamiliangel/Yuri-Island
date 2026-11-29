@@ -1,0 +1,1980 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "banner": 1,
+      "contentinfo": 1,
+      "main": 1,
+      "navigation": 1
+    },
+    "lang": "es",
+    "unnamed_controls": 0,
+    "unnamed_examples": []
+  },
+  "assets": {
+    "background_images": [],
+    "fonts": [
+      "https://fonts.googleapis.com/css2"
+    ],
+    "images": [
+      {
+        "alt": "Logo de Yuri Island",
+        "h": 500,
+        "src": "http://127.0.0.1:64641/covers/yuri-island-logo.png",
+        "w": 500
+      },
+      {
+        "alt": "Yuri Island: historias para disfrutar",
+        "h": 500,
+        "src": "http://127.0.0.1:64641/covers/yuri-island-logo.png",
+        "w": 500
+      },
+      {
+        "alt": "Portada ilustrada de Progammed To Love you",
+        "h": 150,
+        "src": "http://127.0.0.1:64641/covers/cover-peach.svg",
+        "w": 104
+      },
+      {
+        "alt": "Portada ilustrada de Falling Asleep Together",
+        "h": 150,
+        "src": "http://127.0.0.1:64641/covers/cover-lilac.svg",
+        "w": 104
+      },
+      {
+        "alt": "Portada ilustrada de On a Leash - Epilogos",
+        "h": 150,
+        "src": "http://127.0.0.1:64641/covers/cover-green.svg",
+        "w": 104
+      },
+      {
+        "alt": "Portada ilustrada de Let Loose",
+        "h": 150,
+        "src": "http://127.0.0.1:64641/covers/cover-night.svg",
+        "w": 104
+      }
+    ],
+    "inline_scripts": 0,
+    "requests": [
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://fonts.googleapis.com/css2"
+      },
+      {
+        "bytes": 24450,
+        "type": "link",
+        "url": "http://127.0.0.1:64641/styles.css"
+      },
+      {
+        "bytes": 173701,
+        "type": "img",
+        "url": "http://127.0.0.1:64641/covers/yuri-island-logo.png"
+      },
+      {
+        "bytes": 15021,
+        "type": "script",
+        "url": "http://127.0.0.1:64641/app.js"
+      },
+      {
+        "bytes": 1684,
+        "type": "img",
+        "url": "http://127.0.0.1:64641/covers/cover-rose.svg"
+      },
+      {
+        "bytes": 1683,
+        "type": "img",
+        "url": "http://127.0.0.1:64641/covers/cover-peach.svg"
+      },
+      {
+        "bytes": 1683,
+        "type": "img",
+        "url": "http://127.0.0.1:64641/covers/cover-green.svg"
+      },
+      {
+        "bytes": 1683,
+        "type": "img",
+        "url": "http://127.0.0.1:64641/covers/cover-lilac.svg"
+      },
+      {
+        "bytes": 1683,
+        "type": "img",
+        "url": "http://127.0.0.1:64641/covers/cover-night.svg"
+      }
+    ],
+    "scripts": [
+      "http://127.0.0.1:64641/app.js"
+    ],
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap",
+      "http://127.0.0.1:64641/styles.css"
+    ]
+  },
+  "breakpoints": [
+    {
+      "count": 1,
+      "px": 530,
+      "query": "max-width 530px"
+    },
+    {
+      "count": 1,
+      "px": 600,
+      "query": "max-width 600px"
+    },
+    {
+      "count": 1,
+      "px": 700,
+      "query": "max-width 700px"
+    },
+    {
+      "count": 1,
+      "px": 760,
+      "query": "max-width 760px"
+    },
+    {
+      "count": 2,
+      "px": 761,
+      "query": "min-width 761px"
+    },
+    {
+      "count": 2,
+      "px": 1050,
+      "query": "max-width 1050px"
+    },
+    {
+      "count": 1,
+      "px": 1051,
+      "query": "min-width 1051px"
+    }
+  ],
+  "design": {
+    "backgrounds": [
+      {
+        "count": 10,
+        "value": "#321b27"
+      },
+      {
+        "count": 5,
+        "value": "#482535"
+      },
+      {
+        "count": 4,
+        "value": "#211019bf"
+      },
+      {
+        "count": 2,
+        "value": "#211019"
+      },
+      {
+        "count": 1,
+        "value": "#321b27f0"
+      },
+      {
+        "count": 1,
+        "value": "#322040cf"
+      }
+    ],
+    "css_variables": {
+      "--blue": "#5865f2",
+      "--bright": "#ff85d0",
+      "--lilac": "#e4c9e3",
+      "--muted": "#d7acbe",
+      "--overlay": "#321b27f0",
+      "--page": "#211019",
+      "--pink": "#ee83a9",
+      "--purple": "#322040cf",
+      "--radius-card": "15px",
+      "--radius-large": "22px",
+      "--radius-medium": "12px",
+      "--radius-pill": "30px",
+      "--radius-small": "9px",
+      "--surface": "#321b27",
+      "--surface-raised": "#482535",
+      "--text": "#fff0f5"
+    },
+    "font_faces": [
+      {
+        "family": "DM Sans",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "DM Sans",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "DM Sans",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "DM Sans",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "DM Sans",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "DM Sans",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "DM Sans",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "DM Sans",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "700"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 14,
+        "value": "14.4px"
+      },
+      {
+        "count": 11,
+        "value": "16px"
+      },
+      {
+        "count": 5,
+        "value": "12.48px"
+      },
+      {
+        "count": 5,
+        "value": "12.16px"
+      },
+      {
+        "count": 4,
+        "value": "12px"
+      },
+      {
+        "count": 4,
+        "value": "21.6px"
+      },
+      {
+        "count": 4,
+        "value": "11.68px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 1,
+        "value": "20.8px"
+      },
+      {
+        "count": 1,
+        "value": "48px"
+      },
+      {
+        "count": 1,
+        "value": "23px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 26,
+        "value": "400"
+      },
+      {
+        "count": 20,
+        "value": "700"
+      },
+      {
+        "count": 6,
+        "value": "600"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 45,
+        "value": "\"DM Sans\", system-ui, sans-serif"
+      },
+      {
+        "count": 7,
+        "value": "\"Playfair Display\", Georgia, serif"
+      }
+    ],
+    "max_widths": [
+      {
+        "count": 2,
+        "value": "1260px"
+      },
+      {
+        "count": 2,
+        "value": "760px"
+      },
+      {
+        "count": 1,
+        "value": "530px"
+      },
+      {
+        "count": 1,
+        "value": "964px"
+      }
+    ],
+    "radii": [
+      {
+        "count": 15,
+        "value": "30px"
+      },
+      {
+        "count": 6,
+        "value": "50%"
+      },
+      {
+        "count": 4,
+        "value": "15px"
+      },
+      {
+        "count": 3,
+        "value": "9px"
+      },
+      {
+        "count": 1,
+        "value": "22px"
+      }
+    ],
+    "shadows": [],
+    "spacing": [
+      {
+        "count": 40,
+        "value": "6px"
+      },
+      {
+        "count": 22,
+        "value": "11px"
+      },
+      {
+        "count": 19,
+        "value": "12px"
+      },
+      {
+        "count": 17,
+        "value": "9px"
+      },
+      {
+        "count": 12,
+        "value": "1px"
+      },
+      {
+        "count": 12,
+        "value": "4px"
+      },
+      {
+        "count": 10,
+        "value": "2px"
+      },
+      {
+        "count": 9,
+        "value": "14px"
+      },
+      {
+        "count": 8,
+        "value": "24px"
+      },
+      {
+        "count": 8,
+        "value": "3px"
+      },
+      {
+        "count": 6,
+        "value": "28px"
+      },
+      {
+        "count": 6,
+        "value": "8px"
+      },
+      {
+        "count": 4,
+        "value": "10px"
+      },
+      {
+        "count": 4,
+        "value": "-1px"
+      },
+      {
+        "count": 4,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "5px"
+      },
+      {
+        "count": 2,
+        "value": "36px"
+      },
+      {
+        "count": 2,
+        "value": "35px"
+      },
+      {
+        "count": 1,
+        "value": "120px"
+      },
+      {
+        "count": 1,
+        "value": "30px"
+      },
+      {
+        "count": 1,
+        "value": "90px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 30,
+        "value": "#d7acbe"
+      },
+      {
+        "count": 7,
+        "value": "#fff0f5"
+      },
+      {
+        "count": 6,
+        "value": "#ee83a9"
+      },
+      {
+        "count": 4,
+        "value": "#ff85d0"
+      },
+      {
+        "count": 4,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#e4c9e3"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Manhuas"
+    },
+    {
+      "level": 2,
+      "text": "Biblioteca (4)"
+    },
+    {
+      "level": 3,
+      "text": "Aún no hay historias aquí"
+    },
+    {
+      "level": 2,
+      "text": "Comentarios"
+    },
+    {
+      "level": 2,
+      "text": "Staff"
+    },
+    {
+      "level": 3,
+      "text": "Objetivo del staff"
+    },
+    {
+      "level": 3,
+      "text": "Miembros"
+    },
+    {
+      "level": 2,
+      "text": "Acerca de Yuri Island"
+    },
+    {
+      "level": 2,
+      "text": "Contacto"
+    },
+    {
+      "level": 2,
+      "text": "Entra a tu cuenta"
+    }
+  ],
+  "health": {
+    "errors": [],
+    "failed_requests": []
+  },
+  "lang": "es",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "background": "#321b27f0",
+          "column": {
+            "max_w": 1260,
+            "pad": [
+              24,
+              24
+            ],
+            "w": 1260,
+            "x": 83
+          },
+          "h": 118,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 1425,
+          "y": 0
+        },
+        {
+          "gap": 5,
+          "h": 85,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "nav",
+          "w": 673,
+          "y": 15
+        },
+        {
+          "column": {
+            "max_w": 1260,
+            "pad": [
+              24,
+              24
+            ],
+            "w": 1260,
+            "x": 83
+          },
+          "h": 1177,
+          "heading": "Manhuas",
+          "pad": [
+            30,
+            24,
+            90,
+            24
+          ],
+          "per_row": 4,
+          "tag": "main",
+          "w": 1260,
+          "y": 118
+        },
+        {
+          "background": "#322040cf",
+          "column": {
+            "max_w": 760,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 760,
+            "x": 144
+          },
+          "gap": 28,
+          "h": 418,
+          "heading": "Manhuas",
+          "pad": [
+            28,
+            36,
+            28,
+            36
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 1212,
+          "y": 176
+        },
+        {
+          "background": "#321b27",
+          "h": 463,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 226,
+          "y": 742
+        },
+        {
+          "background": "#321b27",
+          "h": 463,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 226,
+          "y": 742
+        },
+        {
+          "background": "#321b27",
+          "h": 463,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 226,
+          "y": 742
+        },
+        {
+          "background": "#321b27",
+          "h": 463,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 226,
+          "y": 742
+        },
+        {
+          "background": "#321b27",
+          "h": 203,
+          "pad": [
+            35,
+            20,
+            35,
+            20
+          ],
+          "per_row": 1,
+          "tag": "footer",
+          "w": 1425,
+          "y": 1295
+        }
+      ],
+      "page_h": 1498,
+      "page_w": 1425,
+      "type": {
+        "body": 16,
+        "h1": 48,
+        "h2": 23,
+        "h3": 0
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "background": "#321b27f0",
+          "column": {
+            "max_w": 1260,
+            "pad": [
+              18,
+              18
+            ],
+            "w": 753,
+            "x": 0
+          },
+          "h": 374,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "header",
+          "w": 753,
+          "y": 0
+        },
+        {
+          "gap": 5,
+          "h": 342,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "nav",
+          "w": 166,
+          "y": 15
+        },
+        {
+          "column": {
+            "max_w": 1260,
+            "pad": [
+              24,
+              24
+            ],
+            "w": 753,
+            "x": 0
+          },
+          "h": 998,
+          "heading": "Manhuas",
+          "pad": [
+            30,
+            24,
+            90,
+            24
+          ],
+          "per_row": 4,
+          "tag": "main",
+          "w": 753,
+          "y": 374
+        },
+        {
+          "background": "#322040cf",
+          "column": {
+            "max_w": 760,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 351,
+            "x": 61
+          },
+          "gap": 28,
+          "h": 288,
+          "heading": "Manhuas",
+          "pad": [
+            28,
+            36,
+            28,
+            36
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 705,
+          "y": 432
+        },
+        {
+          "background": "#321b27",
+          "h": 414,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 166,
+          "y": 868
+        },
+        {
+          "background": "#321b27",
+          "h": 414,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 166,
+          "y": 868
+        },
+        {
+          "background": "#321b27",
+          "h": 414,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 166,
+          "y": 868
+        },
+        {
+          "background": "#321b27",
+          "h": 414,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 166,
+          "y": 868
+        },
+        {
+          "background": "#321b27",
+          "h": 183,
+          "pad": [
+            35,
+            20,
+            35,
+            20
+          ],
+          "per_row": 1,
+          "tag": "footer",
+          "w": 753,
+          "y": 1372
+        }
+      ],
+      "page_h": 1555,
+      "page_w": 753,
+      "type": {
+        "body": 16,
+        "h1": 32,
+        "h2": 23,
+        "h3": 0
+      },
+      "width": 768
+    },
+    {
+      "blocks": [
+        {
+          "background": "#321b27f0",
+          "column": {
+            "max_w": 1260,
+            "pad": [
+              14,
+              14
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 167,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "header",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "gap": 5,
+          "h": 82,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "nav",
+          "w": 362,
+          "y": 72
+        },
+        {
+          "column": {
+            "max_w": 1260,
+            "pad": [
+              14,
+              14
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 1661,
+          "heading": "Manhuas",
+          "pad": [
+            18,
+            14,
+            70,
+            14
+          ],
+          "per_row": 2,
+          "tag": "main",
+          "w": 390,
+          "y": 167
+        },
+        {
+          "background": "#322040cf",
+          "column": {
+            "max_w": 760,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 320,
+            "x": 35
+          },
+          "gap": 28,
+          "h": 525,
+          "heading": "Manhuas",
+          "pad": [
+            24,
+            20,
+            24,
+            20
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 362,
+          "y": 213
+        },
+        {
+          "background": "#321b27",
+          "h": 401,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 176,
+          "y": 965
+        },
+        {
+          "background": "#321b27",
+          "h": 401,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 176,
+          "y": 965
+        },
+        {
+          "background": "#321b27",
+          "h": 381,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 176,
+          "y": 1377
+        },
+        {
+          "background": "#321b27",
+          "h": 381,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 176,
+          "y": 1377
+        },
+        {
+          "background": "#321b27",
+          "h": 222,
+          "pad": [
+            35,
+            20,
+            35,
+            20
+          ],
+          "per_row": 2,
+          "tag": "footer",
+          "w": 390,
+          "y": 1828
+        }
+      ],
+      "page_h": 2050,
+      "page_w": 390,
+      "type": {
+        "body": 14,
+        "h1": 32,
+        "h2": 22,
+        "h3": 0
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "http://127.0.0.1:64641/index.html",
+      "text": "Yuri Island"
+    },
+    {
+      "href": "http://127.0.0.1:64641/index.html",
+      "text": "Inicio"
+    },
+    {
+      "href": "http://127.0.0.1:64641/mangas.html",
+      "text": "Mangas"
+    },
+    {
+      "href": "http://127.0.0.1:64641/manhuas.html",
+      "text": "Manhuas"
+    },
+    {
+      "href": "http://127.0.0.1:64641/manhwas.html",
+      "text": "Manhwas"
+    },
+    {
+      "href": "http://127.0.0.1:64641/index.html#oel",
+      "text": "Oel"
+    },
+    {
+      "href": "http://127.0.0.1:64641/index.html#ricolinos",
+      "text": "Ricolinos"
+    },
+    {
+      "href": "http://127.0.0.1:64641/index.html#favoritos",
+      "text": "Favoritos"
+    },
+    {
+      "href": "http://127.0.0.1:64641/index.html#staff",
+      "text": "Staff"
+    },
+    {
+      "href": "http://127.0.0.1:64641/index.html#acerca",
+      "text": "Acerca de Yuri Island"
+    },
+    {
+      "href": "http://127.0.0.1:64641/index.html#contacto",
+      "text": "Contacto"
+    },
+    {
+      "href": "http://127.0.0.1:64641/index.html#comunidad",
+      "text": "Comunidad"
+    },
+    {
+      "href": "mailto:hola@lecturas.example",
+      "text": "Enviar un mensaje →"
+    },
+    {
+      "href": "https://discord.gg/gWejaAQFSQ",
+      "text": "Discord ↗"
+    },
+    {
+      "href": "https://www.facebook.com/profile.php?id=61559516623457&mibextid=ZbWKwL",
+      "text": "Facebook ↗"
+    }
+  ],
+  "meta": {
+    "description": "Explora historias ilustradas por capítulos.",
+    "icons": [
+      "http://127.0.0.1:64641/favicon.svg"
+    ],
+    "og_image": "",
+    "og_title": "",
+    "theme_color": "#211019"
+  },
+  "outline": [
+    {
+      "background": "#321b27f0",
+      "box": {
+        "h": 118,
+        "w": 1425,
+        "x": 0,
+        "y": 0
+      },
+      "class": "site-header",
+      "color": "#fff0f5",
+      "depth": 2,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "header"
+    },
+    {
+      "box": {
+        "h": 52,
+        "w": 178,
+        "x": 107,
+        "y": 33
+      },
+      "class": "brand",
+      "color": "#ee83a9",
+      "depth": 4,
+      "font": "24px 700",
+      "href": "http://127.0.0.1:64641/index.html",
+      "tag": "a",
+      "text": "Yuri Island"
+    },
+    {
+      "alt": "Logo de Yuri Island",
+      "box": {
+        "h": 52,
+        "w": 52,
+        "x": 107,
+        "y": 33
+      },
+      "class": "brand-mark",
+      "color": "#ee83a9",
+      "depth": 5,
+      "font": "24px 700",
+      "src": "http://127.0.0.1:64641/covers/yuri-island-logo.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 85,
+        "w": 673,
+        "x": 299,
+        "y": 15
+      },
+      "class": "nav",
+      "color": "#fff0f5",
+      "depth": 4,
+      "display": "flex",
+      "flex": "row",
+      "font": "16px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 62,
+        "x": 299,
+        "y": 15
+      },
+      "class": "nav-link",
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "14.4px 700",
+      "href": "http://127.0.0.1:64641/index.html",
+      "tag": "a",
+      "text": "Inicio"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 79,
+        "x": 366,
+        "y": 15
+      },
+      "class": "nav-link",
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "14.4px 700",
+      "href": "http://127.0.0.1:64641/mangas.html",
+      "tag": "a",
+      "text": "Mangas"
+    },
+    {
+      "background": "#482535",
+      "box": {
+        "h": 40,
+        "w": 88,
+        "x": 450,
+        "y": 15
+      },
+      "class": "nav-link active",
+      "color": "#ee83a9",
+      "depth": 5,
+      "font": "14.4px 700",
+      "href": "http://127.0.0.1:64641/manhuas.html",
+      "tag": "a",
+      "text": "Manhuas"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 91,
+        "x": 543,
+        "y": 15
+      },
+      "class": "nav-link",
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "14.4px 700",
+      "href": "http://127.0.0.1:64641/manhwas.html",
+      "tag": "a",
+      "text": "Manhwas"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 48,
+        "x": 638,
+        "y": 15
+      },
+      "class": "nav-link",
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "14.4px 700",
+      "href": "http://127.0.0.1:64641/index.html#oel",
+      "tag": "a",
+      "text": "Oel"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 88,
+        "x": 691,
+        "y": 15
+      },
+      "class": "nav-link",
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "14.4px 700",
+      "href": "http://127.0.0.1:64641/index.html#ricolinos",
+      "tag": "a",
+      "text": "Ricolinos"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 89,
+        "x": 784,
+        "y": 15
+      },
+      "class": "nav-link",
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "14.4px 700",
+      "href": "http://127.0.0.1:64641/index.html#favoritos",
+      "tag": "a",
+      "text": "Favoritos"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 58,
+        "x": 877,
+        "y": 15
+      },
+      "class": "nav-link",
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "14.4px 700",
+      "href": "http://127.0.0.1:64641/index.html#staff",
+      "tag": "a",
+      "text": "Staff"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 172,
+        "x": 299,
+        "y": 60
+      },
+      "class": "nav-link",
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "14.4px 700",
+      "href": "http://127.0.0.1:64641/index.html#acerca",
+      "tag": "a",
+      "text": "Acerca de Yuri Island"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 90,
+        "x": 476,
+        "y": 60
+      },
+      "class": "nav-link",
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "14.4px 700",
+      "href": "http://127.0.0.1:64641/index.html#contacto",
+      "tag": "a",
+      "text": "Contacto"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 106,
+        "x": 572,
+        "y": 60
+      },
+      "class": "nav-link",
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "14.4px 700",
+      "href": "http://127.0.0.1:64641/index.html#comunidad",
+      "tag": "a",
+      "text": "Comunidad"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 161,
+        "x": 986,
+        "y": 47
+      },
+      "class": "account-button",
+      "color": "#ee83a9",
+      "depth": 5,
+      "font": "14.4px 700",
+      "id": "account-button",
+      "tag": "button",
+      "text": "Entrar / Crear cuenta"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 40,
+        "x": 1159,
+        "y": 39
+      },
+      "class": "icon-button",
+      "color": "#fff0f5",
+      "depth": 5,
+      "font": "20.8px 400",
+      "id": "theme-toggle",
+      "tag": "button",
+      "text": "☼"
+    },
+    {
+      "box": {
+        "h": 1177,
+        "w": 1260,
+        "x": 83,
+        "y": 118
+      },
+      "class": "shell catalog-main",
+      "color": "#fff0f5",
+      "depth": 2,
+      "display": "block",
+      "font": "16px 400",
+      "id": "catalog",
+      "tag": "main"
+    },
+    {
+      "background": "#322040cf",
+      "box": {
+        "h": 418,
+        "w": 1212,
+        "x": 107,
+        "y": 176
+      },
+      "class": "intro",
+      "color": "#fff0f5",
+      "depth": 3,
+      "display": "flex",
+      "flex": "row",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 54,
+        "w": 760,
+        "x": 144,
+        "y": 344
+      },
+      "color": "#fff0f5",
+      "depth": 5,
+      "font": "48px 600",
+      "id": "page-title",
+      "tag": "h1",
+      "text": "Manhuas"
+    },
+    {
+      "box": {
+        "h": 50,
+        "w": 530,
+        "x": 144,
+        "y": 410
+      },
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Mangas, Manhuas, Manhwas, Oel y Ricolinos en un solo lugar: un rincón para tu próxima lectura."
+    },
+    {
+      "alt": "Yuri Island: historias para disfrutar",
+      "box": {
+        "h": 360,
+        "w": 360,
+        "x": 922,
+        "y": 205
+      },
+      "class": "intro-art",
+      "color": "#fff0f5",
+      "depth": 4,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:64641/covers/yuri-island-logo.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 719,
+        "x": 144,
+        "y": 633
+      },
+      "color": "#fff0f5",
+      "depth": 5,
+      "font": "14.4px 400",
+      "id": "search",
+      "name": "",
+      "placeholder": "Busca por título, autora o género…",
+      "tag": "input",
+      "type": "search"
+    },
+    {
+      "background": "#321b27",
+      "box": {
+        "h": 20,
+        "w": 184,
+        "x": 904,
+        "y": 635
+      },
+      "color": "#fff0f5",
+      "depth": 5,
+      "font": "14.4px 400",
+      "id": "status",
+      "name": "",
+      "placeholder": "",
+      "tag": "select",
+      "text": "Todos los estados En emisión Finalizada Pausada",
+      "type": "select-one"
+    },
+    {
+      "background": "#321b27",
+      "box": {
+        "h": 20,
+        "w": 184,
+        "x": 1124,
+        "y": 635
+      },
+      "color": "#fff0f5",
+      "depth": 5,
+      "font": "14.4px 400",
+      "id": "sort",
+      "name": "",
+      "placeholder": "",
+      "tag": "select",
+      "text": "Más recientes Título A–Z Más capítulos",
+      "type": "select-one"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 129,
+        "x": 107,
+        "y": 692
+      },
+      "color": "#fff0f5",
+      "depth": 4,
+      "font": "23px 600",
+      "id": "library-heading",
+      "tag": "h2",
+      "text": "Biblioteca (4)"
+    },
+    {
+      "background": "#321b27",
+      "box": {
+        "h": 463,
+        "w": 226,
+        "x": 107,
+        "y": 742
+      },
+      "class": "card",
+      "color": "#fff0f5",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 325,
+        "w": 224,
+        "x": 108,
+        "y": 743
+      },
+      "class": "cover-hit",
+      "color": "#000000",
+      "depth": 5,
+      "font": "16px 400",
+      "tag": "button",
+      "text": "Manhua"
+    },
+    {
+      "alt": "Portada ilustrada de Progammed To Love you",
+      "box": {
+        "h": 325,
+        "w": 224,
+        "x": 108,
+        "y": 743
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:64641/covers/cover-peach.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 30,
+        "w": 30,
+        "x": 290,
+        "y": 1079
+      },
+      "class": "heart",
+      "color": "#ff85d0",
+      "depth": 7,
+      "font": "21.6px 700",
+      "tag": "button",
+      "text": "♡"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 200,
+        "x": 120,
+        "y": 1113
+      },
+      "class": "card-title",
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "16px 600",
+      "tag": "button",
+      "text": "Progammed To Love you"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 200,
+        "x": 120,
+        "y": 1137
+      },
+      "color": "#d7acbe",
+      "depth": 6,
+      "font": "12.48px 400",
+      "tag": "p",
+      "text": "Sci-Fi · Romance Girls' Love"
+    },
+    {
+      "background": "#321b27",
+      "box": {
+        "h": 463,
+        "w": 226,
+        "x": 353,
+        "y": 742
+      },
+      "class": "card",
+      "color": "#fff0f5",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 325,
+        "w": 224,
+        "x": 354,
+        "y": 743
+      },
+      "class": "cover-hit",
+      "color": "#000000",
+      "depth": 5,
+      "font": "16px 400",
+      "tag": "button",
+      "text": "Manhua"
+    },
+    {
+      "alt": "Portada ilustrada de Falling Asleep Together",
+      "box": {
+        "h": 325,
+        "w": 224,
+        "x": 354,
+        "y": 743
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:64641/covers/cover-lilac.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 30,
+        "w": 30,
+        "x": 536,
+        "y": 1079
+      },
+      "class": "heart",
+      "color": "#ff85d0",
+      "depth": 7,
+      "font": "21.6px 700",
+      "tag": "button",
+      "text": "♡"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 200,
+        "x": 366,
+        "y": 1113
+      },
+      "class": "card-title",
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "16px 600",
+      "tag": "button",
+      "text": "Falling Asleep Together"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 200,
+        "x": 366,
+        "y": 1137
+      },
+      "color": "#d7acbe",
+      "depth": 6,
+      "font": "12.48px 400",
+      "tag": "p",
+      "text": "Yuri · Drama"
+    },
+    {
+      "background": "#321b27",
+      "box": {
+        "h": 463,
+        "w": 226,
+        "x": 599,
+        "y": 742
+      },
+      "class": "card",
+      "color": "#fff0f5",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 325,
+        "w": 224,
+        "x": 600,
+        "y": 743
+      },
+      "class": "cover-hit",
+      "color": "#000000",
+      "depth": 5,
+      "font": "16px 400",
+      "tag": "button",
+      "text": "Manhua"
+    },
+    {
+      "alt": "Portada ilustrada de On a Leash - Epilogos",
+      "box": {
+        "h": 325,
+        "w": 224,
+        "x": 600,
+        "y": 743
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:64641/covers/cover-green.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 30,
+        "w": 30,
+        "x": 782,
+        "y": 1079
+      },
+      "class": "heart",
+      "color": "#ff85d0",
+      "depth": 7,
+      "font": "21.6px 700",
+      "tag": "button",
+      "text": "♡"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 200,
+        "x": 612,
+        "y": 1113
+      },
+      "class": "card-title",
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "16px 600",
+      "tag": "button",
+      "text": "On a Leash - Epilogos"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 200,
+        "x": 612,
+        "y": 1137
+      },
+      "color": "#d7acbe",
+      "depth": 6,
+      "font": "12.48px 400",
+      "tag": "p",
+      "text": "Yuri · Drama"
+    },
+    {
+      "background": "#321b27",
+      "box": {
+        "h": 463,
+        "w": 226,
+        "x": 845,
+        "y": 742
+      },
+      "class": "card",
+      "color": "#fff0f5",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 325,
+        "w": 224,
+        "x": 846,
+        "y": 743
+      },
+      "class": "cover-hit",
+      "color": "#000000",
+      "depth": 5,
+      "font": "16px 400",
+      "tag": "button",
+      "text": "Manhua"
+    },
+    {
+      "alt": "Portada ilustrada de Let Loose",
+      "box": {
+        "h": 325,
+        "w": 224,
+        "x": 846,
+        "y": 743
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:64641/covers/cover-night.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 30,
+        "w": 30,
+        "x": 1028,
+        "y": 1079
+      },
+      "class": "heart",
+      "color": "#ff85d0",
+      "depth": 7,
+      "font": "21.6px 700",
+      "tag": "button",
+      "text": "♡"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 200,
+        "x": 858,
+        "y": 1113
+      },
+      "class": "card-title",
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "16px 600",
+      "tag": "button",
+      "text": "Let Loose"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 200,
+        "x": 858,
+        "y": 1137
+      },
+      "color": "#d7acbe",
+      "depth": 6,
+      "font": "12.48px 400",
+      "tag": "p",
+      "text": "Yuri · Romance"
+    },
+    {
+      "background": "#321b27",
+      "box": {
+        "h": 203,
+        "w": 1425,
+        "x": 0,
+        "y": 1295
+      },
+      "class": "site-footer",
+      "color": "#d7acbe",
+      "depth": 2,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "footer"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 1385,
+        "x": 20,
+        "y": 1330
+      },
+      "color": "#d7acbe",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Todos los derechos reservados a Yuri Island"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 1385,
+        "x": 20,
+        "y": 1362
+      },
+      "color": "#d7acbe",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Visitas a la web: 1437"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 76,
+        "x": 617,
+        "y": 1438
+      },
+      "color": "#ee83a9",
+      "depth": 4,
+      "font": "16px 700",
+      "href": "https://discord.gg/gWejaAQFSQ",
+      "tag": "a",
+      "text": "Discord ↗"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 92,
+        "x": 717,
+        "y": 1438
+      },
+      "color": "#ee83a9",
+      "depth": 4,
+      "font": "16px 700",
+      "href": "https://www.facebook.com/profile.php?id=61559516623457&mibextid=ZbWKwL",
+      "tag": "a",
+      "text": "Facebook ↗"
+    }
+  ],
+  "page": {
+    "h": 1498,
+    "w": 1425
+  },
+  "text": "Yuri Island Inicio Mangas Manhuas Manhwas Oel Ricolinos Favoritos Staff Acerca de Yuri Island Contacto Comunidad Entrar / Crear cuenta ☼ ✿ BIBLIOTECA ILUSTRADA Manhuas Mangas, Manhuas, Manhwas, Oel y Ricolinos en un solo lugar: un rincón para tu próxima lectura. ⌕ Filtrar por estado Todos los estados En emisión Finalizada Pausada Ordenar obras Más recientes Título A–Z Más capítulos Biblioteca (4) Manhua Manhua En emisión ♡ Progammed To Love you Sci-Fi · Romance Girls' Love 4 capítulos · 21 visitas Manhua En emisión ♡ Falling Asleep Together Yuri · Drama 4 capítulos · 47 visitas Manhua Finalizada ♡ On a Leash - Epilogos Yuri · Drama 15 capítulos · 54 visitas Manhua En emisión ♡ Let Loose Yuri · Romance 13 capítulos · 73 visitas Todos los derechos reservados a Yuri Island Visitas a la web: 1437 Una visita por navegador al día. Las visitas por obra aparecen en sus fichas. Discord ↗ Facebook ↗",
+  "title": "Manhuas · Yuri Island",
+  "unreadable_stylesheets": 1,
+  "url": "http://127.0.0.1:64641/manhuas.html",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}

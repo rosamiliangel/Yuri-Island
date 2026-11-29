@@ -1,0 +1,54 @@
+{
+  "id": "ev_069f66559c32e066bd8a18a102fb24a823167b0e227bf2c67c0115f8d971a171",
+  "subject": {
+    "kind": "text",
+    "sha256": "fc2ed2818ce77ac4a3650173e5c0ad893b3483f980464e9bc1ee618f925dbd5c",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 180,
+    "offset": 450,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\manhwas-html\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 31656,
+    "lines": 180,
+    "more": true,
+    "offset": 450,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\manhwas-html\\capture.json",
+    "replaced_sequences": 0,
+    "text": "      {\n        \"count\": 4,\n        \"value\": \"20px\"\n      },\n      {\n        \"count\": 4,\n        \"value\": \"2px\"\n      },\n      {\n        \"count\": 4,\n        \"value\": \"-1px\"\n      },\n      {\n        \"count\": 3,\n        \"value\": \"4px\"\n      },\n      {\n        \"count\": 2,\n        \"value\": \"5px\"\n      },\n      {\n        \"count\": 2,\n        \"value\": \"36px\"\n      },\n      {\n        \"count\": 2,\n        \"value\": \"3px\"\n      },\n      {\n        \"count\": 2,\n        \"value\": \"35px\"\n      },\n      {\n        \"count\": 1,\n        \"value\": \"30px\"\n      },\n      {\n        \"count\": 1,\n        \"value\": \"90px\"\n      }\n    ],\n    \"text_colors\": [\n      {\n        \"count\": 21,\n        \"value\": \"#d7acbe\"\n      },\n      {\n        \"count\": 7,\n        \"value\": \"#fff0f5\"\n      },\n      {\n        \"count\": 3,\n        \"value\": \"#ee83a9\"\n      },\n      {\n        \"count\": 1,\n        \"value\": \"#ff85d0\"\n      },\n      {\n        \"count\": 1,\n        \"value\": \"#ffffff\"\n      },\n      {\n        \"count\": 1,\n        \"value\": \"#e4c9e3\"\n      }\n    ]\n  },\n  \"forms\": [],\n  \"headings\": [\n    {\n      \"level\": 1,\n      \"text\": \"Manhwas\"\n    },\n    {\n      \"level\": 2,\n      \"text\": \"Biblioteca (1)\"\n    },\n    {\n      \"level\": 3,\n      \"text\": \"Aún no hay historias aquí\"\n    },\n    {\n      \"level\": 2,\n      \"text\": \"Comentarios\"\n    },\n    {\n      \"level\": 2,\n      \"text\": \"Staff\"\n    },\n    {\n      \"level\": 3,\n      \"text\": \"Objetivo del staff\"\n    },\n    {\n      \"level\": 3,\n      \"text\": \"Miembros\"\n    },\n    {\n      \"level\": 2,\n      \"text\": \"Acerca de Yuri Island\"\n    },\n    {\n      \"level\": 2,\n      \"text\": \"Contacto\"\n    },\n    {\n      \"level\": 2,\n      \"text\": \"\"\n    },\n    {\n      \"level\": 3,\n      \"text\": \"Capítulos\"\n    },\n    {\n      \"level\": 2,\n      \"text\": \"Entra a tu cuenta\"\n    }\n  ],\n  \"health\": {\n    \"errors\": [],\n    \"failed_requests\": []\n  },\n  \"lang\": \"es\",\n  \"layouts\": [\n    {\n      \"blocks\": [\n        {\n          \"background\": \"#321b27f0\",\n          \"column\": {\n            \"max_w\": 1260,\n            \"pad\": [\n              0,\n              0\n            ],\n            \"w\": 1260,\n            \"x\": 83\n          },\n          \"h\": 118,\n          \"pad\": [\n            0,\n            0,\n            0,\n            0\n          ],\n          \"per_row\": 1,\n          \"tag\": \"header\",\n          \"w\": 1425,\n          \"y\": 0\n        },\n        {\n          \"gap\": 5,\n          \"h\": 78,\n          \"pad\": [\n            0,\n            0,\n            0,\n            0\n          ],\n          \"per_row\": 1,\n          \"tag\": \"nav\",\n          \"w\": 840,\n          \"y\": 20\n        },\n        {\n          \"column\": {\n            \"max_w\": 1260,\n            \"pad\": [\n              24,\n              24\n            ],\n            \"w\": 1260,\n            \"x\": 83\n          },\n          \"h\": 1182,\n          \"heading\": \"Manhwas\",\n          \"pad\": [\n            30,\n            24,\n            90,\n",
+    "total_lines": 1604
+  },
+  "summary": "capture.json: lines 451–630 of 1604 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 180,
+    "total": 1604,
+    "next_offset": 630
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\manhwas-html\\capture.json"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,67 @@
+{
+  "id": "ev_84dc8d9ed16530ca6f331499c1d887d152b36bf7899fe785a277256102bb33b8",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:50476/manhuas.html"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "http://127.0.0.1:50476/manhuas.html",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Edg/158.0.4370.45",
+    "facts": {
+      "elements": 116,
+      "forms": 0,
+      "height": 1035,
+      "images": 3,
+      "lang": "es",
+      "links": 15,
+      "ready": "complete",
+      "title": "Manhuas · Yuri Island",
+      "url": "http://127.0.0.1:50476/manhuas.html",
+      "width": 1425
+    },
+    "health": {
+      "errors": [
+        {
+          "kind": "script",
+          "text": "SyntaxError: Unexpected token '{'",
+          "url": "http://127.0.0.1:50476/app.js"
+        }
+      ],
+      "failed_requests": []
+    },
+    "title": "Manhuas · Yuri Island",
+    "url": "http://127.0.0.1:50476/manhuas.html"
+  },
+  "summary": "Opened http://127.0.0.1:50476/manhuas.html: \"Manhuas · Yuri Island\". While loading: 1 error(s), 0 failed request(s).",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "private_profile",
+      "message": "A fresh private browser: pages behind a login show their signed-out state."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:50476/manhuas.html"
+    }
+  ],
+  "links": []
+}

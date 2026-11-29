@@ -1,0 +1,54 @@
+{
+  "id": "ev_364a32a8446b2a3c5234909f8672f6bc88041861d03fc8acf871e34d8dd903aa",
+  "subject": {
+    "kind": "text",
+    "sha256": "f98de5dca2c4b07c371137446f763dfade9abd2b09a28115029e6cf1114b0fef",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 180,
+    "offset": 710,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\mangas-html\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 38272,
+    "lines": 180,
+    "more": true,
+    "offset": 710,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\mangas-html\\capture.json",
+    "replaced_sequences": 0,
+    "text": "    {\n      \"level\": 2,\n      \"text\": \"Staff\"\n    },\n    {\n      \"level\": 3,\n      \"text\": \"Objetivo del staff\"\n    },\n    {\n      \"level\": 3,\n      \"text\": \"Miembros\"\n    },\n    {\n      \"level\": 2,\n      \"text\": \"Acerca de Yuri Island\"\n    },\n    {\n      \"level\": 2,\n      \"text\": \"Contacto\"\n    },\n    {\n      \"level\": 2,\n      \"text\": \"Entra a tu cuenta\"\n    }\n  ],\n  \"health\": {\n    \"errors\": [],\n    \"failed_requests\": [\n      {\n        \"status\": 500,\n        \"type\": \"Image\",\n        \"url\": \"https://yuri-island.com/api/media/1d6cb86f-9f42-4649-b437-5930ab04720d\"\n      },\n      {\n        \"status\": 500,\n        \"type\": \"Image\",\n        \"url\": \"https://yuri-island.com/api/media/e9d50285-3cd7-4bc7-b9f4-57d7f3836aea\"\n      }\n    ]\n  },\n  \"lang\": \"es\",\n  \"layouts\": [\n    {\n      \"blocks\": [\n        {\n          \"background\": \"#321b27f0\",\n          \"column\": {\n            \"max_w\": 1260,\n            \"pad\": [\n              24,\n              24\n            ],\n            \"w\": 1260,\n            \"x\": 83\n          },\n          \"h\": 117,\n          \"pad\": [\n            0,\n            0,\n            0,\n            0\n          ],\n          \"per_row\": 1,\n          \"tag\": \"header\",\n          \"w\": 1425,\n          \"y\": 0\n        },\n        {\n          \"gap\": 5,\n          \"h\": 86,\n          \"pad\": [\n            0,\n            0,\n            0,\n            0\n          ],\n          \"per_row\": 2,\n          \"tag\": \"nav\",\n          \"w\": 673,\n          \"y\": 15\n        },\n        {\n          \"column\": {\n            \"max_w\": 1260,\n            \"pad\": [\n              24,\n              24\n            ],\n            \"w\": 1260,\n            \"x\": 83\n          },\n          \"h\": 1208,\n          \"heading\": \"Mangas\",\n          \"pad\": [\n            30,\n            24,\n            90,\n            24\n          ],\n          \"per_row\": 2,\n          \"tag\": \"main\",\n          \"w\": 1260,\n          \"y\": 117\n        },\n        {\n          \"column\": {\n            \"max_w\": 760,\n            \"pad\": [\n              0,\n              0\n            ],\n            \"w\": 446,\n            \"x\": 144\n          },\n          \"gap\": 28,\n          \"h\": 418,\n          \"heading\": \"Mangas\",\n          \"pad\": [\n            28,\n            36,\n            28,\n            36\n          ],\n          \"per_row\": 1,\n          \"tag\": \"section\",\n          \"w\": 1212,\n          \"y\": 175\n        },\n        {\n          \"background\": \"#321b27\",\n          \"h\": 488,\n          \"pad\": [\n            0,\n            0,\n            0,\n            0\n          ],\n          \"per_row\": 1,\n          \"tag\": \"article\",\n          \"w\": 226,\n          \"y\": 746\n        },\n        {\n          \"background\": \"#321b27\",\n          \"h\": 488,\n          \"pad\": [\n            0,\n            0,\n            0,\n            0\n          ],\n          \"per_row\": 1,\n          \"tag\": \"article\",\n          \"w\": 226,\n          \"y\": 746\n        },\n        {\n          \"background\": \"#321b27\",\n          \"h\": 202,\n          \"pad\": [\n            35,\n            20,\n            35,\n            20\n          ],\n          \"per_row\": 1,\n          \"tag\": \"footer\",\n          \"w\": 1425,\n          \"y\": 1325\n        }\n      ],\n      \"page_h\": 1527,\n      \"page_w\": 1425,\n      \"type\": {\n        \"body\": 16,\n        \"h1\": 48,\n        \"h2\": 23,\n        \"h3\": 0\n      },\n      \"width\": 1440\n",
+    "total_lines": 1908
+  },
+  "summary": "capture.json: lines 711–890 of 1908 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 180,
+    "total": 1908,
+    "next_offset": 890
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\mangas-html\\capture.json"
+    }
+  ],
+  "links": []
+}

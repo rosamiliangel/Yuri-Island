@@ -1,0 +1,54 @@
+{
+  "id": "ev_53f2f8fc5056177fc8b70356ca7e5795647df7b3269625fcf987d86071bc4b5c",
+  "subject": {
+    "kind": "text",
+    "sha256": "5fd2573ab35fdd319346d359a8706f118c58d4a1fdb0826a7659754b423362e2",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 100,
+    "offset": 1500,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\mangas-html\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 35368,
+    "lines": 100,
+    "more": true,
+    "offset": 1500,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\mangas-html\\capture.json",
+    "replaced_sequences": 0,
+    "text": "      \"box\": {\n        \"h\": 20,\n        \"w\": 184,\n        \"x\": 904,\n        \"y\": 635\n      },\n      \"color\": \"#fff0f5\",\n      \"depth\": 6,\n      \"font\": \"14.4px 400\",\n      \"id\": \"status\",\n      \"name\": \"\",\n      \"placeholder\": \"\",\n      \"tag\": \"select\",\n      \"text\": \"Todos los estados En emisión Finalizada Pausada\",\n      \"type\": \"select-one\"\n    },\n    {\n      \"background\": \"#321b27\",\n      \"box\": {\n        \"h\": 20,\n        \"w\": 184,\n        \"x\": 1124,\n        \"y\": 635\n      },\n      \"color\": \"#fff0f5\",\n      \"depth\": 6,\n      \"font\": \"14.4px 400\",\n      \"id\": \"sort\",\n      \"name\": \"\",\n      \"placeholder\": \"\",\n      \"tag\": \"select\",\n      \"text\": \"Más recientes Título A–Z Más capítulos\",\n      \"type\": \"select-one\"\n    },\n    {\n      \"box\": {\n        \"h\": 36,\n        \"w\": 129,\n        \"x\": 107,\n        \"y\": 692\n      },\n      \"color\": \"#fff0f5\",\n      \"depth\": 5,\n      \"font\": \"23px 600\",\n      \"id\": \"library-heading\",\n      \"tag\": \"h2\",\n      \"text\": \"Biblioteca (2)\"\n    },\n    {\n      \"background\": \"#321b27\",\n      \"box\": {\n        \"h\": 489,\n        \"w\": 226,\n        \"x\": 480,\n        \"y\": 742\n      },\n      \"class\": \"card\",\n      \"color\": \"#fff0f5\",\n      \"depth\": 5,\n      \"display\": \"block\",\n      \"font\": \"16px 400\",\n      \"tag\": \"article\"\n    },\n    {\n      \"box\": {\n        \"h\": 329,\n        \"w\": 224,\n        \"x\": 481,\n        \"y\": 743\n      },\n      \"class\": \"cover-hit\",\n      \"color\": \"#000000\",\n      \"depth\": 6,\n      \"font\": \"16px 400\",\n      \"tag\": \"button\",\n      \"text\": \"Manga\"\n    },\n    {\n      \"alt\": \"Portada ilustrada de Lemon Pie Night\",\n      \"box\": {\n        \"h\": 329,\n        \"w\": 224,\n        \"x\": 481,\n        \"y\": 743\n      },\n      \"color\": \"#000000\",\n      \"depth\": 8,\n      \"font\": \"16px 400\",\n      \"src\": \"http://127.0.0.1:58494/covers/cover-rose.svg\",\n      \"tag\": \"img\"\n    },\n    {\n      \"box\": {\n        \"h\": 30,\n        \"w\": 30,\n        \"x\": 663,\n        \"y\": 1084\n      },\n      \"class\": \"heart\",\n      \"color\": \"#ff85d0\",\n",
+    "total_lines": 1799
+  },
+  "summary": "capture.json: lines 1501–1600 of 1799 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 100,
+    "total": 1799,
+    "next_offset": 1600
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\mangas-html\\capture.json"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,72 @@
+{
+  "id": "ev_9de1a39b26798deb91d61bde518e71ab23d7694533b4e3e0a365df160f32dd52",
+  "subject": {
+    "kind": "website",
+    "name": "https://yuri-island.com/mangas"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "https://yuri-island.com/mangas",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Edg/158.0.4370.33",
+    "facts": {
+      "elements": 204,
+      "forms": 3,
+      "height": 1527,
+      "images": 5,
+      "lang": "es",
+      "links": 16,
+      "ready": "complete",
+      "title": "Mangas · Yuri Island",
+      "url": "https://yuri-island.com/mangas",
+      "width": 1425
+    },
+    "health": {
+      "errors": [],
+      "failed_requests": [
+        {
+          "status": 500,
+          "type": "Image",
+          "url": "https://yuri-island.com/api/media/1d6cb86f-9f42-4649-b437-5930ab04720d"
+        },
+        {
+          "status": 500,
+          "type": "Image",
+          "url": "https://yuri-island.com/api/media/e9d50285-3cd7-4bc7-b9f4-57d7f3836aea"
+        }
+      ]
+    },
+    "title": "Mangas · Yuri Island",
+    "url": "https://yuri-island.com/mangas"
+  },
+  "summary": "Opened https://yuri-island.com/mangas: \"Mangas · Yuri Island\". While loading: 0 error(s), 2 failed request(s).",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "private_profile",
+      "message": "A fresh private browser: pages behind a login show their signed-out state."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://yuri-island.com/mangas"
+    }
+  ],
+  "links": []
+}

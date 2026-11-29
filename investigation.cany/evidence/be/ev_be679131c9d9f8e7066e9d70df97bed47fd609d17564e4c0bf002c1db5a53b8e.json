@@ -1,0 +1,54 @@
+{
+  "id": "ev_be679131c9d9f8e7066e9d70df97bed47fd609d17564e4c0bf002c1db5a53b8e",
+  "subject": {
+    "kind": "text",
+    "sha256": "b0dfed8138cfe03f2142cb181c0a4a4cdbf3efee8f3407b99d81a7e6a0e957fe",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 80,
+    "offset": 1600,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 35212,
+    "lines": 80,
+    "more": true,
+    "offset": 1600,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html\\capture.json",
+    "replaced_sequences": 0,
+    "text": "      \"box\": {\n        \"h\": 468,\n        \"w\": 226,\n        \"x\": 107,\n        \"y\": 746\n      },\n      \"class\": \"card\",\n      \"color\": \"#fff0f5\",\n      \"depth\": 4,\n      \"display\": \"block\",\n      \"font\": \"16px 400\",\n      \"tag\": \"article\"\n    },\n    {\n      \"box\": {\n        \"h\": 337,\n        \"w\": 224,\n        \"x\": 108,\n        \"y\": 747\n      },\n      \"class\": \"cover-hit\",\n      \"color\": \"#000000\",\n      \"depth\": 5,\n      \"font\": \"16px 400\",\n      \"tag\": \"button\",\n      \"text\": \"Manhwa\"\n    },\n    {\n      \"alt\": \"Portada de All's Nice!\",\n      \"box\": {\n        \"h\": 337,\n        \"w\": 224,\n        \"x\": 108,\n        \"y\": 747\n      },\n      \"color\": \"#000000\",\n      \"depth\": 7,\n      \"font\": \"16px 400\",\n      \"src\": \"https://yuri-island.com/api/media/b247802f-c0dc-4e55-a43a-62d048cf6aca\",\n      \"tag\": \"img\"\n    },\n    {\n      \"box\": {\n        \"h\": 24,\n        \"w\": 27,\n        \"x\": 291,\n        \"y\": 1097\n      },\n      \"class\": \"heart\",\n      \"color\": \"#ee83a9\",\n      \"depth\": 7,\n      \"font\": \"21.6px 700\",\n      \"tag\": \"button\",\n      \"text\": \"♡\"\n    },\n    {\n      \"box\": {\n        \"h\": 29,\n        \"w\": 76,\n        \"x\": 122,\n        \"y\": 1120\n      },\n      \"class\": \"card-title\",\n      \"color\": \"#fff0f5\",\n      \"depth\": 6,\n      \"font\": \"16px 700\",\n      \"tag\": \"button\",\n      \"text\": \"All's Nice!\"\n    },\n    {\n      \"box\": {\n        \"h\": 19,\n        \"w\": 196,\n        \"x\": 122,\n        \"y\": 1152\n      },\n      \"color\": \"#d7acbe\",\n      \"depth\": 6,\n      \"font\": \"12.48px 400\",\n      \"tag\": \"p\",\n",
+    "total_lines": 1766
+  },
+  "summary": "capture.json: lines 1601–1680 of 1766 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 80,
+    "total": 1766,
+    "next_offset": 1680
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html\\capture.json"
+    }
+  ],
+  "links": []
+}

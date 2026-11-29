@@ -1,0 +1,54 @@
+{
+  "id": "ev_5549a90fdaa7a58b6db34d8b5bfca96ae0958c97eb10b9a5b23ac0ef3c73d3e3",
+  "subject": {
+    "kind": "text",
+    "sha256": "b7fbc063be6e0ce8dfc2c5db6e33d666d343bace9ae7943ad6968b94bde8da6d",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 40,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-24\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 41021,
+    "lines": 40,
+    "more": true,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-24\\capture.json",
+    "replaced_sequences": 0,
+    "text": "{\n  \"a11y\": {\n    \"images_without_alt\": 0,\n    \"landmarks\": {\n      \"banner\": 1,\n      \"contentinfo\": 1,\n      \"main\": 1,\n      \"navigation\": 1\n    },\n    \"lang\": \"es\",\n    \"unnamed_controls\": 0,\n    \"unnamed_examples\": []\n  },\n  \"assets\": {\n    \"background_images\": [],\n    \"fonts\": [\n      \"https://fonts.googleapis.com/css2\"\n    ],\n    \"images\": [\n      {\n        \"alt\": \"Logo de Yuri Island\",\n        \"h\": 500,\n        \"src\": \"http://127.0.0.1:50476/covers/yuri-island-logo.png\",\n        \"w\": 500\n      },\n      {\n        \"alt\": \"Yuri Island: disfruta de las delicias del yuri\",\n        \"h\": 500,\n        \"src\": \"http://127.0.0.1:50476/covers/yuri-island-logo.png\",\n        \"w\": 500\n      },\n      {\n        \"alt\": \"\",\n        \"h\": 150,\n        \"src\": \"http://127.0.0.1:50476/covers/cover-rose.svg\",\n        \"w\": 104\n      }\n    ],\n    \"inline_scripts\": 0,\n    \"requests\": [\n",
+    "total_lines": 2015
+  },
+  "summary": "capture.json: lines 1–40 of 2015 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 40,
+    "total": 2015,
+    "next_offset": 40
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-24\\capture.json"
+    }
+  ],
+  "links": []
+}

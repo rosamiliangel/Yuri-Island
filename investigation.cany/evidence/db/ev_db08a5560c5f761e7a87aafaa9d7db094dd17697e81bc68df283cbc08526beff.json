@@ -1,0 +1,54 @@
+{
+  "id": "ev_db08a5560c5f761e7a87aafaa9d7db094dd17697e81bc68df283cbc08526beff",
+  "subject": {
+    "kind": "text",
+    "sha256": "b0dfed8138cfe03f2142cb181c0a4a4cdbf3efee8f3407b99d81a7e6a0e957fe",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 140,
+    "offset": 120,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 35212,
+    "lines": 140,
+    "more": true,
+    "offset": 120,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html\\capture.json",
+    "replaced_sequences": 0,
+    "text": "      },\n      {\n        \"bytes\": 323,\n        \"type\": \"fetch\",\n        \"url\": \"https://yuri-island.com/api/visits\"\n      }\n    ],\n    \"scripts\": [\n      \"https://yuri-island.com/navigation.js?v=20260929d\",\n      \"https://yuri-island.com/live-demo.js?v=20260929d\",\n      \"https://yuri-island.com/recovery-links.js?v=20261002\",\n      \"https://yuri-island.com/app.js?v=20261015b\",\n      \"https://yuri-island.com/community.js?v=20261015b\",\n      \"https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092\"\n    ],\n    \"stylesheets\": [\n      \"https://yuri-island.com/styles.css?v=20261001\",\n      \"https://yuri-island.com/community.css?v=20261015b\"\n    ]\n  },\n  \"breakpoints\": [\n    {\n      \"count\": 1,\n      \"px\": 530,\n      \"query\": \"max-width 530px\"\n    },\n    {\n      \"count\": 1,\n      \"px\": 600,\n      \"query\": \"max-width 600px\"\n    },\n    {\n      \"count\": 2,\n      \"px\": 700,\n      \"query\": \"max-width 700px\"\n    },\n    {\n      \"count\": 2,\n      \"px\": 760,\n      \"query\": \"max-width 760px\"\n    },\n    {\n      \"count\": 1,\n      \"px\": 1000,\n      \"query\": \"min-width 1000px\"\n    },\n    {\n      \"count\": 2,\n      \"px\": 1050,\n      \"query\": \"max-width 1050px\"\n    }\n  ],\n  \"design\": {\n    \"backgrounds\": [\n      {\n        \"count\": 6,\n        \"value\": \"#321b27\"\n      },\n      {\n        \"count\": 1,\n        \"value\": \"#211019\"\n      },\n      {\n        \"count\": 1,\n        \"value\": \"#321b27f0\"\n      },\n      {\n        \"count\": 1,\n        \"value\": \"#482535\"\n      },\n      {\n        \"count\": 1,\n        \"value\": \"#322040cf\"\n      }\n    ],\n    \"css_variables\": {\n      \"--bg\": \"#211019\",\n      \"--line\": \"#603448\",\n      \"--muted\": \"#d7acbe\",\n      \"--pink\": \"#f2a6c5\",\n      \"--purple\": \"#cc527f\",\n      \"--purple2\": \"#ee83a9\",\n      \"--shadow\": \"0 12px 38px rgba(0,0,0,.24)\",\n      \"--surface\": \"#321b27\",\n      \"--surface2\": \"#482535\",\n      \"--text\": \"#fff0f5\"\n    },\n    \"font_faces\": [\n      {\n        \"family\": \"DM Sans\",\n        \"status\": \"unloaded\",\n        \"style\": \"normal\",\n        \"weight\": \"400\"\n      },\n      {\n        \"family\": \"DM Sans\",\n        \"status\": \"loaded\",\n        \"style\": \"normal\",\n        \"weight\": \"400\"\n      },\n      {\n        \"family\": \"DM Sans\",\n        \"status\": \"unloaded\",\n        \"style\": \"normal\",\n        \"weight\": \"500\"\n      },\n      {\n        \"family\": \"DM Sans\",\n        \"status\": \"loaded\",\n        \"style\": \"normal\",\n        \"weight\": \"500\"\n      },\n      {\n        \"family\": \"DM Sans\",\n        \"status\": \"unloaded\",\n        \"style\": \"normal\",\n        \"weight\": \"600\"\n      },\n      {\n        \"family\": \"DM Sans\",\n        \"status\": \"unloaded\",\n        \"style\": \"normal\",\n        \"weight\": \"600\"\n      },\n      {\n        \"family\": \"DM Sans\",\n        \"status\": \"unloaded\",\n        \"style\": \"normal\",\n        \"weight\": \"700\"\n      },\n      {\n        \"family\": \"DM Sans\",\n        \"status\": \"loaded\",\n        \"style\": \"normal\",\n        \"weight\": \"700\"\n      },\n      {\n        \"family\": \"Playfair Display\",\n        \"status\": \"unloaded\",\n        \"style\": \"normal\",\n",
+    "total_lines": 1766
+  },
+  "summary": "capture.json: lines 121–260 of 1766 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 140,
+    "total": 1766,
+    "next_offset": 260
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html\\capture.json"
+    }
+  ],
+  "links": []
+}

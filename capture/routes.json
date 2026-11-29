@@ -1,0 +1,22 @@
+[
+  {
+    "path": "/index.html",
+    "slug": "index-html",
+    "url": "https://yuri-island.com/index.html"
+  },
+  {
+    "path": "/mangas.html",
+    "slug": "mangas-html",
+    "url": "https://yuri-island.com/mangas.html"
+  },
+  {
+    "path": "/manhuas.html",
+    "slug": "manhuas-html",
+    "url": "https://yuri-island.com/manhuas.html"
+  },
+  {
+    "path": "/manhwas.html",
+    "slug": "manhwas-html",
+    "url": "https://yuri-island.com/manhwas.html"
+  }
+]

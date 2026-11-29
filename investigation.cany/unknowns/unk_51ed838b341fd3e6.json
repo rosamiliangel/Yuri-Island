@@ -1,0 +1,18 @@
+{
+  "id": "unk_51ed838b341fd3e6",
+  "revision": 4,
+  "question": "¿Por qué rebuild_check vuelve a guardar capturas bajo checks/round-0 aunque el informe indique la ronda 14?",
+  "severity": "low",
+  "domain": "layout",
+  "status": "resolved",
+  "probes": [
+    "Comparar el informe recién generado con los archivos de captura bajo checks/round-0; inspeccionar la lógica de nombres de carpeta de rebuild_check si está disponible."
+  ],
+  "evidence_for": [
+    "ev_ea343d8a2ed9933857071a4291b415b60dd8065d0fed50189e27b9aef70808e2",
+    "ev_7ef02e69e02ed62517d666bf3292e54359fee5103caa765a8eaaa8e0d4bf087b",
+    "ev_8f4720b3ef3a694854a6521f0b161d3a84587c41366e92184af0a931f0e19f51"
+  ],
+  "evidence_against": [],
+  "resolution": "La comprobación del Check 16 no rechaza el proyecto: `rebuild_check` pasa las 30 comprobaciones técnicas y reporta 58% de similitud, aunque sus capturas aparecen bajo `checks/round-0`; la carpeta `checks/round-16` no está disponible en el listado local. `rebuild_status` confirma esas rutas como artefactos del resultado actual. El motivo interno para reutilizar ese nombre no está expuesto; el aviso de columnas permanece sin verificar porque el CSS y las posiciones de tarjetas muestran Mangas en 2 columnas y Manhwas en 1, como la referencia."
+}

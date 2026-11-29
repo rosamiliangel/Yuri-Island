@@ -1,0 +1,54 @@
+{
+  "id": "ev_e25b383e2ab730a392e5e78db1977bce20ebb8a4e8b93cc42965d9d2f3f21120",
+  "subject": {
+    "kind": "text",
+    "sha256": "b0dfed8138cfe03f2142cb181c0a4a4cdbf3efee8f3407b99d81a7e6a0e957fe",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 130,
+    "offset": 710,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 35212,
+    "lines": 130,
+    "more": true,
+    "offset": 710,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html\\capture.json",
+    "replaced_sequences": 0,
+    "text": "    },\n    {\n      \"level\": 2,\n      \"text\": \"Acerca de Yuri Island\"\n    },\n    {\n      \"level\": 2,\n      \"text\": \"Contacto\"\n    },\n    {\n      \"level\": 2,\n      \"text\": \"Entra a tu cuenta\"\n    }\n  ],\n  \"health\": {\n    \"errors\": [],\n    \"failed_requests\": [\n      {\n        \"status\": 500,\n        \"type\": \"Image\",\n        \"url\": \"https://yuri-island.com/api/media/b247802f-c0dc-4e55-a43a-62d048cf6aca\"\n      }\n    ]\n  },\n  \"lang\": \"es\",\n  \"layouts\": [\n    {\n      \"blocks\": [\n        {\n          \"background\": \"#321b27f0\",\n          \"column\": {\n            \"max_w\": 1260,\n            \"pad\": [\n              24,\n              24\n            ],\n            \"w\": 1260,\n            \"x\": 83\n          },\n          \"h\": 117,\n          \"pad\": [\n            0,\n            0,\n            0,\n            0\n          ],\n          \"per_row\": 1,\n          \"tag\": \"header\",\n          \"w\": 1425,\n          \"y\": 0\n        },\n        {\n          \"gap\": 5,\n          \"h\": 86,\n          \"pad\": [\n            0,\n            0,\n            0,\n            0\n          ],\n          \"per_row\": 2,\n          \"tag\": \"nav\",\n          \"w\": 673,\n          \"y\": 15\n        },\n        {\n          \"column\": {\n            \"max_w\": 1260,\n            \"pad\": [\n              24,\n              24\n            ],\n            \"w\": 1260,\n            \"x\": 83\n          },\n          \"h\": 1187,\n          \"heading\": \"Manhwas\",\n          \"pad\": [\n            30,\n            24,\n            90,\n            24\n          ],\n          \"per_row\": 1,\n          \"tag\": \"main\",\n          \"w\": 1260,\n          \"y\": 117\n        },\n        {\n          \"column\": {\n            \"max_w\": 760,\n            \"pad\": [\n              0,\n              0\n            ],\n            \"w\": 446,\n            \"x\": 144\n          },\n          \"gap\": 28,\n          \"h\": 418,\n          \"heading\": \"Manhwas\",\n          \"pad\": [\n            28,\n            36,\n            28,\n            36\n          ],\n          \"per_row\": 1,\n          \"tag\": \"section\",\n          \"w\": 1212,\n          \"y\": 175\n        },\n        {\n          \"background\": \"#321b27\",\n          \"h\": 468,\n          \"pad\": [\n            0,\n            0,\n            0,\n            0\n          ],\n          \"per_row\": 1,\n          \"tag\": \"article\",\n          \"w\": 226,\n          \"y\": 746\n        },\n        {\n          \"background\": \"#321b27\",\n          \"h\": 202,\n          \"pad\": [\n",
+    "total_lines": 1766
+  },
+  "summary": "capture.json: lines 711–840 of 1766 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 130,
+    "total": 1766,
+    "next_offset": 840
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html\\capture.json"
+    }
+  ],
+  "links": []
+}

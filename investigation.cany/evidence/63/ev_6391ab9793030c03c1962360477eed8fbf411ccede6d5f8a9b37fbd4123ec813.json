@@ -1,0 +1,54 @@
+{
+  "id": "ev_6391ab9793030c03c1962360477eed8fbf411ccede6d5f8a9b37fbd4123ec813",
+  "subject": {
+    "kind": "text",
+    "sha256": "3b7d89ffcc4fed159b5c844a5517f96c16b1f35f3cb19b3603cebab0078e64aa",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 100,
+    "offset": 1350,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\manhuas-html\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 40960,
+    "lines": 100,
+    "more": true,
+    "offset": 1350,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\manhuas-html\\capture.json",
+    "replaced_sequences": 0,
+    "text": "      \"font\": \"14.4px 400\",\n      \"href\": \"http://127.0.0.1:58494/manhuas.html\",\n      \"tag\": \"a\",\n      \"text\": \"Manhuas\"\n    },\n    {\n      \"box\": {\n        \"h\": 36,\n        \"w\": 84,\n        \"x\": 579,\n        \"y\": 20\n      },\n      \"class\": \"nav-link\",\n      \"color\": \"#d7acbe\",\n      \"depth\": 5,\n      \"font\": \"14.4px 400\",\n      \"href\": \"http://127.0.0.1:58494/manhwas.html\",\n      \"tag\": \"a\",\n      \"text\": \"Manhwas\"\n    },\n    {\n      \"box\": {\n        \"h\": 36,\n        \"w\": 45,\n        \"x\": 668,\n        \"y\": 20\n      },\n      \"class\": \"nav-link\",\n      \"color\": \"#d7acbe\",\n      \"depth\": 5,\n      \"font\": \"14.4px 400\",\n      \"href\": \"http://127.0.0.1:58494/index.html#oel\",\n      \"tag\": \"a\",\n      \"text\": \"Oel\"\n    },\n    {\n      \"box\": {\n        \"h\": 36,\n        \"w\": 82,\n        \"x\": 718,\n        \"y\": 20\n      },\n      \"class\": \"nav-link\",\n      \"color\": \"#d7acbe\",\n      \"depth\": 5,\n      \"font\": \"14.4px 400\",\n      \"href\": \"http://127.0.0.1:58494/index.html#ricolinos\",\n      \"tag\": \"a\",\n      \"text\": \"Ricolinos\"\n    },\n    {\n      \"box\": {\n        \"h\": 36,\n        \"w\": 83,\n        \"x\": 804,\n        \"y\": 20\n      },\n      \"class\": \"nav-link\",\n      \"color\": \"#d7acbe\",\n      \"depth\": 5,\n      \"font\": \"14.4px 400\",\n      \"href\": \"http://127.0.0.1:58494/index.html#favoritos\",\n      \"tag\": \"a\",\n      \"text\": \"Favoritos\"\n    },\n    {\n      \"box\": {\n        \"h\": 36,\n        \"w\": 54,\n        \"x\": 892,\n        \"y\": 20\n      },\n      \"class\": \"nav-link\",\n      \"color\": \"#d7acbe\",\n      \"depth\": 5,\n      \"font\": \"14.4px 400\",\n      \"href\": \"http://127.0.0.1:58494/index.html#staff\",\n      \"tag\": \"a\",\n      \"text\": \"Staff\"\n    },\n    {\n      \"box\": {\n        \"h\": 36,\n        \"w\": 161,\n        \"x\": 950,\n        \"y\": 20\n      },\n      \"class\": \"nav-link\",\n      \"color\": \"#d7acbe\",\n      \"depth\": 5,\n      \"font\": \"14.4px 400\",\n      \"href\": \"http://127.0.0.1:58494/index.html#acerca\",\n      \"tag\": \"a\",\n      \"text\": \"Acerca de Yuri Island\"\n    },\n    {\n      \"box\": {\n        \"h\": 36,\n        \"w\": 85,\n        \"x\": 922,\n",
+    "total_lines": 2078
+  },
+  "summary": "capture.json: lines 1351–1450 of 2078 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 100,
+    "total": 2078,
+    "next_offset": 1450
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\manhuas-html\\capture.json"
+    }
+  ],
+  "links": []
+}

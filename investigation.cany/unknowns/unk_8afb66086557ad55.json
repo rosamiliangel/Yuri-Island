@@ -1,0 +1,16 @@
+{
+  "id": "unk_8afb66086557ad55",
+  "revision": 2,
+  "question": "¿Por qué desapareció el contenido de la Biblioteca?",
+  "severity": "high",
+  "domain": "biblioteca",
+  "status": "resolved",
+  "probes": [
+    "Validar sintaxis de app/app.js",
+    "Comprobar que la lista books contiene los siete elementos",
+    "Verificar que Mangas muestra Lemon Pie Night y With That Forbidden Girl"
+  ],
+  "evidence_for": [],
+  "evidence_against": [],
+  "resolution": "Se perdió la ejecución de app.js porque faltaban comas al cerrar los objetos Lemon Pie Night y With That Forbidden Girl en const books. Al restaurar las comas, app.js pasó --check y npm run build generó app/dist correctamente; ambos mangas vuelven a estar disponibles en el filtro Manga."
+}

@@ -1,0 +1,53 @@
+{
+  "id": "ev_97b278d8dc7af584fab27d0b35caa64b48d446474ecbeb4526e4fe956ba2ebf0",
+  "subject": {
+    "kind": "script",
+    "sha256": "deadfca44e24a16710c70613251e63e37648d1185bf603ddf04c08ecfc2d15d8",
+    "name": "mangas.html"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 35,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\mangas.html"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 6496,
+    "lines": 29,
+    "more": false,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\mangas.html",
+    "replaced_sequences": 0,
+    "text": "<!doctype html>\n<html lang=\"es\">\n<head>\n  <meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#211019\">\n  <meta name=\"description\" content=\"Explora historias ilustradas por capítulos.\"><title>Mangas · Yuri Island</title>\n  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n  <link href=\"https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap\" rel=\"stylesheet\">\n  <link rel=\"icon\" href=\"favicon.svg\" type=\"image/svg+xml\"><link rel=\"stylesheet\" href=\"styles.css\"><script type=\"module\" src=\"app.js\"></script>\n</head>\n<body data-page=\"mangas\">\n  <header class=\"site-header\"><div class=\"header-inner\">\n    <a class=\"brand\" href=\"index.html\" aria-label=\"Yuri Island, inicio\"><img class=\"brand-mark\" src=\"covers/yuri-island-logo.png\" alt=\"Logo de Yuri Island\" width=\"42\" height=\"42\"><span>Yuri Island</span></a>\n    <nav class=\"nav\" aria-label=\"Secciones\"><a class=\"nav-link\" href=\"index.html\" data-page-link=\"inicio\">Inicio</a><a class=\"nav-link\" href=\"mangas.html\" data-page-link=\"mangas\">Mangas</a><a class=\"nav-link\" href=\"manhuas.html\" data-page-link=\"manhuas\">Manhuas</a><a class=\"nav-link\" href=\"manhwas.html\" data-page-link=\"manhwas\">Manhwas</a><a class=\"nav-link\" href=\"index.html#oel\">Oel</a><a class=\"nav-link\" href=\"index.html#ricolinos\">Ricolinos</a><a class=\"nav-link\" href=\"index.html#favoritos\" data-favorites-link>Favoritos</a><a class=\"nav-link\" href=\"index.html#staff\">Staff</a><a class=\"nav-link\" href=\"index.html#acerca\">Acerca de Yuri Island</a><a class=\"nav-link\" href=\"index.html#contacto\">Contacto</a><a class=\"nav-link\" href=\"index.html#comunidad\">Comunidad</a></nav>\n    <div class=\"header-actions\"><button class=\"account-button\" id=\"account-button\" type=\"button\" aria-label=\"Entrar o crear una cuenta\"><span class=\"account-full\">Entrar / Crear cuenta</span><span class=\"account-short\">Entrar</span></button><button class=\"icon-button\" id=\"theme-toggle\" type=\"button\" aria-label=\"Cambiar tema\" title=\"Cambiar tema\">☼</button></div>\n  </div></header>\n  <main class=\"shell catalog-main\" id=\"catalog\"><section class=\"intro\" aria-labelledby=\"page-title\"><div class=\"intro-copy\"><span class=\"eyebrow\">✿ BIBLIOTECA ILUSTRADA</span><h1 id=\"page-title\">Mangas</h1><p>Historias para descubrir, capítulo a capítulo.</p></div><img class=\"intro-art\" src=\"covers/hero.svg\" alt=\"Ilustración floral original\" width=\"150\" height=\"150\"></section>\n    <div class=\"library\" role=\"region\" aria-labelledby=\"library-heading\"><div class=\"toolbar\"><label class=\"search-field\"><span aria-hidden=\"true\">⌕</span><input id=\"search\" type=\"search\" placeholder=\"Busca por título, autora o género…\" aria-label=\"Buscar obras\"></label><label class=\"select-wrap\"><span class=\"visually-hidden\">Filtrar por estado</span><select id=\"status\"><option value=\"Todos\">Todos los estados</option><option value=\"En emisión\">En emisión</option><option value=\"Finalizada\">Finalizada</option><option value=\"Pausada\">Pausada</option></select></label><label class=\"select-wrap\"><span class=\"visually-hidden\">Ordenar obras</span><select id=\"sort\"><option value=\"recent\">Más recientes</option><option value=\"title\">Título A–Z</option><option value=\"chapters\">Más capítulos</option></select></label></div><div class=\"section-line\"><h2 id=\"library-heading\">Biblioteca <span id=\"count\">(2)</span></h2><span id=\"category-label\">Mangas</span></div><div id=\"grid\" class=\"grid\" aria-live=\"polite\"></div><div id=\"empty\" class=\"empty\" hidden><span aria-hidden=\"true\">✿</span><h3>Aún no hay historias aquí</h3><p>Prueba otra búsqueda o cambia los filtros.</p><button id=\"clear-filters\" class=\"button secondary\" type=\"button\">Ver todas</button></div></div></main>\n  <section class=\"info-panels shell\" aria-label=\"Información de la biblioteca\">\n    <article class=\"info-panel\"><h2>Comentarios</h2><p>Las conversaciones sobre cada lectura se mantienen en un espacio amable y respetuoso.</p></article>\n    <article class=\"info-panel\"><h2>Staff</h2><h3>Objetivo del staff</h3><p>Compartir historias y ayudar a que cada persona encuentre su próxima lectura.</p><h3>Miembros</h3><ul><li>Edición y recomendaciones</li><li>Diseño e ilustración</li><li>Comunidad lectora</li></ul></article>\n    <article class=\"info-panel\"><h2>Acerca de Yuri Island</h2><p>Yuri Island es un rincón dedicado a las historias yuri: Mangas, Manhuas, Manhwas, Oel y Ricolinos. Un lugar para descubrir nuevas obras, leer a tu ritmo y compartir lo que te apasiona.</p></article>\n    <article class=\"info-panel\"><h2>Contacto</h2><p>¿Tienes una sugerencia o quieres colaborar? Escríbenos.</p><a href=\"mailto:hola@lecturas.example\">Enviar un mensaje →</a></article>\n  </section>\n  <footer class=\"site-footer\"><p>Todos los derechos reservados a Yuri Island</p><p>Visitas a la web: 1437</p><small>Una visita por navegador al día. Las visitas por obra aparecen en sus fichas. La administración está reservada al personal autorizado.</small><div class=\"footer-social\"><a href=\"https://discord.gg/gWejaAQFSQ\" target=\"_blank\" rel=\"noopener noreferrer\">Discord ↗</a><a href=\"https://www.facebook.com/profile.php?id=61559516623457&amp;mibextid=ZbWKwL\" target=\"_blank\" rel=\"noopener noreferrer\">Facebook ↗</a></div></footer>\n  <dialog class=\"story-dialog\" id=\"story-dialog\" aria-labelledby=\"dialog-title\"><button class=\"dialog-close\" id=\"dialog-close\" type=\"button\" aria-label=\"Cerrar\">×</button><div class=\"dialog-layout\"><img id=\"dialog-cover\" src=\"covers/cover-rose.svg\" alt=\"\"><div><span class=\"eyebrow\" id=\"dialog-type\"></span><h2 id=\"dialog-title\"></h2><p class=\"dialog-meta\" id=\"dialog-meta\"></p><p id=\"dialog-description\"></p><div class=\"chapter-preview\"><h3>Capítulos</h3><ol id=\"chapter-list\"></ol></div><button class=\"button primary\" id=\"dialog-favorite\" type=\"button\">♡ Guardar en favoritos</button></div></div></dialog>\n  <dialog class=\"story-dialog account-dialog\" id=\"account-dialog\" aria-labelledby=\"account-title\"><button class=\"dialog-close\" id=\"account-close\" type=\"button\" aria-label=\"Cerrar\">×</button><span class=\"eyebrow\">CUENTA LECTORA</span><h2 id=\"account-title\">Entra a tu cuenta</h2><p>No es posible entrar ni crear una cuenta en esta versión estática; no ingreses contraseñas aquí.</p></dialog>\n  <div id=\"toast\" class=\"toast\" role=\"status\" aria-live=\"polite\"></div>\n</body>\n</html>\n",
+    "total_lines": 29
+  },
+  "summary": "mangas.html: lines 1–29 of 29 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 29,
+    "total": 29
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\mangas.html"
+    }
+  ],
+  "links": []
+}

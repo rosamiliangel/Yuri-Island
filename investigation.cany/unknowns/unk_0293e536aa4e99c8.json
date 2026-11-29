@@ -1,0 +1,18 @@
+{
+  "id": "unk_0293e536aa4e99c8",
+  "revision": 7,
+  "question": "¿Persiste alguna diferencia de cuadrícula o altura en las rutas de categorías después de fijar dimensiones exactas?",
+  "severity": "medium",
+  "domain": "layout",
+  "status": "blocked",
+  "probes": [
+    "Habilitar acceso a capturas válidas de Check 26",
+    "Corregir el analizador para contar columnas de .grid y no inferirlas desde main"
+  ],
+  "evidence_for": [
+    "ev_e3f3659334edb044d8c1a9f8e4aeb7c589d32384c336f9542d712440ee42d1aa",
+    "ev_1c8d743210401742f0a82f1fd05506dacdb8012a663e30c5aa77b374649e4947"
+  ],
+  "evidence_against": [],
+  "resolution": "La reconstrucción de Check 26 repite 3 por fila en el contenedor `main`, aunque el navegador muestra 2 tarjetas Manga y los estilos configurados son 2 columnas para Mangas y 1 para Manhwas. Las capturas mencionadas bajo checks/round-26 no existen en el workspace; no hay una diferencia de CSS confirmada que corregir y la métrica queda sin verificar. La palabra «administración» sigue ausente intencionalmente para no hacer público el acceso de Admin."
+}

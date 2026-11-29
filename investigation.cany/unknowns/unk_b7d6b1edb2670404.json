@@ -1,0 +1,19 @@
+{
+  "id": "unk_b7d6b1edb2670404",
+  "revision": 2,
+  "question": "¿Por qué rebuild_check sigue rechazando checks/round-0 aunque el chequeo se archive y se vuelva a intentarlo?",
+  "severity": "medium",
+  "domain": "checks",
+  "status": "resolved",
+  "probes": [
+    "Eliminar o archivar el directorio checks/round-0 antes de volver a ejecutar rebuild_check",
+    "Ejecutar rebuild_check una vez que round-0 esté disponible como destino nuevo"
+  ],
+  "evidence_for": [
+    "ev_ea343d8a2ed9933857071a4291b415b60dd8065d0fed50189e27b9aef70808e2",
+    "ev_7ef02e69e02ed62517d666bf3292e54359fee5103caa765a8eaaa8e0d4bf087b",
+    "ev_8f4720b3ef3a694854a6521f0b161d3a84587c41366e92184af0a931f0e19f51"
+  ],
+  "evidence_against": [],
+  "resolution": "La verificación más reciente del Check 18 se completó correctamente: `rebuild_check` reportó `round:18`, 30 de 30 comprobaciones técnicas aprobadas y 59% de similitud. Los artefactos continúan listándose bajo `checks/round-0`; no hay evidencia de rechazo de la comprobación, solo una ruta de salida reutilizada. El motivo interno para reutilizar ese nombre no está expuesto."
+}

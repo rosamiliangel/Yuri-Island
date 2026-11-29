@@ -1,0 +1,54 @@
+{
+  "id": "ev_4924914a95b10cc3c2d0bc0ac65dcfcc911435a4e386b721dd1100cc1c5cd365",
+  "subject": {
+    "kind": "text",
+    "sha256": "105d59b21fad8abdc353594a13318bce181a4437a22c10b0a400e8d9c546d5d6",
+    "name": "README.md"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 120,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\README.md"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 5698,
+    "lines": 120,
+    "more": true,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\README.md",
+    "replaced_sequences": 0,
+    "text": "# Capture of https://yuri-island.com/\n\n- Title: Inicio · Yuri Island\n- Description: Yuri Island: mangas, manhwas y OLE para leer a tu ritmo.\n- Page size at the first width: 1425×2821 CSS px\n\n## Files\n\n- `screenshot-1440.png` — 1440×2821 px screenshot\n- `screenshot-768.png` — 768×2974 px screenshot\n- `screenshot-390.png` — 390×4570 px screenshot\n- `page.html` — rendered HTML (16189 bytes)\n- `capture.json` — design tokens, breakpoints, the layout at each width (`layouts`), layout outline (positions in CSS px), headings, links, forms, assets and visible text\n\n## Design at a glance\n\n- Fonts: `\"DM Sans\", system-ui, sans-serif`, `\"Playfair Display\", Georgia, serif`, `\"DM Sans\", sans-serif`\n- Text sizes: `16px`, `14.4px`, `12.48px`, `12.16px`, `12px`, `21.6px`, `25.6px`, `11.68px`\n- Text colours: `#d7acbe`, `#ee83a9`, `#fff0f5`, `#ffffff`, `#ff85d0`, `#e4c9e3`\n- Backgrounds: `#321b27`, `#322040cf`, `#482535`, `#211019`, `#321b27f0`, `#5865f2`\n- Corner radii: `9px`, `15px`, `30px`, `12px`, `22px`\n- Spacing (padding, gaps, margins): `3px`, `9px`, `12px`, `6px`, `14px`, `26px`, `1px`, `10px`, `4px`, `13px`\n- Content widths: `1260px`, `760px`, `700px`, `530px`\n- Font files: 1\n\n## Breakpoints\n\nIts CSS switches layout at: max-width 530px, max-width 600px, max-width 700px, max-width 760px, min-width 1000px, max-width 1050px\n\n## Layout at each width\n\n### 1440 px (no sideways scroll)\n\nHeadings 48/23/20 px, text 16 px.\n\n- header: padding 0 0 0 0, column 1260 px at x 83, background #321b27f0\n- nav: padding 0 0 0 0, gap 5, 2 per row\n- main \"Descubre tu próxima historia yuri a leer\": padding 30 24 90 24, 5 per row, column 1260 px at x 83\n- section \"Descubre tu próxima historia yuri a leer\": padding 28 36 28 36, gap 28, column 760 px at x 144\n- article: padding 0 0 0 0, background #321b27\n- article: padding 0 0 0 0, background #321b27\n- article: padding 0 0 0 0, background #321b27\n- article: padding 0 0 0 0, background #321b27\n- article: padding 0 0 0 0, background #321b27\n- article: padding 0 0 0 0, background #321b27\n- article: padding 0 0 0 0, background #321b27\n- section \"Canales de Yuri Island\": padding 32 24 32 24, 3 per row, column 1260 px at x 83\n- article \"Chat\": padding 26 26 26 26, background #321b27\n- article \"Historias Cortas Yuri\": padding 26 26 26 26, background #321b27\n- article \"El mercadito\": padding 26 26 26 26, background #321b27\n- footer: padding 35 20 35 20, background #321b27\n\n### 768 px (no sideways scroll)\n\nHeadings 32/23/20 px, text 16 px.\n\n- header: padding 0 0 0 0, column 1260 px at x 0, background #321b27f0\n- nav: padding 0 0 0 0, gap 5, 2 per row\n- main \"Descubre tu próxima historia yuri a leer\": padding 30 24 90 24, 4 per row, column 1260 px at x 0\n- section \"Descubre tu próxima historia yuri a leer\": padding 28 36 28 36, gap 28, column 760 px at x 61\n- article: padding 0 0 0 0, background #321b27\n- article: padding 0 0 0 0, background #321b27\n- article: padding 0 0 0 0, background #321b27\n- article: padding 0 0 0 0, background #321b27\n- article: padding 0 0 0 0, background #321b27\n- article: padding 0 0 0 0, background #321b27\n- article: padding 0 0 0 0, background #321b27\n- section \"Canales de Yuri Island\": padding 32 24 32 24, 3 per row, column 1260 px at x 0\n- article \"Chat\": padding 26 26 26 26, background #321b27\n- article \"Historias Cortas Yuri\": padding 26 26 26 26, background #321b27\n- article \"El mercadito\": padding 26 26 26 26, background #321b27\n- footer: padding 35 20 35 20, background #321b27\n\n### 390 px (no sideways scroll)\n\nHeadings 32/23/20 px, text 14 px.\n\n- header: padding 0 0 0 0, 7 per row, column 1260 px at x 0, background #321b27f0\n- nav: padding 0 0 0 0, gap 5, 9 per row\n- main \"Descubre tu próxima historia yuri a leer\": padding 18 14 70 14, 2 per row, column 1260 px at x 0\n- section \"Descubre tu próxima historia yuri a leer\": padding 24 20 24 20, gap 28, column 760 px at x 35\n- article: padding 0 0 0 0, background #321b27\n- article: padding 0 0 0 0, background #321b27\n- article: padding 0 0 0 0, background #321b27\n- article: padding 0 0 0 0, background #321b27\n- article: padding 0 0 0 0, background #321b27\n- article: padding 0 0 0 0, background #321b27\n- article: padding 0 0 0 0, background #321b27\n- section \"Canales de Yuri Island\": padding 32 14 32 14, column 1260 px at x 0\n- article \"Chat\": padding 22 22 22 22, background #321b27\n- article \"Historias Cortas Yuri\": padding 22 22 22 22, background #321b27\n- article \"El mercadito\": padding 22 22 22 22, background #321b27\n- footer: padding 35 20 35 20, 2 per row, background #321b27\n\n## Page health\n\n- failed request (500): https://yuri-island.com/api/media/e9d50285-3cd7-4bc7-b9f4-57d7f3836aea\n- failed request (500): https://yuri-island.com/api/media/1d6cb86f-9f42-4649-b437-5930ab04720d\n- failed request (500): https://yuri-island.com/api/media/d3582460-9be4-45a5-8352-bc82321ccf26\n- failed request (500): https://yuri-island.com/api/media/cf31187b-3e3e-4b6b-86b7-142fc3ef3ac8\n- failed request (500): https://yuri-island.com/api/media/4b42ca40-600f-4692-a15d-bdfdcb418426\n- failed request (500): https://yuri-island.com/api/media/b247802f-c0dc-4e55-a43a-62d048cf6aca\n- failed request (500): https://yuri-island.com/api/media/000810ef-8a5c-48f9-a5de-e2ff7981da8b\n\n## Accessibility\n\nLanguage: es. Controls without a name: 0. Pictures without alt text: 0.\n\n## Headings\n\n- Descubre tu próxima historia yuri a leer\n  - Biblioteca (7)\n    - Aún no hay historias aquí\n  - Canales de Yuri Island\n    - Chat\n    - Historias Cortas Yuri\n    - El mercadito\n    - Haz parte de Yuri Island\n  - Comentarios\n  - Staff\n",
+    "total_lines": 125
+  },
+  "summary": "README.md: lines 1–120 of 125 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 120,
+    "total": 125,
+    "next_offset": 120
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\README.md"
+    }
+  ],
+  "links": []
+}

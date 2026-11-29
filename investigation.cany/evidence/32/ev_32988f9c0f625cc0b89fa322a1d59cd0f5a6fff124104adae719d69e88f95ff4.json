@@ -1,0 +1,53 @@
+{
+  "id": "ev_32988f9c0f625cc0b89fa322a1d59cd0f5a6fff124104adae719d69e88f95ff4",
+  "subject": {
+    "kind": "script",
+    "sha256": "87898f4d10ac7aadeee869bc083c6a86e374ff6d98d7bb8d3e0eef2f1b466adf",
+    "name": "app.js"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 118,
+    "offset": 100,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\app.js"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 11227,
+    "lines": 118,
+    "more": false,
+    "offset": 100,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\app.js",
+    "replaced_sequences": 0,
+    "text": "  const genre = document.createElement('p');\n  genre.textContent = book.genre;\n  const stats = document.createElement('small');\n  stats.textContent = `${book.chapters} capítulos · ${book.visits} visitas`;\n  info.append(top, title, genre, stats);\n  article.append(coverButton, info);\n  return article;\n}\n\nfunction render() {\n  const visible = getVisibleBooks();\n  grid.replaceChildren(...visible.map(createCard));\n  count.textContent = `(${visible.length})`;\n  categoryLabel.textContent = favoritesOnly ? 'Tus favoritas' : (categoryForPage[page] || 'Todas las historias');\n  empty.hidden = visible.length > 0;\n  grid.hidden = visible.length === 0;\n}\n\nfunction showToast(message) {\n  const toast = document.querySelector('#toast');\n  toast.textContent = message;\n  toast.classList.add('visible');\n  window.clearTimeout(toastTimer);\n  toastTimer = window.setTimeout(() => toast.classList.remove('visible'), 2200);\n}\n\nfunction saveFavorites() {\n  localStorage.setItem('yuri-island:favorites', JSON.stringify([...favorites]));\n}\n\nfunction toggleFavorite(id) {\n  const book = books.find((item) => item.id === id);\n  if (!book) return;\n  if (favorites.has(id)) {\n    favorites.delete(id);\n    showToast('Se quitó de tus favoritas.');\n  } else {\n    favorites.add(id);\n    showToast('Se guardó en tus favoritas.');\n  }\n  saveFavorites();\n  render();\n  if (activeBook?.id === id) updateDialogFavorite();\n}\n\nfunction updateDialogFavorite() {\n  const saved = activeBook && favorites.has(activeBook.id);\n  const button = document.querySelector('#dialog-favorite');\n  button.textContent = saved ? '♥ Guardada en favoritas' : '♡ Guardar en favoritos';\n  button.setAttribute('aria-pressed', String(Boolean(saved)));\n}\n\nfunction openBook(id) {\n  const book = books.find((item) => item.id === id);\n  if (!book) return;\n  activeBook = book;\n  document.querySelector('#dialog-cover').src = book.cover;\n  document.querySelector('#dialog-cover').alt = `Portada ilustrada de ${book.title}`;\n  document.querySelector('#dialog-type').textContent = book.type;\n  document.querySelector('#dialog-title').textContent = book.title;\n  document.querySelector('#dialog-meta').textContent = `${book.author} · ${book.genre} · ${book.status}`;\n  document.querySelector('#dialog-description').textContent = book.description;\n  const chapterList = document.querySelector('#chapter-list');\n  chapterList.replaceChildren(...Array.from({ length: Math.min(book.chapters, 5) }, (_, index) => {\n    const item = document.createElement('li');\n    item.textContent = `Capítulo ${book.chapters - index}`;\n    return item;\n  }));\n  updateDialogFavorite();\n  dialog.showModal();\n}\n\nsearch.addEventListener('input', render);\nstatusFilter.addEventListener('change', render);\nsortSelect.addEventListener('change', render);\ngrid.addEventListener('click', (event) => {\n  const favoriteButton = event.target.closest('[data-favorite-id]');\n  if (favoriteButton) {\n    toggleFavorite(favoriteButton.dataset.favoriteId);\n    return;\n  }\n  const card = event.target.closest('.card');\n  if (card) openBook(card.dataset.bookId);\n});\ndocument.querySelector('#clear-filters').addEventListener('click', () => {\n  search.value = '';\n  statusFilter.value = 'Todos';\n  sortSelect.value = 'recent';\n  favoritesOnly = false;\n  render();\n  search.focus();\n});\ndocument.querySelectorAll('[data-favorites-link]').forEach((link) => link.addEventListener('click', (event) => {\n  if (page === 'inicio') {\n    event.preventDefault();\n    favoritesOnly = !favoritesOnly;\n    render();\n    document.querySelector('#favoritos').scrollIntoView({ behavior: 'smooth' });\n  }\n}));\ndocument.querySelector('#dialog-close').addEventListener('click', () => dialog.close());\ndocument.querySelector('#dialog-favorite').addEventListener('click', () => activeBook && toggleFavorite(activeBook.id));\ndialog.addEventListener('click', (event) => {\n  if (event.target === dialog) dialog.close();\n});\ndocument.querySelector('#account-button').addEventListener('click', () => accountDialog.showModal());\ndocument.querySelector('#account-close').addEventListener('click', () => accountDialog.close());\naccountDialog.addEventListener('click', (event) => {\n  if (event.target === accountDialog) accountDialog.close();\n});\ndocument.querySelector('#theme-toggle').addEventListener('click', () => {\n  const light = document.body.dataset.theme !== 'light';\n  document.body.dataset.theme = light ? 'light' : 'dark';\n  localStorage.setItem('yuri-island:theme', light ? 'light' : 'dark');\n});\nconst savedTheme = localStorage.getItem('yuri-island:theme');\nif (savedTheme === 'light') document.body.dataset.theme = 'light';\nrender();\n",
+    "total_lines": 218
+  },
+  "summary": "app.js: lines 101–218 of 218 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 118,
+    "total": 218
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\app.js"
+    }
+  ],
+  "links": []
+}

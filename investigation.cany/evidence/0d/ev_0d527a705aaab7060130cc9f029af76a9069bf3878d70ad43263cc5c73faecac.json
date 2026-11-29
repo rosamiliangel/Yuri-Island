@@ -1,0 +1,1960 @@
+{
+  "id": "ev_0d527a705aaab7060130cc9f029af76a9069bf3878d70ad43263cc5c73faecac",
+  "subject": {
+    "kind": "website",
+    "name": "https://yuri-island.com/"
+  },
+  "operation": "web_page_show",
+  "params": {
+    "endpoint": "http://127.0.0.1:51558",
+    "sensitive_value_declarations": 0
+  },
+  "result": {
+    "accessibility": {
+      "nodes": [
+        {
+          "name": "Inicio · Yuri Island",
+          "role": "RootWebArea"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "",
+          "role": "banner"
+        },
+        {
+          "name": "",
+          "role": "main"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "",
+          "role": "contentinfo"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "",
+          "role": "status"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": " Yuri Island",
+          "role": "link"
+        },
+        {
+          "name": "Secciones",
+          "role": "navigation"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Entrar / Crear cuenta",
+          "role": "button"
+        },
+        {
+          "name": "Cambiar tema",
+          "role": "button"
+        },
+        {
+          "name": "Administración",
+          "role": "link"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "",
+          "role": "LabelText"
+        },
+        {
+          "name": "Filtrar por estado",
+          "role": "combobox"
+        },
+        {
+          "name": "Ordenar obras",
+          "role": "combobox"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Biblioteca (7)",
+          "role": "heading"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "Canales de Yuri Island",
+          "role": "region"
+        },
+        {
+          "name": "",
+          "role": "paragraph"
+        },
+        {
+          "name": "",
+          "role": "paragraph"
+        },
+        {
+          "name": "Una visita por navegador al día. Las visitas por obra aparecen en sus fichas.",
+          "role": "StaticText"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Discord ↗",
+          "role": "link"
+        },
+        {
+          "name": "Facebook ↗",
+          "role": "link"
+        },
+        {
+          "name": " Yuri Island",
+          "role": "StaticText"
+        },
+        {
+          "name": "Inicio",
+          "role": "link"
+        },
+        {
+          "name": "Mangas",
+          "role": "link"
+        },
+        {
+          "name": "Manhuas",
+          "role": "link"
+        },
+        {
+          "name": "Manhwas",
+          "role": "link"
+        },
+        {
+          "name": "Oel",
+          "role": "link"
+        },
+        {
+          "name": "Ricolinos",
+          "role": "link"
+        },
+        {
+          "name": "Favoritos",
+          "role": "link"
+        },
+        {
+          "name": "Staff",
+          "role": "link"
+        },
+        {
+          "name": "Acerca de Yuri Island",
+          "role": "link"
+        },
+        {
+          "name": "Contacto",
+          "role": "link"
+        },
+        {
+          "name": "Comunidad",
+          "role": "link"
+        },
+        {
+          "name": "Entrar / Crear cuenta",
+          "role": "StaticText"
+        },
+        {
+          "name": "☀",
+          "role": "StaticText"
+        },
+        {
+          "name": "Administración",
+          "role": "StaticText"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "✿ TU RINCÓN DE LECTURA",
+          "role": "StaticText"
+        },
+        {
+          "name": "Descubre tu próxima historia yuri a leer",
+          "role": "heading"
+        },
+        {
+          "name": "",
+          "role": "paragraph"
+        },
+        {
+          "name": "Yuri Island: disfruta de las delicias del yuri",
+          "role": "image"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Buscar obras",
+          "role": "searchbox"
+        },
+        {
+          "name": "",
+          "role": "MenuListPopup"
+        },
+        {
+          "name": "",
+          "role": "MenuListPopup"
+        },
+        {
+          "name": "Biblioteca ",
+          "role": "StaticText"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "Todas las historias",
+          "role": "StaticText"
+        },
+        {
+          "name": "",
+          "role": "article"
+        },
+        {
+          "name": "",
+          "role": "article"
+        },
+        {
+          "name": "",
+          "role": "article"
+        },
+        {
+          "name": "",
+          "role": "article"
+        },
+        {
+          "name": "",
+          "role": "article"
+        },
+        {
+          "name": "",
+          "role": "article"
+        },
+        {
+          "name": "",
+          "role": "article"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "✿ NUESTRA COMUNIDAD",
+          "role": "StaticText"
+        },
+        {
+          "name": "Canales de Yuri Island",
+          "role": "heading"
+        },
+        {
+          "name": "",
+          "role": "paragraph"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "",
+          "role": "article"
+        },
+        {
+          "name": "",
+          "role": "article"
+        },
+        {
+          "name": "",
+          "role": "article"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Haz parte de Yuri Island",
+          "role": "heading"
+        },
+        {
+          "name": "",
+          "role": "paragraph"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Unirme al Discord (se abre en otra pestaña)",
+          "role": "link"
+        },
+        {
+          "name": "Visitar Facebook (se abre en otra pestaña)",
+          "role": "link"
+        },
+        {
+          "name": "Todos los derechos reservados a Yuri Island",
+          "role": "StaticText"
+        },
+        {
+          "name": "Visitas a la web: ",
+          "role": "StaticText"
+        },
+        {
+          "name": "",
+          "role": "strong"
+        },
+        {
+          "name": "Una visita por navegador al día. Las visitas por obra aparecen en sus fichas.",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Discord ↗",
+          "role": "StaticText"
+        },
+        {
+          "name": "Facebook ↗",
+          "role": "StaticText"
+        },
+        {
+          "name": " Yuri Island",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Inicio",
+          "role": "StaticText"
+        },
+        {
+          "name": "Mangas",
+          "role": "StaticText"
+        },
+        {
+          "name": "Manhuas",
+          "role": "StaticText"
+        },
+        {
+          "name": "Manhwas",
+          "role": "StaticText"
+        },
+        {
+          "name": "Oel",
+          "role": "StaticText"
+        },
+        {
+          "name": "Ricolinos",
+          "role": "StaticText"
+        },
+        {
+          "name": "Favoritos",
+          "role": "StaticText"
+        },
+        {
+          "name": "Staff",
+          "role": "StaticText"
+        },
+        {
+          "name": "Acerca de Yuri Island",
+          "role": "StaticText"
+        },
+        {
+          "name": "Contacto",
+          "role": "StaticText"
+        },
+        {
+          "name": "Comunidad",
+          "role": "StaticText"
+        },
+        {
+          "name": "Entrar / Crear cuenta",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "☀",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Administración",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "✿ TU RINCÓN DE LECTURA",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Descubre tu próxima historia yuri a leer",
+          "role": "StaticText"
+        },
+        {
+          "name": "Mangas, Manhuas, Manhwas, Oel y Ricolinos en un solo lugar.",
+          "role": "StaticText"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "Todos los estados",
+          "role": "option"
+        },
+        {
+          "name": "En emisión",
+          "role": "option"
+        },
+        {
+          "name": "Finalizada",
+          "role": "option"
+        },
+        {
+          "name": "Pausada",
+          "role": "option"
+        },
+        {
+          "name": "Más recientes",
+          "role": "option"
+        },
+        {
+          "name": "Título A–Z",
+          "role": "option"
+        },
+        {
+          "name": "Más capítulos",
+          "role": "option"
+        },
+        {
+          "name": "Biblioteca ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "(7)",
+          "role": "StaticText"
+        },
+        {
+          "name": "Todas las historias",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Abrir Lemon Pie Night",
+          "role": "button"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "En emisión",
+          "role": "StaticText"
+        },
+        {
+          "name": "Favorito",
+          "role": "button"
+        },
+        {
+          "name": "Lemon Pie Night",
+          "role": "button"
+        },
+        {
+          "name": "",
+          "role": "paragraph"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "Abrir Progammed To Love you",
+          "role": "button"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "En emisión",
+          "role": "StaticText"
+        },
+        {
+          "name": "Favorito",
+          "role": "button"
+        },
+        {
+          "name": "Progammed To Love you",
+          "role": "button"
+        },
+        {
+          "name": "",
+          "role": "paragraph"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "Abrir Falling Asleep Together",
+          "role": "button"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "En emisión",
+          "role": "StaticText"
+        },
+        {
+          "name": "Favorito",
+          "role": "button"
+        },
+        {
+          "name": "Falling Asleep Together",
+          "role": "button"
+        },
+        {
+          "name": "",
+          "role": "paragraph"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "Abrir With That Forbidden Girl In A Forbidden Place",
+          "role": "button"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Finalizada",
+          "role": "StaticText"
+        },
+        {
+          "name": "Favorito",
+          "role": "button"
+        },
+        {
+          "name": "With That Forbidden Girl In A Forbidden Place",
+          "role": "button"
+        },
+        {
+          "name": "",
+          "role": "paragraph"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "Abrir All's Nice!",
+          "role": "button"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "En emisión",
+          "role": "StaticText"
+        },
+        {
+          "name": "Favorito",
+          "role": "button"
+        },
+        {
+          "name": "All's Nice!",
+          "role": "button"
+        },
+        {
+          "name": "",
+          "role": "paragraph"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "Abrir On a Leash - Epilogos",
+          "role": "button"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Finalizada",
+          "role": "StaticText"
+        },
+        {
+          "name": "Favorito",
+          "role": "button"
+        },
+        {
+          "name": "On a Leash - Epilogos",
+          "role": "button"
+        },
+        {
+          "name": "",
+          "role": "paragraph"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "Abrir Let Loose",
+          "role": "button"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "En emisión",
+          "role": "StaticText"
+        },
+        {
+          "name": "Favorito",
+          "role": "button"
+        },
+        {
+          "name": "Let Loose",
+          "role": "button"
+        },
+        {
+          "name": "",
+          "role": "paragraph"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "✿ NUESTRA COMUNIDAD",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Canales de Yuri Island",
+          "role": "StaticText"
+        },
+        {
+          "name": "La historia continúa contigo. Entra a los canales de la web para conversar, compartir historias y publicar anuncios.",
+          "role": "StaticText"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "# chat",
+          "role": "StaticText"
+        },
+        {
+          "name": "Chat",
+          "role": "heading"
+        },
+        {
+          "name": "",
+          "role": "paragraph"
+        },
+        {
+          "name": "Entrar al canal →",
+          "role": "link"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "# historias-cortas-yuri",
+          "role": "StaticText"
+        },
+        {
+          "name": "Historias Cortas Yuri",
+          "role": "heading"
+        },
+        {
+          "name": "",
+          "role": "paragraph"
+        },
+        {
+          "name": "Entrar al canal →",
+          "role": "link"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "# el-mercadito",
+          "role": "StaticText"
+        },
+        {
+          "name": "El mercadito",
+          "role": "heading"
+        },
+        {
+          "name": "",
+          "role": "paragraph"
+        },
+        {
+          "name": "Entrar al canal →",
+          "role": "link"
+        },
+        {
+          "name": "Haz parte de Yuri Island",
+          "role": "StaticText"
+        },
+        {
+          "name": "También puedes unirte a nuestro Discord y seguirnos en Facebook.",
+          "role": "StaticText"
+        },
+        {
+          "name": "Unirme al Discord",
+          "role": "StaticText"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "(se abre en otra pestaña)",
+          "role": "StaticText"
+        },
+        {
+          "name": "Visitar Facebook",
+          "role": "StaticText"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "(se abre en otra pestaña)",
+          "role": "StaticText"
+        },
+        {
+          "name": "Todos los derechos reservados a Yuri Island",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Visitas a la web: ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "1484",
+          "role": "StaticText"
+        },
+        {
+          "name": "Discord ↗",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Facebook ↗",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Inicio",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Mangas",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Manhuas",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Manhwas",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Oel",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Ricolinos",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Favoritos",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Staff",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Acerca ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "de Yuri ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Island",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Contacto",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Comunidad",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Descubre tu próxima ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "historia yuri a leer",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Mangas, Manhuas, Manhwas, Oel y Ricolinos en ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "un solo lugar.",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "(7)",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "En emisión",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "♡",
+          "role": "StaticText"
+        },
+        {
+          "name": "Lemon Pie Night",
+          "role": "StaticText"
+        },
+        {
+          "name": "Yuri · Drama",
+          "role": "StaticText"
+        },
+        {
+          "name": "5 capítulos · 47 visitas",
+          "role": "StaticText"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "En emisión",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "♡",
+          "role": "StaticText"
+        },
+        {
+          "name": "Progammed To Love you",
+          "role": "StaticText"
+        },
+        {
+          "name": "Sci-Fi · Romance Girls' Love",
+          "role": "StaticText"
+        },
+        {
+          "name": "4 capítulos · 24 visitas",
+          "role": "StaticText"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "En emisión",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "♡",
+          "role": "StaticText"
+        },
+        {
+          "name": "Falling Asleep Together",
+          "role": "StaticText"
+        },
+        {
+          "name": "Yuri · Drama",
+          "role": "StaticText"
+        },
+        {
+          "name": "4 capítulos · 47 visitas",
+          "role": "StaticText"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "Finalizada",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "♡",
+          "role": "StaticText"
+        },
+        {
+          "name": "With That Forbidden Girl In A Forbidden Place",
+          "role": "StaticText"
+        },
+        {
+          "name": "Yuri · Drama",
+          "role": "StaticText"
+        },
+        {
+          "name": "4 capítulos · 51 visitas",
+          "role": "StaticText"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "En emisión",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "♡",
+          "role": "StaticText"
+        },
+        {
+          "name": "All's Nice!",
+          "role": "StaticText"
+        },
+        {
+          "name": "Yuri · Drama",
+          "role": "StaticText"
+        },
+        {
+          "name": "16 capítulos · 68 visitas",
+          "role": "StaticText"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "Finalizada",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "♡",
+          "role": "StaticText"
+        },
+        {
+          "name": "On a Leash - Epilogos",
+          "role": "StaticText"
+        },
+        {
+          "name": "Yuri · Drama",
+          "role": "StaticText"
+        },
+        {
+          "name": "15 capítulos · 57 visitas",
+          "role": "StaticText"
+        },
+        {
+          "name": "",
+          "role": "generic"
+        },
+        {
+          "name": "En emisión",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "♡",
+          "role": "StaticText"
+        },
+        {
+          "name": "Let Loose",
+          "role": "StaticText"
+        },
+        {
+          "name": "Yuri · Drama",
+          "role": "StaticText"
+        },
+        {
+          "name": "13 capítulos · 75 visitas",
+          "role": "StaticText"
+        },
+        {
+          "name": "Canales de Yuri Island",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "La historia continúa contigo. Entra a los canales de la web para conversar, ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "compartir historias y publicar anuncios.",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "# chat",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Chat",
+          "role": "StaticText"
+        },
+        {
+          "name": "Conversa con la comunidad, comparte tus gustos y conoce a otras personas que disfrutan del yuri.",
+          "role": "StaticText"
+        },
+        {
+          "name": "Entrar al canal →",
+          "role": "StaticText"
+        },
+        {
+          "name": "# historias-cortas-yuri",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Historias Cortas Yuri",
+          "role": "StaticText"
+        },
+        {
+          "name": "Descubre historias breves de romance entre chicas y comparte tus favoritas.",
+          "role": "StaticText"
+        },
+        {
+          "name": "Entrar al canal →",
+          "role": "StaticText"
+        },
+        {
+          "name": "# el-mercadito",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "El mercadito",
+          "role": "StaticText"
+        },
+        {
+          "name": "Un espacio para compartir compras, ventas e intercambios dentro de la comunidad.",
+          "role": "StaticText"
+        },
+        {
+          "name": "Entrar al canal →",
+          "role": "StaticText"
+        },
+        {
+          "name": "Haz parte de Yuri Island",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "También puedes unirte a nuestro Discord y seguirnos en Facebook.",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Unirme al Discord",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "(se abre en otra pestaña)",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Visitar Facebook",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "(se abre en otra pestaña)",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "1484",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Portada de Lemon Pie Night",
+          "role": "image"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Manga",
+          "role": "StaticText"
+        },
+        {
+          "name": "♡",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Lemon Pie Night",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Yuri · Drama",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "5 capítulos · 47 visitas",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Portada de Progammed To Love you",
+          "role": "image"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Manhua",
+          "role": "StaticText"
+        },
+        {
+          "name": "♡",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Progammed To Love you",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Sci-Fi · Romance Girls' Love",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "4 capítulos · 24 visitas",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Portada de Falling Asleep Together",
+          "role": "image"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Manhua",
+          "role": "StaticText"
+        },
+        {
+          "name": "♡",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Falling Asleep Together",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Yuri · Drama",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "4 capítulos · 47 visitas",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Portada de With That Forbidden Girl In A Forbidden Place",
+          "role": "image"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Manga",
+          "role": "StaticText"
+        },
+        {
+          "name": "♡",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "With That Forbidden Girl ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "In A Forbidden Place",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Yuri · Drama",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "4 capítulos · 51 visitas",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Portada de All's Nice!",
+          "role": "image"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Manhwa",
+          "role": "StaticText"
+        },
+        {
+          "name": "♡",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "All's Nice!",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Yuri · Drama",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "16 capítulos · 68 visitas",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Portada de On a Leash - Epilogos",
+          "role": "image"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Manhua",
+          "role": "StaticText"
+        },
+        {
+          "name": "♡",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "On a Leash - Epilogos",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Yuri · Drama",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "15 capítulos · 57 visitas",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Portada de Let Loose",
+          "role": "image"
+        },
+        {
+          "name": null,
+          "role": "none"
+        },
+        {
+          "name": "Manhua",
+          "role": "StaticText"
+        },
+        {
+          "name": "♡",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Let Loose",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Yuri · Drama",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "13 capítulos · 75 visitas",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Chat",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Conversa con la ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "comunidad, ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "comparte tus gustos ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "y conoce a otras ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "personas que ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "disfrutan del yuri.",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Entrar al canal →",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Historias Cortas ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Yuri",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Descubre historias ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "breves de romance ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "entre chicas y ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "comparte tus ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "favoritas.",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Entrar al canal →",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "El mercadito",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Un espacio para ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "compartir compras, ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "ventas e ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "intercambios dentro ",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "de la comunidad.",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Entrar al canal →",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Manga",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Manhua",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Manhua",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Manga",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Manhwa",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Manhua",
+          "role": "InlineTextBox"
+        },
+        {
+          "name": "Manhua",
+          "role": "InlineTextBox"
+        }
+      ]
+    },
+    "console": {
+      "count": 7,
+      "entries": [
+        {
+          "level": "error",
+          "source": "network",
+          "text": "Failed to load resource: the server responded with a status of 500 ()"
+        },
+        {
+          "level": "error",
+          "source": "network",
+          "text": "Failed to load resource: the server responded with a status of 500 ()"
+        },
+        {
+          "level": "error",
+          "source": "network",
+          "text": "Failed to load resource: the server responded with a status of 500 ()"
+        },
+        {
+          "level": "error",
+          "source": "network",
+          "text": "Failed to load resource: the server responded with a status of 500 ()"
+        },
+        {
+          "level": "error",
+          "source": "network",
+          "text": "Failed to load resource: the server responded with a status of 500 ()"
+        },
+        {
+          "level": "error",
+          "source": "network",
+          "text": "Failed to load resource: the server responded with a status of 500 ()"
+        },
+        {
+          "level": "error",
+          "source": "network",
+          "text": "Failed to load resource: the server responded with a status of 500 ()"
+        }
+      ],
+      "has_text": true
+    },
+    "dom": {
+      "attribute_names": [
+        "alt",
+        "aria-current",
+        "aria-hidden",
+        "aria-label",
+        "aria-labelledby",
+        "aria-live",
+        "autocomplete",
+        "charset",
+        "class",
+        "content",
+        "crossorigin",
+        "data-category",
+        "data-cf-beacon",
+        "data-entry",
+        "data-page",
+        "data-page-link",
+        "data-theme",
+        "defer",
+        "disabled",
+        "fetchpriority",
+        "for",
+        "height",
+        "hidden",
+        "href",
+        "id",
+        "integrity",
+        "lang",
+        "maxlength",
+        "minlength",
+        "name",
+        "placeholder",
+        "rel",
+        "required",
+        "role",
+        "rows",
+        "src",
+        "style",
+        "target",
+        "title",
+        "type",
+        "value",
+        "width"
+      ],
+      "elements_by_name": {
+        "a": 21,
+        "article": 19,
+        "body": 1,
+        "button": 35,
+        "dialog": 1,
+        "div": 50,
+        "footer": 1,
+        "form": 3,
+        "h1": 1,
+        "h2": 7,
+        "h3": 7,
+        "head": 1,
+        "header": 1,
+        "html": 1,
+        "img": 10,
+        "input": 7,
+        "label": 9,
+        "link": 4,
+        "main": 3,
+        "meta": 4,
+        "nav": 1,
+        "option": 7,
+        "p": 23,
+        "script": 6,
+        "section": 6,
+        "select": 3,
+        "small": 8,
+        "span": 48,
+        "strong": 11,
+        "textarea": 2,
+        "title": 1
+      },
+      "text_nodes": 165,
+      "total_nodes": 469,
+      "truncated": false
+    },
+    "dropped_events": 0,
+    "frame_origins": [
+      "https://yuri-island.com"
+    ],
+    "network": {
+      "request_count": 0,
+      "requests": []
+    },
+    "origin": "https://yuri-island.com/",
+    "resources": [
+      {
+        "mime_type": "application/json",
+        "type": "Image",
+        "url": "https://yuri-island.com/api/media/4b42ca40-600f-4692-a15d-bdfdcb418426"
+      },
+      {
+        "mime_type": "text/css",
+        "type": "Stylesheet",
+        "url": "https://yuri-island.com/styles.css?v=20261001"
+      },
+      {
+        "mime_type": "text/css",
+        "type": "Stylesheet",
+        "url": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      },
+      {
+        "mime_type": "image/png",
+        "type": "Image",
+        "url": "https://yuri-island.com/yuri-island-logo.png"
+      },
+      {
+        "mime_type": "application/json",
+        "type": "Image",
+        "url": "https://yuri-island.com/api/media/d3582460-9be4-45a5-8352-bc82321ccf26"
+      },
+      {
+        "mime_type": "text/javascript",
+        "type": "Script",
+        "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      },
+      {
+        "mime_type": "application/json",
+        "type": "Image",
+        "url": "https://yuri-island.com/api/media/b247802f-c0dc-4e55-a43a-62d048cf6aca"
+      },
+      {
+        "mime_type": "font/woff2",
+        "type": "Font",
+        "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2"
+      },
+      {
+        "mime_type": "font/woff2",
+        "type": "Font",
+        "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgA.woff2"
+      },
+      {
+        "mime_type": "application/json",
+        "type": "Image",
+        "url": "https://yuri-island.com/api/media/000810ef-8a5c-48f9-a5de-e2ff7981da8b"
+      },
+      {
+        "mime_type": "text/javascript",
+        "type": "Script",
+        "url": "https://yuri-island.com/live-demo.js?v=20260929d"
+      },
+      {
+        "mime_type": "text/javascript",
+        "type": "Script",
+        "url": "https://yuri-island.com/community.js?v=20261015b"
+      },
+      {
+        "mime_type": "text/javascript",
+        "type": "Script",
+        "url": "https://yuri-island.com/recovery-links.js?v=20261002"
+      },
+      {
+        "mime_type": "text/css",
+        "type": "Stylesheet",
+        "url": "https://yuri-island.com/community.css?v=20261015b"
+      },
+      {
+        "mime_type": "application/json",
+        "type": "Image",
+        "url": "https://yuri-island.com/api/media/cf31187b-3e3e-4b6b-86b7-142fc3ef3ac8"
+      },
+      {
+        "mime_type": "application/json",
+        "type": "Image",
+        "url": "https://yuri-island.com/api/media/1d6cb86f-9f42-4649-b437-5930ab04720d"
+      },
+      {
+        "mime_type": "application/json",
+        "type": "Image",
+        "url": "https://yuri-island.com/api/media/e9d50285-3cd7-4bc7-b9f4-57d7f3836aea"
+      },
+      {
+        "mime_type": "text/javascript",
+        "type": "Script",
+        "url": "https://yuri-island.com/navigation.js?v=20260929d"
+      },
+      {
+        "mime_type": "text/javascript",
+        "type": "Script",
+        "url": "https://yuri-island.com/app.js?v=20261015b"
+      }
+    ],
+    "scripts": [
+      {
+        "length": 1812,
+        "source_map_url": null,
+        "url": "https://yuri-island.com/navigation.js?v=20260929d"
+      },
+      {
+        "length": 2978,
+        "source_map_url": null,
+        "url": "https://yuri-island.com/live-demo.js?v=20260929d"
+      },
+      {
+        "length": 4051,
+        "source_map_url": null,
+        "url": "https://yuri-island.com/community.js?v=20261015b"
+      },
+      {
+        "length": 31853,
+        "source_map_url": null,
+        "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      },
+      {
+        "length": 348,
+        "source_map_url": null,
+        "url": "https://yuri-island.com/recovery-links.js?v=20261002"
+      },
+      {
+        "length": 17549,
+        "source_map_url": null,
+        "url": "https://yuri-island.com/app.js?v=20261015b"
+      }
+    ],
+    "scripts_truncated": false,
+    "secret_redactions": 0,
+    "storage_keys": null,
+    "watch_ms": 10000,
+    "websockets": {
+      "connections": [],
+      "frames": []
+    }
+  },
+  "summary": "Inspected https://yuri-island.com/: 6 script(s), 0 request outline(s), 1 frame origin(s).",
+  "confidence": "observed",
+  "authority": "earlier-record",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "passive_snapshot",
+      "message": "A passive observation of one moment in a live page; it shows what happened during the window, not everything the page can do."
+    },
+    {
+      "code": "values_not_kept",
+      "message": "Cookies, authorization headers and storage values are never kept; JSON bodies are reduced to outlines and declared secrets are redacted."
+    }
+  ],
+  "coverage": {
+    "status": "partial"
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://yuri-island.com/"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,488 @@
+{
+  "id": "ev_41419d74cbccf50c9f581f58c7e8dd4def14cf05c04e807d752d024e23c98c9c",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:64641/manhwas.html"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": false,
+    "visitor_view": false,
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 0,
+      "headings": 10,
+      "images": 3,
+      "links": 15,
+      "outline": 37
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 7,
+          "value": "#321b27"
+        },
+        {
+          "count": 2,
+          "value": "#211019"
+        },
+        {
+          "count": 2,
+          "value": "#482535"
+        },
+        {
+          "count": 1,
+          "value": "#321b27f0"
+        },
+        {
+          "count": 1,
+          "value": "#322040cf"
+        },
+        {
+          "count": 1,
+          "value": "#211019bf"
+        }
+      ],
+      "css_variables": {
+        "--blue": "#5865f2",
+        "--bright": "#ff85d0",
+        "--lilac": "#e4c9e3",
+        "--muted": "#d7acbe",
+        "--overlay": "#321b27f0",
+        "--page": "#211019",
+        "--pink": "#ee83a9",
+        "--purple": "#322040cf",
+        "--radius-card": "15px",
+        "--radius-large": "22px",
+        "--radius-medium": "12px",
+        "--radius-pill": "30px",
+        "--radius-small": "9px",
+        "--surface": "#321b27",
+        "--surface-raised": "#482535",
+        "--text": "#fff0f5"
+      },
+      "font_faces": [
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "700"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 14,
+          "value": "14.4px"
+        },
+        {
+          "count": 8,
+          "value": "16px"
+        },
+        {
+          "count": 2,
+          "value": "24px"
+        },
+        {
+          "count": 2,
+          "value": "12.48px"
+        },
+        {
+          "count": 2,
+          "value": "12.16px"
+        },
+        {
+          "count": 1,
+          "value": "20.8px"
+        },
+        {
+          "count": 1,
+          "value": "48px"
+        },
+        {
+          "count": 1,
+          "value": "23px"
+        },
+        {
+          "count": 1,
+          "value": "12px"
+        },
+        {
+          "count": 1,
+          "value": "21.6px"
+        },
+        {
+          "count": 1,
+          "value": "11.68px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 17,
+          "value": "700"
+        },
+        {
+          "count": 14,
+          "value": "400"
+        },
+        {
+          "count": 3,
+          "value": "600"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 30,
+          "value": "\"DM Sans\", system-ui, sans-serif"
+        },
+        {
+          "count": 4,
+          "value": "\"Playfair Display\", Georgia, serif"
+        }
+      ],
+      "max_widths": [
+        {
+          "count": 2,
+          "value": "1260px"
+        },
+        {
+          "count": 2,
+          "value": "760px"
+        },
+        {
+          "count": 1,
+          "value": "530px"
+        },
+        {
+          "count": 1,
+          "value": "226px"
+        }
+      ],
+      "radii": [
+        {
+          "count": 12,
+          "value": "30px"
+        },
+        {
+          "count": 3,
+          "value": "50%"
+        },
+        {
+          "count": 3,
+          "value": "9px"
+        },
+        {
+          "count": 1,
+          "value": "22px"
+        },
+        {
+          "count": 1,
+          "value": "15px"
+        }
+      ],
+      "shadows": [],
+      "spacing": [
+        {
+          "count": 28,
+          "value": "6px"
+        },
+        {
+          "count": 22,
+          "value": "11px"
+        },
+        {
+          "count": 11,
+          "value": "14px"
+        },
+        {
+          "count": 11,
+          "value": "9px"
+        },
+        {
+          "count": 8,
+          "value": "24px"
+        },
+        {
+          "count": 7,
+          "value": "12px"
+        },
+        {
+          "count": 6,
+          "value": "1px"
+        },
+        {
+          "count": 6,
+          "value": "28px"
+        },
+        {
+          "count": 4,
+          "value": "10px"
+        },
+        {
+          "count": 4,
+          "value": "2px"
+        },
+        {
+          "count": 4,
+          "value": "-1px"
+        },
+        {
+          "count": 3,
+          "value": "4px"
+        },
+        {
+          "count": 3,
+          "value": "8px"
+        },
+        {
+          "count": 2,
+          "value": "5px"
+        },
+        {
+          "count": 2,
+          "value": "36px"
+        },
+        {
+          "count": 2,
+          "value": "3px"
+        },
+        {
+          "count": 2,
+          "value": "35px"
+        },
+        {
+          "count": 2,
+          "value": "20px"
+        },
+        {
+          "count": 1,
+          "value": "120px"
+        },
+        {
+          "count": 1,
+          "value": "30px"
+        },
+        {
+          "count": 1,
+          "value": "90px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 21,
+          "value": "#d7acbe"
+        },
+        {
+          "count": 6,
+          "value": "#ee83a9"
+        },
+        {
+          "count": 4,
+          "value": "#fff0f5"
+        },
+        {
+          "count": 1,
+          "value": "#ff85d0"
+        },
+        {
+          "count": 1,
+          "value": "#ffffff"
+        },
+        {
+          "count": 1,
+          "value": "#e4c9e3"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes/manhwas-html",
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 1503,
+        "sha256": "a84b48c30a01df3ee809d3d65d4ea4269b32d2713655a159c2bd706825b776b2",
+        "width": 1440
+      },
+      {
+        "css_width": 768,
+        "cut": false,
+        "file": "screenshot-768.png",
+        "height": 1525,
+        "sha256": "7794c1c577c6435beb8fb3fd921871b4e48906fc434cae902d6a87a38de102a8",
+        "width": 768
+      },
+      {
+        "css_width": 390,
+        "cut": false,
+        "file": "screenshot-390.png",
+        "height": 1650,
+        "sha256": "19218ebc219124eadb575e53fd64837dd6c257e6761137d1ea707efaf9aa0c2e",
+        "width": 390
+      }
+    ],
+    "title": "Manhwas · Yuri Island",
+    "url": "http://127.0.0.1:64641/manhwas.html"
+  },
+  "summary": "Captured http://127.0.0.1:64641/manhwas.html: 3 screenshot(s), 37 outline items, 10 headings, 3 images, 15 links, 0 forms → C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes/manhwas-html.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "cross_origin_css",
+      "message": "CSS custom properties and breakpoints from cross-origin stylesheets can't be read."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:64641/manhwas.html"
+    },
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes/manhwas-html"
+    }
+  ],
+  "links": []
+}

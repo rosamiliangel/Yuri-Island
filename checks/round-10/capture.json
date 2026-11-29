@@ -1,0 +1,3037 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "banner": 1,
+      "contentinfo": 1,
+      "main": 1,
+      "navigation": 1
+    },
+    "lang": "es",
+    "unnamed_controls": 0,
+    "unnamed_examples": []
+  },
+  "assets": {
+    "background_images": [],
+    "fonts": [
+      "https://fonts.googleapis.com/css2"
+    ],
+    "images": [
+      {
+        "alt": "Logo de Yuri Island",
+        "h": 500,
+        "src": "http://127.0.0.1:51170/covers/yuri-island-logo.png",
+        "w": 500
+      },
+      {
+        "alt": "Yuri Island: disfruta de las delicias del yuri",
+        "h": 500,
+        "src": "http://127.0.0.1:51170/covers/yuri-island-logo.png",
+        "w": 500
+      },
+      {
+        "alt": "Portada ilustrada de Lemon Pie Night",
+        "h": 150,
+        "src": "http://127.0.0.1:51170/covers/cover-rose.svg",
+        "w": 104
+      },
+      {
+        "alt": "Portada ilustrada de Progammed To Love you",
+        "h": 150,
+        "src": "http://127.0.0.1:51170/covers/cover-peach.svg",
+        "w": 104
+      },
+      {
+        "alt": "Portada ilustrada de Falling Asleep Together",
+        "h": 150,
+        "src": "http://127.0.0.1:51170/covers/cover-lilac.svg",
+        "w": 104
+      },
+      {
+        "alt": "Portada ilustrada de With That Forbidden Girl In A Forbidden Place",
+        "h": 150,
+        "src": "http://127.0.0.1:51170/covers/cover-blue.svg",
+        "w": 104
+      },
+      {
+        "alt": "Portada ilustrada de All's Nice!",
+        "h": 150,
+        "src": "http://127.0.0.1:51170/covers/cover-sunset.svg",
+        "w": 104
+      },
+      {
+        "alt": "Portada ilustrada de On a Leash - Epilogos",
+        "h": 150,
+        "src": "http://127.0.0.1:51170/covers/cover-green.svg",
+        "w": 104
+      },
+      {
+        "alt": "Portada ilustrada de Let Loose",
+        "h": 150,
+        "src": "http://127.0.0.1:51170/covers/cover-night.svg",
+        "w": 104
+      },
+      {
+        "alt": "",
+        "h": 150,
+        "src": "http://127.0.0.1:51170/covers/cover-rose.svg",
+        "w": 104
+      }
+    ],
+    "inline_scripts": 0,
+    "requests": [
+      {
+        "bytes": 985,
+        "type": "link",
+        "url": "https://fonts.googleapis.com/css2"
+      },
+      {
+        "bytes": 23791,
+        "type": "link",
+        "url": "http://127.0.0.1:51170/styles.css"
+      },
+      {
+        "bytes": 11527,
+        "type": "script",
+        "url": "http://127.0.0.1:51170/app.js"
+      },
+      {
+        "bytes": 173701,
+        "type": "img",
+        "url": "http://127.0.0.1:51170/covers/yuri-island-logo.png"
+      },
+      {
+        "bytes": 1684,
+        "type": "img",
+        "url": "http://127.0.0.1:51170/covers/cover-rose.svg"
+      },
+      {
+        "bytes": 1683,
+        "type": "img",
+        "url": "http://127.0.0.1:51170/covers/cover-peach.svg"
+      },
+      {
+        "bytes": 1683,
+        "type": "img",
+        "url": "http://127.0.0.1:51170/covers/cover-lilac.svg"
+      },
+      {
+        "bytes": 1684,
+        "type": "img",
+        "url": "http://127.0.0.1:51170/covers/cover-blue.svg"
+      },
+      {
+        "bytes": 1683,
+        "type": "img",
+        "url": "http://127.0.0.1:51170/covers/cover-sunset.svg"
+      },
+      {
+        "bytes": 1683,
+        "type": "img",
+        "url": "http://127.0.0.1:51170/covers/cover-green.svg"
+      },
+      {
+        "bytes": 1683,
+        "type": "img",
+        "url": "http://127.0.0.1:51170/covers/cover-night.svg"
+      },
+      {
+        "bytes": 882,
+        "type": "other",
+        "url": "http://127.0.0.1:51170/favicon.svg"
+      }
+    ],
+    "scripts": [
+      "http://127.0.0.1:51170/app.js"
+    ],
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap",
+      "http://127.0.0.1:51170/styles.css"
+    ]
+  },
+  "breakpoints": [
+    {
+      "count": 1,
+      "px": 530,
+      "query": "max-width 530px"
+    },
+    {
+      "count": 1,
+      "px": 600,
+      "query": "max-width 600px"
+    },
+    {
+      "count": 1,
+      "px": 700,
+      "query": "max-width 700px"
+    },
+    {
+      "count": 1,
+      "px": 760,
+      "query": "max-width 760px"
+    },
+    {
+      "count": 2,
+      "px": 761,
+      "query": "min-width 761px"
+    },
+    {
+      "count": 1,
+      "px": 1000,
+      "query": "min-width 1000px"
+    },
+    {
+      "count": 2,
+      "px": 1050,
+      "query": "max-width 1050px"
+    }
+  ],
+  "design": {
+    "backgrounds": [
+      {
+        "count": 16,
+        "value": "#321b27"
+      },
+      {
+        "count": 10,
+        "value": "#482535"
+      },
+      {
+        "count": 7,
+        "value": "#211019bf"
+      },
+      {
+        "count": 3,
+        "value": "#48253594"
+      },
+      {
+        "count": 2,
+        "value": "#211019"
+      },
+      {
+        "count": 2,
+        "value": "#322040cf"
+      },
+      {
+        "count": 1,
+        "value": "#321b27f0"
+      },
+      {
+        "count": 1,
+        "value": "#ee83a91f"
+      },
+      {
+        "count": 1,
+        "value": "#5865f2"
+      },
+      {
+        "count": 1,
+        "value": "#0866dc"
+      }
+    ],
+    "css_variables": {
+      "--blue": "#5865f2",
+      "--bright": "#ff85d0",
+      "--lilac": "#e4c9e3",
+      "--muted": "#d7acbe",
+      "--overlay": "#321b27f0",
+      "--page": "#211019",
+      "--pink": "#ee83a9",
+      "--purple": "#322040cf",
+      "--radius-card": "15px",
+      "--radius-large": "22px",
+      "--radius-medium": "12px",
+      "--radius-pill": "30px",
+      "--radius-small": "9px",
+      "--surface": "#321b27",
+      "--surface-raised": "#482535",
+      "--text": "#fff0f5"
+    },
+    "font_faces": [
+      {
+        "family": "DM Sans",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "DM Sans",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "DM Sans",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "DM Sans",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "DM Sans",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "DM Sans",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "DM Sans",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "DM Sans",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Playfair Display",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "700"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 19,
+        "value": "16px"
+      },
+      {
+        "count": 14,
+        "value": "14.4px"
+      },
+      {
+        "count": 12,
+        "value": "14px"
+      },
+      {
+        "count": 10,
+        "value": "12px"
+      },
+      {
+        "count": 10,
+        "value": "20px"
+      },
+      {
+        "count": 9,
+        "value": "12.48px"
+      },
+      {
+        "count": 8,
+        "value": "12.16px"
+      },
+      {
+        "count": 7,
+        "value": "11.68px"
+      },
+      {
+        "count": 4,
+        "value": "23px"
+      },
+      {
+        "count": 2,
+        "value": "48px"
+      },
+      {
+        "count": 2,
+        "value": "25.6px"
+      },
+      {
+        "count": 1,
+        "value": "21.6px"
+      },
+      {
+        "count": 1,
+        "value": "20.8px"
+      },
+      {
+        "count": 1,
+        "value": "24px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 66,
+        "value": "400"
+      },
+      {
+        "count": 22,
+        "value": "600"
+      },
+      {
+        "count": 12,
+        "value": "700"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 85,
+        "value": "\"DM Sans\", system-ui, sans-serif"
+      },
+      {
+        "count": 15,
+        "value": "\"Playfair Display\", Georgia, serif"
+      }
+    ],
+    "max_widths": [
+      {
+        "count": 3,
+        "value": "1260px"
+      },
+      {
+        "count": 2,
+        "value": "760px"
+      },
+      {
+        "count": 1,
+        "value": "530px"
+      },
+      {
+        "count": 1,
+        "value": "700px"
+      }
+    ],
+    "radii": [
+      {
+        "count": 19,
+        "value": "30px"
+      },
+      {
+        "count": 11,
+        "value": "15px"
+      },
+      {
+        "count": 9,
+        "value": "50%"
+      },
+      {
+        "count": 8,
+        "value": "9px"
+      },
+      {
+        "count": 3,
+        "value": "12px"
+      },
+      {
+        "count": 1,
+        "value": "22px"
+      }
+    ],
+    "shadows": [],
+    "spacing": [
+      {
+        "count": 55,
+        "value": "6px"
+      },
+      {
+        "count": 33,
+        "value": "9px"
+      },
+      {
+        "count": 29,
+        "value": "12px"
+      },
+      {
+        "count": 28,
+        "value": "10px"
+      },
+      {
+        "count": 28,
+        "value": "8px"
+      },
+      {
+        "count": 24,
+        "value": "4px"
+      },
+      {
+        "count": 18,
+        "value": "1px"
+      },
+      {
+        "count": 16,
+        "value": "2px"
+      },
+      {
+        "count": 14,
+        "value": "3px"
+      },
+      {
+        "count": 14,
+        "value": "26px"
+      },
+      {
+        "count": 12,
+        "value": "14px"
+      },
+      {
+        "count": 10,
+        "value": "15px"
+      },
+      {
+        "count": 8,
+        "value": "24px"
+      },
+      {
+        "count": 8,
+        "value": "-1px"
+      },
+      {
+        "count": 6,
+        "value": "20px"
+      },
+      {
+        "count": 6,
+        "value": "28px"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "16px"
+      },
+      {
+        "count": 3,
+        "value": "35px"
+      },
+      {
+        "count": 2,
+        "value": "5px"
+      },
+      {
+        "count": 2,
+        "value": "36px"
+      },
+      {
+        "count": 2,
+        "value": "32px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      },
+      {
+        "count": 1,
+        "value": "30px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 43,
+        "value": "#d7acbe"
+      },
+      {
+        "count": 24,
+        "value": "#fff0f5"
+      },
+      {
+        "count": 13,
+        "value": "#ffffff"
+      },
+      {
+        "count": 10,
+        "value": "#ee83a9"
+      },
+      {
+        "count": 8,
+        "value": "#ff85d0"
+      },
+      {
+        "count": 2,
+        "value": "#e4c9e3"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Descubre tu próxima historia yuri a leer"
+    },
+    {
+      "level": 2,
+      "text": "Biblioteca (7)"
+    },
+    {
+      "level": 3,
+      "text": "Aún no hay historias aquí"
+    },
+    {
+      "level": 2,
+      "text": "Canales de Yuri Island"
+    },
+    {
+      "level": 3,
+      "text": "Chat"
+    },
+    {
+      "level": 3,
+      "text": "Historias Cortas Yuri"
+    },
+    {
+      "level": 3,
+      "text": "El mercadito"
+    },
+    {
+      "level": 3,
+      "text": "Haz parte de Yuri Island"
+    },
+    {
+      "level": 2,
+      "text": "Un lugar para encontrar tu próxima lectura"
+    },
+    {
+      "level": 2,
+      "text": "Comentarios"
+    },
+    {
+      "level": 2,
+      "text": "Staff"
+    },
+    {
+      "level": 3,
+      "text": "Objetivo del staff"
+    },
+    {
+      "level": 3,
+      "text": "Miembros"
+    },
+    {
+      "level": 2,
+      "text": "Acerca de Yuri Island"
+    },
+    {
+      "level": 2,
+      "text": "Contacto"
+    },
+    {
+      "level": 2,
+      "text": ""
+    },
+    {
+      "level": 3,
+      "text": "Capítulos"
+    },
+    {
+      "level": 2,
+      "text": "Entra a tu cuenta"
+    }
+  ],
+  "health": {
+    "errors": [],
+    "failed_requests": []
+  },
+  "lang": "es",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "background": "#321b27f0",
+          "column": {
+            "max_w": 1260,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 1260,
+            "x": 83
+          },
+          "h": 118,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 1425,
+          "y": 0
+        },
+        {
+          "gap": 5,
+          "h": 78,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 840,
+          "y": 20
+        },
+        {
+          "column": {
+            "max_w": 1260,
+            "pad": [
+              24,
+              24
+            ],
+            "w": 1260,
+            "x": 83
+          },
+          "h": 1690,
+          "heading": "Descubre tu próxima historia yuri a leer",
+          "pad": [
+            30,
+            24,
+            90,
+            24
+          ],
+          "per_row": 5,
+          "tag": "main",
+          "w": 1260,
+          "y": 118
+        },
+        {
+          "background": "#322040cf",
+          "column": {
+            "max_w": 760,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 760,
+            "x": 144
+          },
+          "gap": 28,
+          "h": 418,
+          "heading": "Descubre tu próxima historia yuri a leer",
+          "pad": [
+            28,
+            36,
+            28,
+            36
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 1212,
+          "y": 176
+        },
+        {
+          "h": 1096,
+          "heading": "Biblioteca (7)",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 5,
+          "tag": "section",
+          "w": 1212,
+          "y": 622
+        },
+        {
+          "background": "#321b27",
+          "h": 492,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 231,
+          "y": 742
+        },
+        {
+          "background": "#321b27",
+          "h": 492,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 231,
+          "y": 742
+        },
+        {
+          "background": "#321b27",
+          "h": 492,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 231,
+          "y": 742
+        },
+        {
+          "background": "#321b27",
+          "h": 492,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 231,
+          "y": 742
+        },
+        {
+          "background": "#321b27",
+          "h": 492,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 231,
+          "y": 742
+        },
+        {
+          "background": "#321b27",
+          "h": 471,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 231,
+          "y": 1248
+        },
+        {
+          "background": "#321b27",
+          "h": 471,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 231,
+          "y": 1248
+        },
+        {
+          "column": {
+            "max_w": 1260,
+            "pad": [
+              24,
+              24
+            ],
+            "w": 1260,
+            "x": 0
+          },
+          "h": 688,
+          "heading": "Canales de Yuri Island",
+          "pad": [
+            32,
+            24,
+            32,
+            24
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 1260,
+          "y": 1849
+        },
+        {
+          "background": "#321b27",
+          "h": 335,
+          "heading": "Chat",
+          "pad": [
+            26,
+            26,
+            26,
+            26
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 391,
+          "y": 2035
+        },
+        {
+          "background": "#321b27",
+          "h": 335,
+          "heading": "Historias Cortas Yuri",
+          "pad": [
+            26,
+            26,
+            26,
+            26
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 391,
+          "y": 2035
+        },
+        {
+          "background": "#321b27",
+          "h": 335,
+          "heading": "El mercadito",
+          "pad": [
+            26,
+            26,
+            26,
+            26
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 391,
+          "y": 2035
+        },
+        {
+          "background": "#321b27",
+          "h": 203,
+          "pad": [
+            35,
+            20,
+            35,
+            20
+          ],
+          "per_row": 1,
+          "tag": "footer",
+          "w": 1425,
+          "y": 2592
+        }
+      ],
+      "page_h": 2795,
+      "page_w": 1425,
+      "type": {
+        "body": 16,
+        "h1": 48,
+        "h2": 23,
+        "h3": 20
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "background": "#321b27f0",
+          "column": {
+            "max_w": 1260,
+            "pad": [
+              18,
+              18
+            ],
+            "w": 753,
+            "x": 0
+          },
+          "h": 374,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "header",
+          "w": 753,
+          "y": 0
+        },
+        {
+          "gap": 5,
+          "h": 342,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "nav",
+          "w": 166,
+          "y": 15
+        },
+        {
+          "column": {
+            "max_w": 1260,
+            "pad": [
+              24,
+              24
+            ],
+            "w": 753,
+            "x": 0
+          },
+          "h": 1504,
+          "heading": "Descubre tu próxima historia yuri a leer",
+          "pad": [
+            30,
+            24,
+            90,
+            24
+          ],
+          "per_row": 4,
+          "tag": "main",
+          "w": 753,
+          "y": 374
+        },
+        {
+          "background": "#322040cf",
+          "column": {
+            "max_w": 760,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 351,
+            "x": 61
+          },
+          "gap": 28,
+          "h": 288,
+          "heading": "Descubre tu próxima historia yuri a leer",
+          "pad": [
+            28,
+            36,
+            28,
+            36
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 705,
+          "y": 432
+        },
+        {
+          "h": 1040,
+          "heading": "Biblioteca (7)",
+          "pad": [
+            0,
+            0,
+            90,
+            0
+          ],
+          "per_row": 4,
+          "tag": "section",
+          "w": 705,
+          "y": 748
+        },
+        {
+          "background": "#321b27",
+          "h": 419,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 166,
+          "y": 868
+        },
+        {
+          "background": "#321b27",
+          "h": 419,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 166,
+          "y": 868
+        },
+        {
+          "background": "#321b27",
+          "h": 419,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 166,
+          "y": 868
+        },
+        {
+          "background": "#321b27",
+          "h": 419,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 166,
+          "y": 868
+        },
+        {
+          "background": "#321b27",
+          "h": 397,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 166,
+          "y": 1301
+        },
+        {
+          "background": "#321b27",
+          "h": 397,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 166,
+          "y": 1301
+        },
+        {
+          "background": "#321b27",
+          "h": 397,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 166,
+          "y": 1301
+        },
+        {
+          "column": {
+            "max_w": 1260,
+            "pad": [
+              24,
+              24
+            ],
+            "w": 753,
+            "x": 0
+          },
+          "h": 772,
+          "heading": "Canales de Yuri Island",
+          "pad": [
+            32,
+            24,
+            32,
+            24
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 753,
+          "y": 1919
+        },
+        {
+          "background": "#321b27",
+          "h": 387,
+          "heading": "Chat",
+          "pad": [
+            26,
+            26,
+            26,
+            26
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 222,
+          "y": 2113
+        },
+        {
+          "background": "#321b27",
+          "h": 387,
+          "heading": "Historias Cortas Yuri",
+          "pad": [
+            26,
+            26,
+            26,
+            26
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 222,
+          "y": 2113
+        },
+        {
+          "background": "#321b27",
+          "h": 387,
+          "heading": "El mercadito",
+          "pad": [
+            26,
+            26,
+            26,
+            26
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 222,
+          "y": 2113
+        },
+        {
+          "background": "#321b27",
+          "h": 222,
+          "pad": [
+            35,
+            20,
+            35,
+            20
+          ],
+          "per_row": 1,
+          "tag": "footer",
+          "w": 753,
+          "y": 2745
+        }
+      ],
+      "page_h": 2967,
+      "page_w": 753,
+      "type": {
+        "body": 16,
+        "h1": 32,
+        "h2": 23,
+        "h3": 20
+      },
+      "width": 768
+    },
+    {
+      "blocks": [
+        {
+          "background": "#321b27f0",
+          "column": {
+            "max_w": 1260,
+            "pad": [
+              14,
+              14
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 169,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "header",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "gap": 3,
+          "h": 102,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "nav",
+          "w": 362,
+          "y": 56
+        },
+        {
+          "column": {
+            "max_w": 1260,
+            "pad": [
+              14,
+              14
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 2484,
+          "heading": "Descubre tu próxima historia yuri a leer",
+          "pad": [
+            18,
+            14,
+            70,
+            14
+          ],
+          "per_row": 2,
+          "tag": "main",
+          "w": 390,
+          "y": 169
+        },
+        {
+          "background": "#322040cf",
+          "column": {
+            "max_w": 760,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 299,
+            "x": 56
+          },
+          "gap": 28,
+          "h": 525,
+          "heading": "Descubre tu próxima historia yuri a leer",
+          "pad": [
+            24,
+            20,
+            24,
+            20
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 341,
+          "y": 215
+        },
+        {
+          "h": 1829,
+          "heading": "Biblioteca (7)",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 362,
+          "y": 754
+        },
+        {
+          "background": "#321b27",
+          "h": 401,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 176,
+          "y": 967
+        },
+        {
+          "background": "#321b27",
+          "h": 401,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 176,
+          "y": 967
+        },
+        {
+          "background": "#321b27",
+          "h": 422,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 176,
+          "y": 1379
+        },
+        {
+          "background": "#321b27",
+          "h": 422,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 176,
+          "y": 1379
+        },
+        {
+          "background": "#321b27",
+          "h": 381,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 176,
+          "y": 1811
+        },
+        {
+          "background": "#321b27",
+          "h": 381,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 176,
+          "y": 1811
+        },
+        {
+          "background": "#321b27",
+          "h": 381,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 176,
+          "y": 2202
+        },
+        {
+          "column": {
+            "max_w": 1260,
+            "pad": [
+              14,
+              14
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 1572,
+          "heading": "Canales de Yuri Island",
+          "pad": [
+            32,
+            14,
+            32,
+            14
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 390,
+          "y": 2694
+        },
+        {
+          "background": "#321b27",
+          "h": 335,
+          "heading": "Chat",
+          "pad": [
+            22,
+            22,
+            22,
+            22
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 362,
+          "y": 2902
+        },
+        {
+          "background": "#321b27",
+          "h": 335,
+          "heading": "Historias Cortas Yuri",
+          "pad": [
+            22,
+            22,
+            22,
+            22
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 362,
+          "y": 3257
+        },
+        {
+          "background": "#321b27",
+          "h": 335,
+          "heading": "El mercadito",
+          "pad": [
+            22,
+            22,
+            22,
+            22
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 362,
+          "y": 3612
+        },
+        {
+          "background": "#321b27",
+          "h": 241,
+          "pad": [
+            35,
+            20,
+            35,
+            20
+          ],
+          "per_row": 2,
+          "tag": "footer",
+          "w": 390,
+          "y": 4321
+        }
+      ],
+      "page_h": 4562,
+      "page_w": 390,
+      "type": {
+        "body": 14,
+        "h1": 32,
+        "h2": 22,
+        "h3": 20
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "http://127.0.0.1:51170/index.html",
+      "text": "Yuri Island"
+    },
+    {
+      "href": "http://127.0.0.1:51170/index.html",
+      "text": "Inicio"
+    },
+    {
+      "href": "http://127.0.0.1:51170/mangas.html",
+      "text": "Mangas"
+    },
+    {
+      "href": "http://127.0.0.1:51170/manhuas.html",
+      "text": "Manhuas"
+    },
+    {
+      "href": "http://127.0.0.1:51170/manhwas.html",
+      "text": "Manhwas"
+    },
+    {
+      "href": "http://127.0.0.1:51170/index.html#oel",
+      "text": "Oel"
+    },
+    {
+      "href": "http://127.0.0.1:51170/index.html#ricolinos",
+      "text": "Ricolinos"
+    },
+    {
+      "href": "http://127.0.0.1:51170/#favoritos",
+      "text": "Favoritos"
+    },
+    {
+      "href": "http://127.0.0.1:51170/index.html#staff",
+      "text": "Staff"
+    },
+    {
+      "href": "http://127.0.0.1:51170/index.html#acerca",
+      "text": "Acerca de Yuri Island"
+    },
+    {
+      "href": "http://127.0.0.1:51170/index.html#contacto",
+      "text": "Contacto"
+    },
+    {
+      "href": "http://127.0.0.1:51170/index.html#comunidad",
+      "text": "Comunidad"
+    },
+    {
+      "href": "http://127.0.0.1:51170/#contacto",
+      "text": "Entrar al canal →"
+    },
+    {
+      "href": "http://127.0.0.1:51170/#contacto",
+      "text": "Entrar al canal →"
+    },
+    {
+      "href": "http://127.0.0.1:51170/#contacto",
+      "text": "Entrar al canal →"
+    },
+    {
+      "href": "https://discord.gg/gWejaAQFSQ",
+      "text": "Unirme al Discord ↗ (se abre en otra pestaña)"
+    },
+    {
+      "href": "https://www.facebook.com/profile.php?id=61559516623457&mibextid=ZbWKwL",
+      "text": "Visitar Facebook ↗ (se abre en otra pestaña)"
+    },
+    {
+      "href": "http://127.0.0.1:51170/index.html",
+      "text": "Otras historias →"
+    },
+    {
+      "href": "http://127.0.0.1:51170/index.html",
+      "text": "Novedades →"
+    },
+    {
+      "href": "mailto:hola@lecturas.example",
+      "text": "Contacto →"
+    },
+    {
+      "href": "mailto:hola@lecturas.example",
+      "text": "Enviar un mensaje →"
+    },
+    {
+      "href": "https://discord.gg/gWejaAQFSQ",
+      "text": "Discord ↗"
+    },
+    {
+      "href": "https://www.facebook.com/profile.php?id=61559516623457&mibextid=ZbWKwL",
+      "text": "Facebook ↗"
+    }
+  ],
+  "meta": {
+    "description": "Yuri Island: mangas, manhwas y OEL para leer a tu ritmo.",
+    "icons": [
+      "http://127.0.0.1:51170/favicon.svg"
+    ],
+    "og_image": "",
+    "og_title": "",
+    "theme_color": "#211019"
+  },
+  "outline": [
+    {
+      "background": "#321b27f0",
+      "box": {
+        "h": 118,
+        "w": 1425,
+        "x": 0,
+        "y": 0
+      },
+      "class": "site-header",
+      "color": "#fff0f5",
+      "depth": 2,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "header"
+    },
+    {
+      "box": {
+        "h": 52,
+        "w": 169,
+        "x": 83,
+        "y": 33
+      },
+      "class": "brand",
+      "color": "#fff0f5",
+      "depth": 4,
+      "font": "21.6px 600",
+      "href": "http://127.0.0.1:51170/index.html",
+      "tag": "a",
+      "text": "Yuri Island"
+    },
+    {
+      "alt": "Logo de Yuri Island",
+      "box": {
+        "h": 52,
+        "w": 52,
+        "x": 83,
+        "y": 33
+      },
+      "class": "brand-mark",
+      "color": "#fff0f5",
+      "depth": 5,
+      "font": "21.6px 600",
+      "src": "http://127.0.0.1:51170/covers/yuri-island-logo.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 78,
+        "w": 840,
+        "x": 271,
+        "y": 20
+      },
+      "class": "nav",
+      "color": "#fff0f5",
+      "depth": 4,
+      "display": "flex",
+      "flex": "row",
+      "font": "16px 400",
+      "tag": "nav"
+    },
+    {
+      "background": "#ee83a91f",
+      "box": {
+        "h": 36,
+        "w": 57,
+        "x": 351,
+        "y": 20
+      },
+      "class": "nav-link active",
+      "color": "#fff0f5",
+      "depth": 5,
+      "font": "14.4px 400",
+      "href": "http://127.0.0.1:51170/index.html",
+      "tag": "a",
+      "text": "Inicio"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 73,
+        "x": 414,
+        "y": 20
+      },
+      "class": "nav-link",
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "14.4px 400",
+      "href": "http://127.0.0.1:51170/mangas.html",
+      "tag": "a",
+      "text": "Mangas"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 82,
+        "x": 492,
+        "y": 20
+      },
+      "class": "nav-link",
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "14.4px 400",
+      "href": "http://127.0.0.1:51170/manhuas.html",
+      "tag": "a",
+      "text": "Manhuas"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 84,
+        "x": 579,
+        "y": 20
+      },
+      "class": "nav-link",
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "14.4px 400",
+      "href": "http://127.0.0.1:51170/manhwas.html",
+      "tag": "a",
+      "text": "Manhwas"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 45,
+        "x": 668,
+        "y": 20
+      },
+      "class": "nav-link",
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "14.4px 400",
+      "href": "http://127.0.0.1:51170/index.html#oel",
+      "tag": "a",
+      "text": "Oel"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 82,
+        "x": 718,
+        "y": 20
+      },
+      "class": "nav-link",
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "14.4px 400",
+      "href": "http://127.0.0.1:51170/index.html#ricolinos",
+      "tag": "a",
+      "text": "Ricolinos"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 83,
+        "x": 804,
+        "y": 20
+      },
+      "class": "nav-link",
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "14.4px 400",
+      "href": "http://127.0.0.1:51170/#favoritos",
+      "tag": "a",
+      "text": "Favoritos"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 54,
+        "x": 892,
+        "y": 20
+      },
+      "class": "nav-link",
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "14.4px 400",
+      "href": "http://127.0.0.1:51170/index.html#staff",
+      "tag": "a",
+      "text": "Staff"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 161,
+        "x": 950,
+        "y": 20
+      },
+      "class": "nav-link",
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "14.4px 400",
+      "href": "http://127.0.0.1:51170/index.html#acerca",
+      "tag": "a",
+      "text": "Acerca de Yuri Island"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 85,
+        "x": 922,
+        "y": 61
+      },
+      "class": "nav-link",
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "14.4px 400",
+      "href": "http://127.0.0.1:51170/index.html#contacto",
+      "tag": "a",
+      "text": "Contacto"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 100,
+        "x": 1012,
+        "y": 61
+      },
+      "class": "nav-link",
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "14.4px 400",
+      "href": "http://127.0.0.1:51170/index.html#comunidad",
+      "tag": "a",
+      "text": "Comunidad"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 163,
+        "x": 1132,
+        "y": 40
+      },
+      "class": "account-button",
+      "color": "#fff0f5",
+      "depth": 5,
+      "font": "14.4px 400",
+      "id": "account-button",
+      "tag": "button",
+      "text": "Entrar / Crear cuenta"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 40,
+        "x": 1303,
+        "y": 39
+      },
+      "class": "icon-button",
+      "color": "#fff0f5",
+      "depth": 5,
+      "font": "20.8px 400",
+      "id": "theme-toggle",
+      "tag": "button",
+      "text": "☼"
+    },
+    {
+      "box": {
+        "h": 1690,
+        "w": 1260,
+        "x": 83,
+        "y": 118
+      },
+      "class": "shell catalog-main",
+      "color": "#fff0f5",
+      "depth": 2,
+      "display": "block",
+      "font": "16px 400",
+      "id": "catalog",
+      "tag": "main"
+    },
+    {
+      "background": "#322040cf",
+      "box": {
+        "h": 418,
+        "w": 1212,
+        "x": 107,
+        "y": 176
+      },
+      "class": "intro",
+      "color": "#fff0f5",
+      "depth": 3,
+      "display": "flex",
+      "flex": "row",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 108,
+        "w": 760,
+        "x": 144,
+        "y": 330
+      },
+      "color": "#fff0f5",
+      "depth": 5,
+      "font": "48px 600",
+      "id": "page-title",
+      "tag": "h1",
+      "text": "Descubre tu próxima historia yuri a leer"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 530,
+        "x": 144,
+        "y": 449
+      },
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Mangas, Manhuas, Manhwas, Oel y Ricolinos en un solo lugar."
+    },
+    {
+      "alt": "Yuri Island: disfruta de las delicias del yuri",
+      "box": {
+        "h": 360,
+        "w": 360,
+        "x": 922,
+        "y": 205
+      },
+      "class": "intro-art",
+      "color": "#fff0f5",
+      "depth": 4,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:51170/covers/yuri-island-logo.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 1096,
+        "w": 1212,
+        "x": 107,
+        "y": 622
+      },
+      "class": "library",
+      "color": "#fff0f5",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "id": "favoritos",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 24,
+        "w": 719,
+        "x": 144,
+        "y": 633
+      },
+      "color": "#fff0f5",
+      "depth": 6,
+      "font": "14.4px 400",
+      "id": "search",
+      "name": "",
+      "placeholder": "Busca por título, autora o género…",
+      "tag": "input",
+      "type": "search"
+    },
+    {
+      "background": "#321b27",
+      "box": {
+        "h": 20,
+        "w": 184,
+        "x": 904,
+        "y": 635
+      },
+      "color": "#fff0f5",
+      "depth": 6,
+      "font": "14.4px 400",
+      "id": "status",
+      "name": "",
+      "placeholder": "",
+      "tag": "select",
+      "text": "Todos los estados En emisión Finalizada Pausada",
+      "type": "select-one"
+    },
+    {
+      "background": "#321b27",
+      "box": {
+        "h": 20,
+        "w": 184,
+        "x": 1124,
+        "y": 635
+      },
+      "color": "#fff0f5",
+      "depth": 6,
+      "font": "14.4px 400",
+      "id": "sort",
+      "name": "",
+      "placeholder": "",
+      "tag": "select",
+      "text": "Más recientes Título A–Z Más capítulos",
+      "type": "select-one"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 129,
+        "x": 107,
+        "y": 692
+      },
+      "color": "#fff0f5",
+      "depth": 5,
+      "font": "23px 600",
+      "id": "library-heading",
+      "tag": "h2",
+      "text": "Biblioteca (7)"
+    },
+    {
+      "background": "#321b27",
+      "box": {
+        "h": 492,
+        "w": 231,
+        "x": 107,
+        "y": 742
+      },
+      "class": "card",
+      "color": "#fff0f5",
+      "depth": 5,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 332,
+        "w": 229,
+        "x": 108,
+        "y": 743
+      },
+      "class": "cover-hit",
+      "color": "#000000",
+      "depth": 6,
+      "font": "16px 400",
+      "tag": "button",
+      "text": "Manga"
+    },
+    {
+      "alt": "Portada ilustrada de Lemon Pie Night",
+      "box": {
+        "h": 332,
+        "w": 229,
+        "x": 108,
+        "y": 743
+      },
+      "color": "#000000",
+      "depth": 8,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:51170/covers/cover-rose.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 30,
+        "w": 30,
+        "x": 295,
+        "y": 1087
+      },
+      "class": "heart",
+      "color": "#ff85d0",
+      "depth": 8,
+      "font": "20px 400",
+      "tag": "button",
+      "text": "♡"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 205,
+        "x": 120,
+        "y": 1121
+      },
+      "class": "card-title",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 600",
+      "tag": "button",
+      "text": "Lemon Pie Night"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 205,
+        "x": 120,
+        "y": 1144
+      },
+      "color": "#d7acbe",
+      "depth": 7,
+      "font": "12.48px 400",
+      "tag": "p",
+      "text": "Yuri · Drama"
+    },
+    {
+      "background": "#321b27",
+      "box": {
+        "h": 492,
+        "w": 231,
+        "x": 352,
+        "y": 742
+      },
+      "class": "card",
+      "color": "#fff0f5",
+      "depth": 5,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 332,
+        "w": 229,
+        "x": 353,
+        "y": 743
+      },
+      "class": "cover-hit",
+      "color": "#000000",
+      "depth": 6,
+      "font": "16px 400",
+      "tag": "button",
+      "text": "Manhua"
+    },
+    {
+      "alt": "Portada ilustrada de Progammed To Love you",
+      "box": {
+        "h": 332,
+        "w": 229,
+        "x": 353,
+        "y": 743
+      },
+      "color": "#000000",
+      "depth": 8,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:51170/covers/cover-peach.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 30,
+        "w": 30,
+        "x": 540,
+        "y": 1087
+      },
+      "class": "heart",
+      "color": "#ff85d0",
+      "depth": 8,
+      "font": "20px 400",
+      "tag": "button",
+      "text": "♡"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 205,
+        "x": 365,
+        "y": 1121
+      },
+      "class": "card-title",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 600",
+      "tag": "button",
+      "text": "Progammed To Love you"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 205,
+        "x": 365,
+        "y": 1144
+      },
+      "color": "#d7acbe",
+      "depth": 7,
+      "font": "12.48px 400",
+      "tag": "p",
+      "text": "Sci-Fi · Romance Girls' Love"
+    },
+    {
+      "background": "#321b27",
+      "box": {
+        "h": 492,
+        "w": 231,
+        "x": 597,
+        "y": 742
+      },
+      "class": "card",
+      "color": "#fff0f5",
+      "depth": 5,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 332,
+        "w": 229,
+        "x": 598,
+        "y": 743
+      },
+      "class": "cover-hit",
+      "color": "#000000",
+      "depth": 6,
+      "font": "16px 400",
+      "tag": "button",
+      "text": "Manhua"
+    },
+    {
+      "alt": "Portada ilustrada de Falling Asleep Together",
+      "box": {
+        "h": 332,
+        "w": 229,
+        "x": 598,
+        "y": 743
+      },
+      "color": "#000000",
+      "depth": 8,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:51170/covers/cover-lilac.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 30,
+        "w": 30,
+        "x": 785,
+        "y": 1087
+      },
+      "class": "heart",
+      "color": "#ff85d0",
+      "depth": 8,
+      "font": "20px 400",
+      "tag": "button",
+      "text": "♡"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 205,
+        "x": 610,
+        "y": 1121
+      },
+      "class": "card-title",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 600",
+      "tag": "button",
+      "text": "Falling Asleep Together"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 205,
+        "x": 610,
+        "y": 1144
+      },
+      "color": "#d7acbe",
+      "depth": 7,
+      "font": "12.48px 400",
+      "tag": "p",
+      "text": "Yuri · Drama"
+    },
+    {
+      "background": "#321b27",
+      "box": {
+        "h": 492,
+        "w": 231,
+        "x": 842,
+        "y": 742
+      },
+      "class": "card",
+      "color": "#fff0f5",
+      "depth": 5,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 332,
+        "w": 229,
+        "x": 843,
+        "y": 743
+      },
+      "class": "cover-hit",
+      "color": "#000000",
+      "depth": 6,
+      "font": "16px 400",
+      "tag": "button",
+      "text": "Manga"
+    },
+    {
+      "alt": "Portada ilustrada de With That Forbidden Girl In A Forbidden Place",
+      "box": {
+        "h": 332,
+        "w": 229,
+        "x": 843,
+        "y": 743
+      },
+      "color": "#000000",
+      "depth": 8,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:51170/covers/cover-blue.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 30,
+        "w": 30,
+        "x": 1030,
+        "y": 1087
+      },
+      "class": "heart",
+      "color": "#ff85d0",
+      "depth": 8,
+      "font": "20px 400",
+      "tag": "button",
+      "text": "♡"
+    },
+    {
+      "box": {
+        "h": 43,
+        "w": 205,
+        "x": 855,
+        "y": 1121
+      },
+      "class": "card-title",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 600",
+      "tag": "button",
+      "text": "With That Forbidden Girl In A Forbidden Place"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 205,
+        "x": 855,
+        "y": 1166
+      },
+      "color": "#d7acbe",
+      "depth": 7,
+      "font": "12.48px 400",
+      "tag": "p",
+      "text": "Yuri · Drama"
+    },
+    {
+      "background": "#321b27",
+      "box": {
+        "h": 492,
+        "w": 231,
+        "x": 1087,
+        "y": 742
+      },
+      "class": "card",
+      "color": "#fff0f5",
+      "depth": 5,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 332,
+        "w": 229,
+        "x": 1088,
+        "y": 743
+      },
+      "class": "cover-hit",
+      "color": "#000000",
+      "depth": 6,
+      "font": "16px 400",
+      "tag": "button",
+      "text": "Manhwa"
+    },
+    {
+      "alt": "Portada ilustrada de All's Nice!",
+      "box": {
+        "h": 332,
+        "w": 229,
+        "x": 1088,
+        "y": 743
+      },
+      "color": "#000000",
+      "depth": 8,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:51170/covers/cover-sunset.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 30,
+        "w": 30,
+        "x": 1275,
+        "y": 1087
+      },
+      "class": "heart",
+      "color": "#ff85d0",
+      "depth": 8,
+      "font": "20px 400",
+      "tag": "button",
+      "text": "♡"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 205,
+        "x": 1100,
+        "y": 1121
+      },
+      "class": "card-title",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 600",
+      "tag": "button",
+      "text": "All's Nice!"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 205,
+        "x": 1100,
+        "y": 1144
+      },
+      "color": "#d7acbe",
+      "depth": 7,
+      "font": "12.48px 400",
+      "tag": "p",
+      "text": "Yuri · Drama"
+    },
+    {
+      "background": "#321b27",
+      "box": {
+        "h": 471,
+        "w": 231,
+        "x": 107,
+        "y": 1248
+      },
+      "class": "card",
+      "color": "#fff0f5",
+      "depth": 5,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 332,
+        "w": 229,
+        "x": 108,
+        "y": 1249
+      },
+      "class": "cover-hit",
+      "color": "#000000",
+      "depth": 6,
+      "font": "16px 400",
+      "tag": "button",
+      "text": "Manhua"
+    },
+    {
+      "alt": "Portada ilustrada de On a Leash - Epilogos",
+      "box": {
+        "h": 332,
+        "w": 229,
+        "x": 108,
+        "y": 1249
+      },
+      "color": "#000000",
+      "depth": 8,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:51170/covers/cover-green.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 30,
+        "w": 30,
+        "x": 295,
+        "y": 1593
+      },
+      "class": "heart",
+      "color": "#ff85d0",
+      "depth": 8,
+      "font": "20px 400",
+      "tag": "button",
+      "text": "♡"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 205,
+        "x": 120,
+        "y": 1627
+      },
+      "class": "card-title",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 600",
+      "tag": "button",
+      "text": "On a Leash - Epilogos"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 205,
+        "x": 120,
+        "y": 1651
+      },
+      "color": "#d7acbe",
+      "depth": 7,
+      "font": "12.48px 400",
+      "tag": "p",
+      "text": "Yuri · Drama"
+    },
+    {
+      "background": "#321b27",
+      "box": {
+        "h": 471,
+        "w": 231,
+        "x": 352,
+        "y": 1248
+      },
+      "class": "card",
+      "color": "#fff0f5",
+      "depth": 5,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 332,
+        "w": 229,
+        "x": 353,
+        "y": 1249
+      },
+      "class": "cover-hit",
+      "color": "#000000",
+      "depth": 6,
+      "font": "16px 400",
+      "tag": "button",
+      "text": "Manhua"
+    },
+    {
+      "alt": "Portada ilustrada de Let Loose",
+      "box": {
+        "h": 332,
+        "w": 229,
+        "x": 353,
+        "y": 1249
+      },
+      "color": "#000000",
+      "depth": 8,
+      "font": "16px 400",
+      "src": "http://127.0.0.1:51170/covers/cover-night.svg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 30,
+        "w": 30,
+        "x": 540,
+        "y": 1593
+      },
+      "class": "heart",
+      "color": "#ff85d0",
+      "depth": 8,
+      "font": "20px 400",
+      "tag": "button",
+      "text": "♡"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 205,
+        "x": 365,
+        "y": 1627
+      },
+      "class": "card-title",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 600",
+      "tag": "button",
+      "text": "Let Loose"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 205,
+        "x": 365,
+        "y": 1651
+      },
+      "color": "#d7acbe",
+      "depth": 7,
+      "font": "12.48px 400",
+      "tag": "p",
+      "text": "Yuri · Romance"
+    },
+    {
+      "box": {
+        "h": 688,
+        "w": 1260,
+        "x": 0,
+        "y": 1849
+      },
+      "class": "community shell",
+      "color": "#fff0f5",
+      "depth": 2,
+      "display": "block",
+      "font": "16px 400",
+      "id": "comunidad",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 31,
+        "w": 700,
+        "x": 24,
+        "y": 1912
+      },
+      "color": "#fff0f5",
+      "depth": 5,
+      "font": "25.6px 700",
+      "id": "community-title",
+      "tag": "h2",
+      "text": "Canales de Yuri Island"
+    },
+    {
+      "box": {
+        "h": 50,
+        "w": 700,
+        "x": 24,
+        "y": 1951
+      },
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "La historia continúa contigo. Entra a los canales de la web para conversar, compartir historias y publicar anuncios."
+    },
+    {
+      "background": "#321b27",
+      "box": {
+        "h": 335,
+        "w": 391,
+        "x": 24,
+        "y": 2035
+      },
+      "class": "community-card",
+      "color": "#fff0f5",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 31,
+        "w": 337,
+        "x": 51,
+        "y": 2141
+      },
+      "color": "#fff0f5",
+      "depth": 5,
+      "font": "20px 700",
+      "tag": "h3",
+      "text": "Chat"
+    },
+    {
+      "box": {
+        "h": 84,
+        "w": 337,
+        "x": 51,
+        "y": 2180
+      },
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Conversa con la comunidad, comparte tus gustos y conoce a otras personas que disfrutan del yuri."
+    },
+    {
+      "background": "#48253594",
+      "box": {
+        "h": 44,
+        "w": 149,
+        "x": 51,
+        "y": 2280
+      },
+      "class": "button secondary",
+      "color": "#fff0f5",
+      "depth": 5,
+      "font": "14px 600",
+      "href": "http://127.0.0.1:51170/#contacto",
+      "tag": "a",
+      "text": "Entrar al canal →"
+    },
+    {
+      "background": "#321b27",
+      "box": {
+        "h": 335,
+        "w": 391,
+        "x": 435,
+        "y": 2035
+      },
+      "class": "community-card",
+      "color": "#fff0f5",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 31,
+        "w": 337,
+        "x": 462,
+        "y": 2141
+      },
+      "color": "#fff0f5",
+      "depth": 5,
+      "font": "20px 700",
+      "tag": "h3",
+      "text": "Historias Cortas Yuri"
+    },
+    {
+      "box": {
+        "h": 84,
+        "w": 337,
+        "x": 462,
+        "y": 2180
+      },
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Descubre historias breves de romance entre chicas y comparte tus favoritas."
+    },
+    {
+      "background": "#48253594",
+      "box": {
+        "h": 44,
+        "w": 149,
+        "x": 462,
+        "y": 2280
+      },
+      "class": "button secondary",
+      "color": "#fff0f5",
+      "depth": 5,
+      "font": "14px 600",
+      "href": "http://127.0.0.1:51170/#contacto",
+      "tag": "a",
+      "text": "Entrar al canal →"
+    },
+    {
+      "background": "#321b27",
+      "box": {
+        "h": 335,
+        "w": 391,
+        "x": 845,
+        "y": 2035
+      },
+      "class": "community-card",
+      "color": "#fff0f5",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 31,
+        "w": 337,
+        "x": 872,
+        "y": 2141
+      },
+      "color": "#fff0f5",
+      "depth": 5,
+      "font": "20px 700",
+      "tag": "h3",
+      "text": "El mercadito"
+    },
+    {
+      "box": {
+        "h": 84,
+        "w": 337,
+        "x": 872,
+        "y": 2180
+      },
+      "color": "#d7acbe",
+      "depth": 5,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Un espacio para compartir compras, ventas e intercambios dentro de la comunidad."
+    },
+    {
+      "background": "#48253594",
+      "box": {
+        "h": 44,
+        "w": 149,
+        "x": 872,
+        "y": 2280
+      },
+      "class": "button secondary",
+      "color": "#fff0f5",
+      "depth": 5,
+      "font": "14px 600",
+      "href": "http://127.0.0.1:51170/#contacto",
+      "tag": "a",
+      "text": "Entrar al canal →"
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 496,
+        "x": 51,
+        "y": 2409
+      },
+      "color": "#fff0f5",
+      "depth": 5,
+      "font": "25.6px 700",
+      "tag": "h3",
+      "text": "Haz parte de Yuri Island"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 496,
+        "x": 51,
+        "y": 2457
+      },
+      "color": "#e4c9e3",
+      "depth": 5,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "También puedes unirte a nuestro Discord y seguirnos en Facebook."
+    },
+    {
+      "background": "#5865f2",
+      "box": {
+        "h": 51,
+        "w": 169,
+        "x": 869,
+        "y": 2420
+      },
+      "class": "button primary yi-social-discord",
+      "color": "#ffffff",
+      "depth": 5,
+      "font": "14px 600",
+      "href": "https://discord.gg/gWejaAQFSQ",
+      "tag": "a",
+      "text": "Unirme al Discord ↗ (se abre en otra pestaña)"
+    },
+    {
+      "background": "#0866dc",
+      "box": {
+        "h": 51,
+        "w": 163,
+        "x": 1046,
+        "y": 2420
+      },
+      "class": "button primary yi-social-facebook",
+      "color": "#ffffff",
+      "depth": 5,
+      "font": "14px 600",
+      "href": "https://www.facebook.com/profile.php?id=61559516623457&mibextid=ZbWKwL",
+      "tag": "a",
+      "text": "Visitar Facebook ↗ (se abre en otra pestaña)"
+    },
+    {
+      "background": "#321b27",
+      "box": {
+        "h": 203,
+        "w": 1425,
+        "x": 0,
+        "y": 2592
+      },
+      "class": "site-footer",
+      "color": "#d7acbe",
+      "depth": 2,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "footer"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 1385,
+        "x": 20,
+        "y": 2627
+      },
+      "color": "#d7acbe",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Todos los derechos reservados a Yuri Island"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 1385,
+        "x": 20,
+        "y": 2660
+      },
+      "color": "#d7acbe",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Visitas a la web: 1437"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 76,
+        "x": 617,
+        "y": 2735
+      },
+      "color": "#ee83a9",
+      "depth": 4,
+      "font": "16px 700",
+      "href": "https://discord.gg/gWejaAQFSQ",
+      "tag": "a",
+      "text": "Discord ↗"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 92,
+        "x": 717,
+        "y": 2735
+      },
+      "color": "#ee83a9",
+      "depth": 4,
+      "font": "16px 700",
+      "href": "https://www.facebook.com/profile.php?id=61559516623457&mibextid=ZbWKwL",
+      "tag": "a",
+      "text": "Facebook ↗"
+    }
+  ],
+  "page": {
+    "h": 2795,
+    "w": 1425
+  },
+  "text": "Yuri Island Inicio Mangas Manhuas Manhwas Oel Ricolinos Favoritos Staff Acerca de Yuri Island Contacto Comunidad Entrar / Crear cuenta ☼ TU RINCÓN DE LECTURA Descubre tu próxima historia yuri a leer Mangas, Manhuas, Manhwas, Oel y Ricolinos en un solo lugar. ⌕ Filtrar por estado Todos los estados En emisión Finalizada Pausada Ordenar obras Más recientes Título A–Z Más capítulos Biblioteca (7) Todas las historias Manga En emisión ♡ Lemon Pie Night Yuri · Drama 5 capítulos · 45 visitas Manhua En emisión ♡ Progammed To Love you Sci-Fi · Romance Girls' Love 4 capítulos · 21 visitas Manhua En emisión ♡ Falling Asleep Together Yuri · Drama 4 capítulos · 47 visitas Manga Finalizada ♡ With That Forbidden Girl In A Forbidden Place Yuri · Drama 4 capítulos · 49 visitas Manhwa En emisión ♡ All's Nice! Yuri · Drama 16 capítulos · 66 visitas Manhua Finalizada ♡ On a Leash - Epilogos Yuri · Drama 15 capítulos · 54 visitas Manhua En emisión ♡ Let Loose Yuri · Romance 13 capítulos · 73 visitas ✿ NUESTRA COMUNIDAD Canales de Yuri Island La historia continúa contigo. Entra a los canales de la web para conversar, compartir historias y publicar anuncios. ✿ 💬 # chat Chat Conversa con la comunidad, comparte tus gustos y conoce a otras personas que disfrutan del yuri. Entrar al canal → 📖 # historias-cortas-yuri Historias Cortas Yuri Descubre historias breves de romance entre chicas y comparte tus favoritas. Entrar al canal → 🛍️ # el-mercadito El mercadito Un espacio para compartir compras, ventas e intercambios dentro de la comunidad. Entrar al canal → Haz parte de Yuri Island También puedes unirte a nuestro Discord y seguirnos en Facebook. Unirme al Discord ↗ (se abre en otra pestaña) Visitar Facebook ↗ (se abre en otra pestaña) Todos los derechos reservados a Yuri Island Visitas a la web: 1437 Una visita por navegador al día. Las visitas por obra aparecen en sus fichas. La administración está reservada al personal autorizado. Discord ↗ Facebook ↗",
+  "title": "Inicio · Yuri Island",
+  "unreadable_stylesheets": 1,
+  "url": "http://127.0.0.1:51170/",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}

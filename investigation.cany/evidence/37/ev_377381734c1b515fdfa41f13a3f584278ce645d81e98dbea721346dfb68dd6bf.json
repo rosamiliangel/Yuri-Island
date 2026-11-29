@@ -1,0 +1,61 @@
+{
+  "id": "ev_377381734c1b515fdfa41f13a3f584278ce645d81e98dbea721346dfb68dd6bf",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:65222/mangas.html"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "http://127.0.0.1:65222/mangas.html",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Edg/158.0.4370.45",
+    "facts": {
+      "elements": 135,
+      "forms": 0,
+      "height": 1661,
+      "images": 5,
+      "lang": "es",
+      "links": 13,
+      "ready": "complete",
+      "title": "Lecturas Florales · Mangas",
+      "url": "http://127.0.0.1:65222/mangas.html",
+      "width": 1425
+    },
+    "health": {
+      "errors": [],
+      "failed_requests": []
+    },
+    "title": "Lecturas Florales · Mangas",
+    "url": "http://127.0.0.1:65222/mangas.html"
+  },
+  "summary": "Opened http://127.0.0.1:65222/mangas.html: \"Lecturas Florales · Mangas\".",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "private_profile",
+      "message": "A fresh private browser: pages behind a login show their signed-out state."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:65222/mangas.html"
+    }
+  ],
+  "links": []
+}

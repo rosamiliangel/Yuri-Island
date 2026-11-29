@@ -1,0 +1,82 @@
+# Capture of http://127.0.0.1:50476/mangas.html
+
+- Title: Mangas · Yuri Island
+- Description: Explora historias ilustradas por capítulos.
+- Page size at the first width: 1425×1035 CSS px
+
+## Files
+
+- `screenshot-1440.png` — 1440×1035 px screenshot
+- `screenshot-768.png` — 768×1141 px screenshot
+- `screenshot-390.png` — 390×1258 px screenshot
+- `capture.json` — design tokens, breakpoints, the layout at each width (`layouts`), layout outline (positions in CSS px), headings, links, forms, assets and visible text
+
+## Design at a glance
+
+- Fonts: `"DM Sans", system-ui, sans-serif`, `"Playfair Display", Georgia, serif`
+- Text sizes: `14.4px`, `16px`, `24px`, `20.8px`, `12.48px`, `48px`, `23px`, `12.16px`
+- Text colours: `#d7acbe`, `#ee83a9`, `#fff0f5`, `#e4c9e3`
+- Backgrounds: `#321b27`, `#211019`, `#321b27f0`, `#322040cf`
+- Corner radii: `30px`, `9px`, `50%`, `22px`
+- Spacing (padding, gaps, margins): `6px`, `11px`, `14px`, `9px`, `24px`, `28px`, `1px`, `10px`, `-1px`, `12px`
+- Content widths: `1260px`, `760px`, `530px`
+- Font files: 1
+
+## Breakpoints
+
+Its CSS switches layout at: max-width 530px, max-width 600px, max-width 700px, max-width 760px, min-width 761px, max-width 1050px, min-width 1051px
+
+## Layout at each width
+
+### 1440 px (no sideways scroll)
+
+Headings 48/23/0 px, text 16 px.
+
+- header: padding 0 0 0 0, column 1260 px at x 83, background #321b27f0
+- nav: padding 0 0 0 0, gap 5, 2 per row
+- main "Mangas": padding 30 24 90 24, 3 per row, column 1260 px at x 83
+- section "Mangas": padding 28 36 28 36, gap 28, column 760 px at x 144, background #322040cf
+- footer: padding 35 20 35 20, background #321b27
+
+### 768 px (no sideways scroll)
+
+Headings 32/23/0 px, text 16 px.
+
+- header: padding 0 0 0 0, 2 per row, column 1260 px at x 0, background #321b27f0
+- nav: padding 0 0 0 0, gap 5, 2 per row
+- main "Mangas": padding 30 24 90 24, 3 per row, column 1260 px at x 0
+- section "Mangas": padding 28 36 28 36, gap 28, column 760 px at x 61, background #322040cf
+- footer: padding 35 20 35 20, background #321b27
+
+### 390 px (no sideways scroll)
+
+Headings 32/22/0 px, text 14 px.
+
+- header: padding 0 0 0 0, 3 per row, column 1260 px at x 0, background #321b27f0
+- nav: padding 0 0 0 0, gap 5, 3 per row
+- main "Mangas": padding 18 14 70 14, column 1260 px at x 0
+- section "Mangas": padding 24 20 24 20, gap 28, column 760 px at x 35, background #322040cf
+- footer: padding 35 20 35 20, 2 per row, background #321b27
+
+## Page health
+
+- script error: SyntaxError: Unexpected token '{'
+
+## Accessibility
+
+Language: es. Controls without a name: 0. Pictures without alt text: 0.
+
+## Headings
+
+- Mangas
+  - Biblioteca (2)
+    - Aún no hay historias aquí
+  - Comentarios
+  - Staff
+    - Objetivo del staff
+    - Miembros
+  - Acerca de Yuri Island
+  - Contacto
+  - 
+    - Capítulos
+  - Entra a tu cuenta

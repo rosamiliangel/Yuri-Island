@@ -1,0 +1,54 @@
+{
+  "id": "ev_1327e6bf6c3a8f57d98326a6e1a167dc6ac424dce28e7dc4b1c77b444ffc776b",
+  "subject": {
+    "kind": "text",
+    "sha256": "b0dfed8138cfe03f2142cb181c0a4a4cdbf3efee8f3407b99d81a7e6a0e957fe",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 100,
+    "offset": 1550,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 35212,
+    "lines": 100,
+    "more": true,
+    "offset": 1550,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html\\capture.json",
+    "replaced_sequences": 0,
+    "text": "      \"background\": \"#321b27\",\n      \"box\": {\n        \"h\": 53,\n        \"w\": 184,\n        \"x\": 969,\n        \"y\": 621\n      },\n      \"color\": \"#fff0f5\",\n      \"depth\": 4,\n      \"font\": \"16px 400\",\n      \"id\": \"status\",\n      \"name\": \"\",\n      \"placeholder\": \"\",\n      \"tag\": \"select\",\n      \"text\": \"Todos los estados En emisión Finalizada Pausada\",\n      \"type\": \"select-one\"\n    },\n    {\n      \"background\": \"#321b27\",\n      \"box\": {\n        \"h\": 53,\n        \"w\": 154,\n        \"x\": 1165,\n        \"y\": 621\n      },\n      \"color\": \"#fff0f5\",\n      \"depth\": 4,\n      \"font\": \"16px 400\",\n      \"id\": \"sort\",\n      \"name\": \"\",\n      \"placeholder\": \"\",\n      \"tag\": \"select\",\n      \"text\": \"Más recientes Título A–Z Más capítulos\",\n      \"type\": \"select-one\"\n    },\n    {\n      \"box\": {\n        \"h\": 28,\n        \"w\": 128,\n        \"x\": 107,\n        \"y\": 701\n      },\n      \"color\": \"#fff0f5\",\n      \"depth\": 4,\n      \"font\": \"23.2px 700\",\n      \"tag\": \"h2\",\n      \"text\": \"Biblioteca (1)\"\n    },\n    {\n      \"background\": \"#321b27\",\n      \"box\": {\n        \"h\": 468,\n        \"w\": 226,\n        \"x\": 107,\n        \"y\": 746\n      },\n      \"class\": \"card\",\n      \"color\": \"#fff0f5\",\n      \"depth\": 4,\n      \"display\": \"block\",\n      \"font\": \"16px 400\",\n      \"tag\": \"article\"\n    },\n    {\n      \"box\": {\n        \"h\": 337,\n        \"w\": 224,\n        \"x\": 108,\n        \"y\": 747\n      },\n      \"class\": \"cover-hit\",\n      \"color\": \"#000000\",\n      \"depth\": 5,\n      \"font\": \"16px 400\",\n      \"tag\": \"button\",\n      \"text\": \"Manhwa\"\n    },\n    {\n      \"alt\": \"Portada de All's Nice!\",\n      \"box\": {\n        \"h\": 337,\n        \"w\": 224,\n        \"x\": 108,\n        \"y\": 747\n      },\n      \"color\": \"#000000\",\n      \"depth\": 7,\n      \"font\": \"16px 400\",\n      \"src\": \"https://yuri-island.com/api/media/b247802f-c0dc-4e55-a43a-62d048cf6aca\",\n      \"tag\": \"img\"\n    },\n    {\n      \"box\": {\n        \"h\": 24,\n        \"w\": 27,\n        \"x\": 291,\n        \"y\": 1097\n      },\n      \"class\": \"heart\",\n      \"color\": \"#ee83a9\",\n",
+    "total_lines": 1766
+  },
+  "summary": "capture.json: lines 1551–1650 of 1766 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 100,
+    "total": 1766,
+    "next_offset": 1650
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html\\capture.json"
+    }
+  ],
+  "links": []
+}

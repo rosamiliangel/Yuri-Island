@@ -1,0 +1,54 @@
+{
+  "id": "ev_6f08903b260a19548650f7ab4db80e2cdbbcfce626811c69e134a0d42a5fbb03",
+  "subject": {
+    "kind": "text",
+    "sha256": "6adba36e273f0ab56c80f7de5878c03e29776f7939cfc35d9f1cb6b1040fd317",
+    "name": "styles.css"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 45,
+    "offset": 140,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\styles.css"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 24150,
+    "lines": 45,
+    "more": true,
+    "offset": 140,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\styles.css",
+    "replaced_sequences": 0,
+    "text": ".community-card h3, .community-bottom h3 { margin: 4px 0 8px; font-size: 20px; }\n.community-card p { min-height: 84px; margin-bottom: 16px; color: var(--muted); font-size: 16px; }\n.community-bottom p { min-height: 0; margin-bottom: 0; color: var(--lilac); font-size: 16px; }\n.community-card .button { min-height: 44px; }\n.community-actions { display: flex; align-items: center; gap: 8px; }\n.community-bottom .community-actions .button { min-height: 51px; }\n.community-bottom { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-top: 16px; padding: 22px 26px; border: 1px solid rgba(238, 131, 169, .2); border-radius: var(--radius-card); background: var(--purple); }\n.community-bottom h3 { margin-top: 0; font-size: 25.6px; }\n.community-bottom p { min-height: 0; margin-bottom: 0; }\nbody[data-page=\"inicio\"] .notes, body[data-page] .info-panels { display: none; }\n.notes { display: flex; align-items: center; justify-content: space-between; gap: 30px; padding: 28px 24px 38px; }\n.notes > div:first-child { max-width: 700px; }\n.notes h2 { font-size: 23px; }\n.notes-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 16px; flex: 0 0 auto; }\n.notes-links a { color: var(--lilac); font-size: 14px; text-decoration: none; }\n.notes-links a:hover { color: var(--bright); }\n.info-panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; padding: 18px 24px 32px; }\n.info-panel { min-width: 0; padding: 22px 24px; border: 1px solid rgba(255, 240, 245, .09); border-radius: var(--radius-card); background: var(--surface); }\n.info-panel h2 { margin: 0 0 8px; font-size: 20.8px; }\n.info-panel h3 { margin: 14px 0 5px; font-size: 16px; }\n.info-panel p, .info-panel li { margin-bottom: 0; color: var(--muted); font-size: 14px; }\n.info-panel ul { margin: 8px 0 0; padding-left: 20px; }\n.info-panel a { color: var(--lilac); text-decoration: none; }\n.info-panel a:hover { color: var(--bright); }\n.site-footer { padding: 35px 20px; background: var(--surface); color: var(--muted); text-align: center; }\n.site-footer > p { margin: 0 0 8px; font-size: 16px; }\n.site-footer > small { display: block; color: var(--lilac); font-size: 12.16px; }\n.footer-social { display: flex; justify-content: center; gap: 24px; margin-top: 24px; }\n.footer-social a { color: var(--pink); font-weight: 700; text-decoration: none; }\n.footer-social a:hover { color: var(--bright); }\n.footer-inner { display: flex; max-width: 1260px; align-items: center; justify-content: space-between; gap: 16px; margin: auto; }\n.footer-inner p { margin: 0; color: var(--muted); font-size: 12.16px; }\n.footer-inner a { color: var(--lilac); font-size: 14px; text-decoration: none; }\n.footer-inner a:hover { color: var(--bright); }\n.footer-inner .footer-brand { color: var(--text); font-family: \"Playfair Display\", Georgia, serif; font-size: 16px; }\n\n.story-dialog { position: fixed; width: min(700px, calc(100% - 28px)); max-width: 700px; max-height: min(88vh, 760px); padding: 26px; overflow: auto; border: 1px solid rgba(238, 131, 169, .25); border-radius: var(--radius-large); color: var(--text); background: var(--surface); box-shadow: 0 20px 70px rgba(0, 0, 0, .55); }\n.story-dialog::backdrop { background: rgba(15, 7, 13, .78); backdrop-filter: blur(4px); }\n.account-dialog { width: min(440px, calc(100% - 28px)); }\n.account-dialog h2 { margin: 8px 34px 8px 0; font-size: 25.6px; }\n.account-dialog p { margin-bottom: 0; color: var(--muted); font-size: 14.4px; }\n.dialog-close { position: absolute; top: 12px; right: 12px; display: grid; width: 36px; height: 36px; place-items: center; border: 1px solid rgba(255, 240, 245, .14); border-radius: 50%; color: var(--text); background: var(--surface-raised); cursor: pointer; font-size: 24px; }\n.dialog-layout { display: grid; grid-template-columns: minmax(150px, 220px) minmax(0, 1fr); align-items: start; gap: 24px; }\n.dialog-layout > img { width: 100%; aspect-ratio: .69; object-fit: cover; border-radius: var(--radius-medium); }\n.dialog-layout > div { padding-top: 10px; }\n",
+    "total_lines": 310
+  },
+  "summary": "styles.css: lines 141–185 of 310 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 45,
+    "total": 310,
+    "next_offset": 185
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\styles.css"
+    }
+  ],
+  "links": []
+}

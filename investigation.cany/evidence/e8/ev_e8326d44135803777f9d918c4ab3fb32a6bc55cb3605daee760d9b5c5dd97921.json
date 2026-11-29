@@ -1,0 +1,54 @@
+{
+  "id": "ev_e8326d44135803777f9d918c4ab3fb32a6bc55cb3605daee760d9b5c5dd97921",
+  "subject": {
+    "kind": "website",
+    "name": "https://yuri-island.com/"
+  },
+  "operation": "web_listeners_list",
+  "params": {
+    "endpoint": "http://127.0.0.1:51558",
+    "selector": "#account-button"
+  },
+  "result": {
+    "listeners": [
+      {
+        "column": 28,
+        "line": 27,
+        "once": false,
+        "passive": false,
+        "script_url": "https://yuri-island.com/app.js?v=20261015b",
+        "type": "click",
+        "use_capture": false
+      }
+    ],
+    "origin": "https://yuri-island.com/",
+    "selector": "#account-button"
+  },
+  "summary": "Element \"#account-button\" on https://yuri-island.com/ has 1 event listener(s).",
+  "confidence": "observed",
+  "authority": "earlier-record",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "handler_not_read",
+      "message": "Only the listener's type, flags and script location are kept; the handler source is not read."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://yuri-island.com/"
+    }
+  ],
+  "links": []
+}

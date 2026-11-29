@@ -1,0 +1,54 @@
+{
+  "id": "ev_621296be707f7b4457196591f4ff9a6a8a5409249bcfa54021e82e8ab81bbdc4",
+  "subject": {
+    "kind": "text",
+    "sha256": "b0dfed8138cfe03f2142cb181c0a4a4cdbf3efee8f3407b99d81a7e6a0e957fe",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 90,
+    "offset": 800,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 35212,
+    "lines": 90,
+    "more": true,
+    "offset": 800,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html\\capture.json",
+    "replaced_sequences": 0,
+    "text": "            \"max_w\": 760,\n            \"pad\": [\n              0,\n              0\n            ],\n            \"w\": 446,\n            \"x\": 144\n          },\n          \"gap\": 28,\n          \"h\": 418,\n          \"heading\": \"Manhwas\",\n          \"pad\": [\n            28,\n            36,\n            28,\n            36\n          ],\n          \"per_row\": 1,\n          \"tag\": \"section\",\n          \"w\": 1212,\n          \"y\": 175\n        },\n        {\n          \"background\": \"#321b27\",\n          \"h\": 468,\n          \"pad\": [\n            0,\n            0,\n            0,\n            0\n          ],\n          \"per_row\": 1,\n          \"tag\": \"article\",\n          \"w\": 226,\n          \"y\": 746\n        },\n        {\n          \"background\": \"#321b27\",\n          \"h\": 202,\n          \"pad\": [\n            35,\n            20,\n            35,\n            20\n          ],\n          \"per_row\": 1,\n          \"tag\": \"footer\",\n          \"w\": 1425,\n          \"y\": 1304\n        }\n      ],\n      \"page_h\": 1506,\n      \"page_w\": 1425,\n      \"type\": {\n        \"body\": 16,\n        \"h1\": 48,\n        \"h2\": 23,\n        \"h3\": 0\n      },\n      \"width\": 1440\n    },\n    {\n      \"blocks\": [\n        {\n          \"background\": \"#321b27f0\",\n          \"column\": {\n            \"max_w\": 1260,\n            \"pad\": [\n              24,\n              24\n            ],\n            \"w\": 753,\n            \"x\": 0\n          },\n          \"h\": 373,\n          \"pad\": [\n            0,\n            0,\n            0,\n            0\n          ],\n          \"per_row\": 1,\n          \"tag\": \"header\",\n          \"w\": 753,\n          \"y\": 0\n        },\n        {\n          \"gap\": 5,\n          \"h\": 342,\n          \"pad\": [\n",
+    "total_lines": 1766
+  },
+  "summary": "capture.json: lines 801–890 of 1766 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 90,
+    "total": 1766,
+    "next_offset": 890
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html\\capture.json"
+    }
+  ],
+  "links": []
+}

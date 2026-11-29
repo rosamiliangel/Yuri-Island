@@ -1,0 +1,53 @@
+{
+  "id": "ev_76c83cbb6e445302bec79ee86c00bdacd59cf21f4fa5fb84901a2c8790420020",
+  "subject": {
+    "kind": "text",
+    "sha256": "facf450612c61ec47ba464a2e8a4a2ac3ea546eeefc0c8f5e1b09548649ee4ae",
+    "name": "README.md"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 100,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html\\README.md"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 2974,
+    "lines": 83,
+    "more": false,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html\\README.md",
+    "replaced_sequences": 0,
+    "text": "# Capture of https://yuri-island.com/manhwas\n\n- Title: Manhwas · Yuri Island\n- Description: Yuri Island: mangas, manhwas y OLE para leer a tu ritmo.\n- Page size at the first width: 1425×1506 CSS px\n\n## Files\n\n- `screenshot-1440.png` — 1440×1506 px screenshot\n- `screenshot-768.png` — 768×1554 px screenshot\n- `screenshot-390.png` — 390×1632 px screenshot\n- `capture.json` — design tokens, breakpoints, the layout at each width (`layouts`), layout outline (positions in CSS px), headings, links, forms, assets and visible text\n\n## Design at a glance\n\n- Fonts: `\"DM Sans\", system-ui, sans-serif`, `\"Playfair Display\", Georgia, serif`, `\"DM Sans\", sans-serif`\n- Text sizes: `14.4px`, `16px`, `24px`, `12.16px`, `12px`, `12.48px`, `20.8px`, `48px`\n- Text colours: `#d7acbe`, `#ee83a9`, `#fff0f5`, `#ffffff`, `#ff85d0`, `#e4c9e3`\n- Backgrounds: `#321b27`, `#211019`, `#321b27f0`, `#482535`, `#322040cf`\n- Corner radii: `9px`, `12px`, `50%`, `24px`, `20px`\n- Spacing (padding, gaps, margins): `12px`, `9px`, `14px`, `10px`, `28px`, `1px`, `6px`, `3px`, `15px`, `24px`\n- Content widths: `1260px`, `760px`\n- Font files: 1\n\n## Breakpoints\n\nIts CSS switches layout at: max-width 530px, max-width 600px, max-width 700px, max-width 760px, min-width 1000px, max-width 1050px\n\n## Layout at each width\n\n### 1440 px (no sideways scroll)\n\nHeadings 48/23/0 px, text 16 px.\n\n- header: padding 0 0 0 0, column 1260 px at x 83, background #321b27f0\n- nav: padding 0 0 0 0, gap 5, 2 per row\n- main \"Manhwas\": padding 30 24 90 24, column 1260 px at x 83\n- section \"Manhwas\": padding 28 36 28 36, gap 28, column 760 px at x 144\n- article: padding 0 0 0 0, background #321b27\n- footer: padding 35 20 35 20, background #321b27\n\n### 768 px (no sideways scroll)\n\nHeadings 32/23/0 px, text 16 px.\n\n- header: padding 0 0 0 0, column 1260 px at x 0, background #321b27f0\n- nav: padding 0 0 0 0, gap 5, 2 per row\n- main \"Manhwas\": padding 30 24 90 24, 3 per row, column 1260 px at x 0\n- section \"Manhwas\": padding 28 36 28 36, gap 28, column 760 px at x 61\n- article: padding 0 0 0 0, background #321b27\n- footer: padding 35 20 35 20, background #321b27\n\n### 390 px (no sideways scroll)\n\nHeadings 32/23/0 px, text 14 px.\n\n- header: padding 0 0 0 0, 7 per row, column 1260 px at x 0, background #321b27f0\n- nav: padding 0 0 0 0, gap 5, 9 per row\n- main \"Manhwas\": padding 18 14 70 14, column 1260 px at x 0\n- section \"Manhwas\": padding 24 20 24 20, gap 28, column 760 px at x 35\n- article: padding 0 0 0 0, background #321b27\n- footer: padding 35 20 35 20, 2 per row, background #321b27\n\n## Page health\n\n- failed request (500): https://yuri-island.com/api/media/b247802f-c0dc-4e55-a43a-62d048cf6aca\n\n## Accessibility\n\nLanguage: es. Controls without a name: 0. Pictures without alt text: 0.\n\n## Headings\n\n- Manhwas\n  - Biblioteca (1)\n    - Aún no hay historias aquí\n  - Comentarios\n  - Staff\n    - Objetivo del staff\n    - Miembros\n  - Acerca de Yuri Island\n  - Contacto\n  - Entra a tu cuenta\n",
+    "total_lines": 83
+  },
+  "summary": "README.md: lines 1–83 of 83 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 83,
+    "total": 83
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html\\README.md"
+    }
+  ],
+  "links": []
+}

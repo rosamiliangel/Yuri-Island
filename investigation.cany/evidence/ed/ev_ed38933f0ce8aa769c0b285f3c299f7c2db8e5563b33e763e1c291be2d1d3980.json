@@ -1,0 +1,54 @@
+{
+  "id": "ev_ed38933f0ce8aa769c0b285f3c299f7c2db8e5563b33e763e1c291be2d1d3980",
+  "subject": {
+    "kind": "text",
+    "sha256": "6adba36e273f0ab56c80f7de5878c03e29776f7939cfc35d9f1cb6b1040fd317",
+    "name": "styles.css"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 70,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\styles.css"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 24150,
+    "lines": 70,
+    "more": true,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\styles.css",
+    "replaced_sequences": 0,
+    "text": ":root {\n  font-family: \"DM Sans\", system-ui, sans-serif;\n  color: #fff0f5;\n  background: #211019;\n  font-synthesis: none;\n  text-rendering: optimizeLegibility;\n  --page: #211019;\n  --surface: #321b27;\n  --surface-raised: #482535;\n  --overlay: #321b27f0;\n  --purple: #322040cf;\n  --text: #fff0f5;\n  --muted: #d7acbe;\n  --pink: #ee83a9;\n  --bright: #ff85d0;\n  --lilac: #e4c9e3;\n  --blue: #5865f2;\n  --radius-small: 9px;\n  --radius-medium: 12px;\n  --radius-card: 15px;\n  --radius-large: 22px;\n  --radius-pill: 30px;\n}\n\n* { box-sizing: border-box; }\nhtml { min-width: 320px; scroll-behavior: smooth; overflow-x: clip; }\nbody { min-width: 320px; max-width: 100%; margin: 0; overflow-x: clip; background: var(--page); color: var(--text); font-size: 16px; line-height: 1.55; }\nbutton, input, select { font: inherit; }\nbutton, a, select { -webkit-tap-highlight-color: transparent; }\na { color: inherit; }\nimg { display: block; max-width: 100%; }\n.shell, .header-inner { width: 100%; max-width: 1260px; margin: 0 auto; }\n.catalog-main { width: 100%; max-width: 1260px; margin: 0 auto; padding: 30px 24px 90px; }\n.site-header { position: relative; z-index: 2; background: var(--overlay); border-bottom: 1px solid rgba(255, 240, 245, .07); }\n.header-inner { min-height: 117px; display: flex; align-items: center; gap: 20px; }\n.brand { display: inline-flex; align-items: center; gap: 9px; flex: 0 0 auto; color: var(--text); font-family: \"Playfair Display\", Georgia, serif; font-size: 21.6px; font-weight: 600; text-decoration: none; white-space: nowrap; }\n.brand-mark { display: block; width: 52px; height: 52px; border-radius: 50%; object-fit: cover; }\n.nav { display: flex; flex: 1 1 auto; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 5px; min-width: 0; }\n.nav-link { display: inline-flex; min-height: 36px; align-items: center; padding: 6px 10px; border: 1px solid transparent; border-radius: var(--radius-pill); color: var(--muted); font-size: 14.4px; text-decoration: none; transition: background .18s ease, color .18s ease, border-color .18s ease; }\n.nav-link:hover, .nav-link:focus-visible { color: var(--text); background: var(--surface-raised); outline: none; }\n.nav-link.active { border-color: rgba(238, 131, 169, .36); color: var(--text); background: rgba(238, 131, 169, .12); }\n.header-actions { display: flex; flex: 0 0 auto; align-items: center; gap: 8px; }\n.account-button { min-height: 36px; padding: 6px 10px; border: 1px solid rgba(238, 131, 169, .3); border-radius: var(--radius-pill); color: var(--text); background: transparent; cursor: pointer; font-size: 14.4px; white-space: nowrap; }\n.account-button:hover { border-color: var(--pink); background: rgba(238, 131, 169, .12); }\n.account-short { display: none; }\n.icon-button { display: grid; width: 40px; height: 40px; place-items: center; border: 1px solid rgba(255, 240, 245, .14); border-radius: 50%; color: var(--text); background: transparent; cursor: pointer; font-size: 20.8px; }\n.icon-button:hover { border-color: var(--pink); color: var(--pink); }\n\n.intro { position: relative; display: flex; width: 100%; min-height: 418px; max-width: none; align-items: center; justify-content: space-between; gap: 28px; margin: 28px auto; padding: 28px 36px; overflow: hidden; border: 1px solid rgba(238, 131, 169, .15); border-radius: var(--radius-large); background: radial-gradient(ellipse at 82% 50%, rgba(238, 131, 169, .12), transparent 40%), var(--purple); }\n.intro-copy { position: relative; z-index: 1; width: 100%; max-width: 760px; }\n.eyebrow { display: inline-block; color: var(--pink); font-size: 12.48px; font-weight: 700; letter-spacing: .12em; }\nh1, h2, h3, p { margin-top: 0; }\nh1, h2, h3 { font-family: \"Playfair Display\", Georgia, serif; }\nh1 { max-width: 760px; margin: 9px 0 12px; font-size: 48px; font-weight: 600; line-height: 1.12; letter-spacing: -.025em; }\n.intro p { max-width: 530px; margin-bottom: 0; color: var(--muted); font-size: 16px; }\n.intro-art { position: absolute; top: 50%; right: 36px; width: 360px; height: 360px; transform: translateY(-50%); overflow: hidden; border: 0; border-radius: 0; background: transparent; object-fit: cover; }\n.art-orbit { position: absolute; width: 110px; height: 155px; border: 1px solid rgba(255, 240, 245, .38); border-radius: 50%; }\n.orbit-one { top: -4px; left: 18px; transform: rotate(38deg); }\n.orbit-two { top: -4px; left: 18px; transform: rotate(-38deg); }\n.art-flower { position: absolute; color: var(--bright); text-shadow: 0 4px 18px rgba(255, 133, 208, .5); }\n.flower-one { top: 34px; left: 45px; font-size: 54px; }\n.flower-two { right: 24px; bottom: 17px; color: var(--lilac); font-size: 25px; }\n\n.toolbar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }\n.toolbar .search-field { flex: 1 1 220px; }\n.toolbar .select-wrap { flex: 0 1 210px; }\n.search-field, .select-wrap { display: flex; min-width: 0; min-height: 46px; align-items: center; gap: 9px; padding: 0 14px; border: 1px solid rgba(255, 240, 245, .13); border-radius: var(--radius-small); color: var(--muted); background: var(--surface); }\n.search-field:focus-within, .select-wrap:focus-within { border-color: var(--pink); box-shadow: 0 0 0 3px rgba(238, 131, 169, .12); }\n.search-field > span { font-size: 24px; line-height: 1; }\n.search-field input { width: 100%; min-width: 0; border: 0; outline: 0; color: var(--text); background: transparent; font-size: 14.4px; }\n",
+    "total_lines": 310
+  },
+  "summary": "styles.css: lines 1–70 of 310 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 70,
+    "total": 310,
+    "next_offset": 70
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\styles.css"
+    }
+  ],
+  "links": []
+}

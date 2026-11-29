@@ -1,0 +1,54 @@
+{
+  "id": "ev_2b86b75ece37023f330744c3e0ee53170d7c2da1f838e18292651dd3244d4c2c",
+  "subject": {
+    "kind": "text",
+    "sha256": "7612ec43b54be2567a2b28f437ebe03b7728d2583a4d8e25f4c44c16575e1eda",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 100,
+    "offset": 1450,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\manhwas-html\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 32653,
+    "lines": 100,
+    "more": true,
+    "offset": 1450,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\manhwas-html\\capture.json",
+    "replaced_sequences": 0,
+    "text": "    {\n      \"background\": \"#321b27\",\n      \"box\": {\n        \"h\": 20,\n        \"w\": 184,\n        \"x\": 904,\n        \"y\": 635\n      },\n      \"color\": \"#fff0f5\",\n      \"depth\": 6,\n      \"font\": \"14.4px 400\",\n      \"id\": \"status\",\n      \"name\": \"\",\n      \"placeholder\": \"\",\n      \"tag\": \"select\",\n      \"text\": \"Todos los estados En emisión Finalizada Pausada\",\n      \"type\": \"select-one\"\n    },\n    {\n      \"background\": \"#321b27\",\n      \"box\": {\n        \"h\": 20,\n        \"w\": 184,\n        \"x\": 1124,\n        \"y\": 635\n      },\n      \"color\": \"#fff0f5\",\n      \"depth\": 6,\n      \"font\": \"14.4px 400\",\n      \"id\": \"sort\",\n      \"name\": \"\",\n      \"placeholder\": \"\",\n      \"tag\": \"select\",\n      \"text\": \"Más recientes Título A–Z Más capítulos\",\n      \"type\": \"select-one\"\n    },\n    {\n      \"box\": {\n        \"h\": 36,\n        \"w\": 125,\n        \"x\": 107,\n        \"y\": 692\n      },\n      \"color\": \"#fff0f5\",\n      \"depth\": 5,\n      \"font\": \"23px 600\",\n      \"id\": \"library-heading\",\n      \"tag\": \"h2\",\n      \"text\": \"Biblioteca (1)\"\n    },\n    {\n      \"background\": \"#321b27\",\n      \"box\": {\n        \"h\": 468,\n        \"w\": 226,\n        \"x\": 600,\n        \"y\": 742\n      },\n      \"class\": \"card\",\n      \"color\": \"#fff0f5\",\n      \"depth\": 5,\n      \"display\": \"block\",\n      \"font\": \"16px 400\",\n      \"tag\": \"article\"\n    },\n    {\n      \"box\": {\n        \"h\": 330,\n        \"w\": 224,\n        \"x\": 601,\n        \"y\": 743\n      },\n      \"class\": \"cover-hit\",\n      \"color\": \"#000000\",\n      \"depth\": 6,\n      \"font\": \"16px 400\",\n      \"tag\": \"button\",\n      \"text\": \"Manhwa\"\n    },\n    {\n      \"alt\": \"Portada ilustrada de All's Nice!\",\n      \"box\": {\n        \"h\": 330,\n        \"w\": 224,\n        \"x\": 601,\n        \"y\": 743\n      },\n      \"color\": \"#000000\",\n      \"depth\": 8,\n      \"font\": \"16px 400\",\n      \"src\": \"http://127.0.0.1:58494/covers/cover-sunset.svg\",\n      \"tag\": \"img\"\n    },\n    {\n      \"box\": {\n        \"h\": 30,\n        \"w\": 30,\n        \"x\": 783,\n        \"y\": 1085\n      },\n",
+    "total_lines": 1667
+  },
+  "summary": "capture.json: lines 1451–1550 of 1667 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 100,
+    "total": 1667,
+    "next_offset": 1550
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\manhwas-html\\capture.json"
+    }
+  ],
+  "links": []
+}

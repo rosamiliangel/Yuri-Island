@@ -1,0 +1,3738 @@
+{
+  "id": "ev_4815feba0bdf14568a011c3bc5ace86f6bc937fefed9e96183edea9a1db0168b",
+  "subject": {
+    "kind": "website",
+    "name": "https://yuri-island.com/"
+  },
+  "operation": "web_page_js_analyze",
+  "params": {
+    "endpoint": "http://127.0.0.1:64196",
+    "limit": 500,
+    "load_source_maps": true,
+    "offset": 0
+  },
+  "result": {
+    "api_operations": [],
+    "app_kind": "unknown",
+    "bundlers": [],
+    "edges": [
+      {
+        "from": "event:yuri-island.com/app.js#$(account-button):click",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#$(account-button).onclick@28"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#$(auth-close):click",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#$(auth-close).onclick@28"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#$(auth-form):submit",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#$(auth-form).onsubmit@28"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#$(auth-switch):click",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#$(auth-switch).onclick@28"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#$(back-catalog):click",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#$(back-catalog).onclick@29"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#$(chapter-picker):change",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#$(chapter-picker).onchange@29"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#$(clear-filters):click",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#$(clear-filters).onclick@29"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#$(comment-form):submit",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#$(comment-form).onsubmit@23"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#$(comment-login):click",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#openAuth@26"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#$(contact-form):submit",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#$(contact-form).onsubmit@36"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#$(next):click",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#$(next).onclick@21"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#$(previous):click",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#$(previous).onclick@21"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#$(reader-exit):click",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#$(reader-exit).onclick@29"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#$(reader-mode):click",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#$(reader-mode).onclick@29"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#$(start-reading):click",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#$(start-reading).onclick@20"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#$(theme):click",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#$(theme).onclick@12"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#$(toggle-fav):click",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#$(toggle-fav).onclick@20"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#b:click",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#b.onclick@20"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#card.querySelector(.card-title):click",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#card.querySelector(.card-title).onclick@19"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#card.querySelector(.heart):click",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#card.querySelector(.heart).onclick@19"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#document:contextmenu",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#document.addEventListener(contextmenu)@5"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#document:dragstart",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#document.addEventListener(dragstart)@6"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#document:keydown",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#document.addEventListener(keydown)@29"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#img:error",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#img.onerror@21"
+      },
+      {
+        "from": "event:yuri-island.com/app.js#window:scroll",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/app.js#updateScroll@24"
+      },
+      {
+        "from": "event:yuri-island.com/community.js#theme:click",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/community.js#theme.onclick@13"
+      },
+      {
+        "from": "event:yuri-island.com/live-demo.js#navigator.serviceWorker:controllerchange",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/live-demo.js#navigator.serviceWorker.addEventListener(controllerchange)@9"
+      },
+      {
+        "from": "event:yuri-island.com/navigation.js#document:click",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/navigation.js#document.addEventListener(click)@9"
+      },
+      {
+        "from": "event:yuri-island.com/navigation.js#window:pageshow",
+        "kind": "handled-by",
+        "to": "fn:yuri-island.com/navigation.js#enter@6"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(account-button).onclick@28",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#api@7"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(account-button).onclick@28",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#openAuth@26"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(account-button).onclick@28",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#renderComments@22"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(account-button).onclick@28",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#toast@3"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(account-button).onclick@28",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#updateAccount@25"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(auth-close).onclick@28",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#$@1"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(auth-form).onsubmit@28",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#$@1"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(auth-form).onsubmit@28",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#api@7"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(auth-form).onsubmit@28",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#renderComments@22"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(auth-form).onsubmit@28",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#toast@3"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(auth-form).onsubmit@28",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#updateAccount@25"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(auth-switch).onclick@28",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#updateAuth@27"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(back-catalog).onclick@29",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#renderCatalog@19"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(back-catalog).onclick@29",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#show@14"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(chapter-picker).onchange@29",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#read@21"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(clear-filters).onclick@29",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#$@1"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(clear-filters).onclick@29",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#renderCatalog@19"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(comment-form).onsubmit@23",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#$@1"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(comment-form).onsubmit@23",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#api@7"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(comment-form).onsubmit@23",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#renderComments@22"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(comment-form).onsubmit@23",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#toast@3"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(contact-form).onsubmit@36",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#$@1"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(next).onclick@21",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#read@21"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(previous).onclick@21",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#read@21"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(reader-exit).onclick@29",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#renderDetail@20"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(start-reading).onclick@20",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#read@21"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(theme).onclick@12",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#theme@12"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(theme).onclick@12",
+        "kind": "uses",
+        "to": "storage:localStorage.setItem yuri-theme"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#$(toggle-fav).onclick@20",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#toggleFavorite@17"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#api@7",
+        "kind": "requests",
+        "to": "endpoint:/api/{path}"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#b.onclick@20",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#api@7"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#b.onclick@20",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#read@21"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#b.onclick@20",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#renderCatalog@19"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#b.onclick@20",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#renderComments@22"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#b.onclick@20",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#show@14"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#b.onclick@20",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#toast@3"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#card.querySelector(.card-title).onclick@19",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#renderDetail@20"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#card.querySelector(.heart).onclick@19",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#toggleFavorite@17"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#change@14",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#$@1"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#document.addEventListener(keydown)@29",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#$@1"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#favoriteIds@15",
+        "kind": "uses",
+        "to": "storage:localStorage.getItem yuri-favorites"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#loadCommunity@35",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#$@1"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#loadCommunity@35",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#api@7"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#loadCommunity@35",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#recordVisit@34"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#openAuth@26",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#$@1"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#openAuth@26",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#updateAuth@27"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#progress@16",
+        "kind": "uses",
+        "to": "storage:localStorage.getItem yuri-progress"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#read@21",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#$(next):click"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#read@21",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#$(previous):click"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#read@21",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#img:error"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#read@21",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#$@1"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#read@21",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#progress@16"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#read@21",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#renderComments@22"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#read@21",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#show@14"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#read@21",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#updateScroll@24"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#read@21",
+        "kind": "uses",
+        "to": "storage:localStorage.setItem yuri-progress"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#recordVisit@34",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#$@1"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#recordVisit@34",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#api@7"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#recordVisit@34",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#visitorId@33"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#refresh@18",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#api@7"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#refresh@18",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#renderCatalog@19"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#renderCatalog@19",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#card.querySelector(.card-title):click"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#renderCatalog@19",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#card.querySelector(.cover-hit):click"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#renderCatalog@19",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#card.querySelector(.heart):click"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#renderCatalog@19",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#$@1"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#renderCatalog@19",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#esc@2"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#renderCatalog@19",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#favoriteIds@15"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#renderComments@22",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#$@1"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#renderComments@22",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#api@7"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#renderDetail@20",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#$(start-reading):click"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#renderDetail@20",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#$(toggle-fav):click"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#renderDetail@20",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#$@1"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#renderDetail@20",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#esc@2"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#renderDetail@20",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#favoriteIds@15"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#renderDetail@20",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#progress@16"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#renderDetail@20",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#recordVisit@34"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#renderDetail@20",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#show@14"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#show@14",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#$@1"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#show@14",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#change@14"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#theme@12",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#$@1"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#theme@12",
+        "kind": "uses",
+        "to": "storage:localStorage.getItem yuri-theme"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#toast@3",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#$@1"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#toggleFavorite@17",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#$@1"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#toggleFavorite@17",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#favoriteIds@15"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#toggleFavorite@17",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#renderCatalog@19"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#toggleFavorite@17",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#renderDetail@20"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#toggleFavorite@17",
+        "kind": "uses",
+        "to": "storage:localStorage.setItem yuri-favorites"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#updateAccount@25",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#$@1"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#updateAuth@27",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#$@1"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#updateScroll@24",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/app.js#$@1"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#visitorId@33",
+        "kind": "uses",
+        "to": "effect:crypto.randomUUID"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#visitorId@33",
+        "kind": "uses",
+        "to": "storage:localStorage.getItem yi-visitor"
+      },
+      {
+        "from": "fn:yuri-island.com/app.js#visitorId@33",
+        "kind": "uses",
+        "to": "storage:localStorage.setItem yi-visitor"
+      },
+      {
+        "from": "fn:yuri-island.com/community.js#apply@13",
+        "kind": "uses",
+        "to": "storage:localStorage.getItem yuri-theme"
+      },
+      {
+        "from": "fn:yuri-island.com/community.js#theme.onclick@13",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/community.js#apply@13"
+      },
+      {
+        "from": "fn:yuri-island.com/community.js#theme.onclick@13",
+        "kind": "uses",
+        "to": "storage:localStorage.setItem yuri-theme"
+      },
+      {
+        "from": "fn:yuri-island.com/live-demo.js#fetch@12",
+        "kind": "uses",
+        "to": "storage:localStorage.getItem yuri-live-session"
+      },
+      {
+        "from": "fn:yuri-island.com/live-demo.js#fetch@12",
+        "kind": "uses",
+        "to": "storage:localStorage.removeItem yuri-live-session"
+      },
+      {
+        "from": "fn:yuri-island.com/live-demo.js#fetch@12",
+        "kind": "uses",
+        "to": "storage:localStorage.setItem yuri-live-session"
+      },
+      {
+        "from": "fn:yuri-island.com/navigation.js#document.addEventListener(click)@9",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/navigation.js#reduced@3"
+      },
+      {
+        "from": "fn:yuri-island.com/navigation.js#enter@6",
+        "kind": "calls",
+        "to": "fn:yuri-island.com/navigation.js#reduced@3"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#$(account-button):click"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#$(auth-close):click"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#$(auth-form):submit"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#$(auth-switch):click"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#$(back-catalog):click"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#$(chapter-picker):change"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#$(clear-filters):click"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#$(comment-form):submit"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#$(comment-login):click"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#$(contact-form):submit"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#$(reader-exit):click"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#$(reader-mode):click"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#$(theme):click"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#b:click"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#document:contextmenu"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#document:dragstart"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#document:keydown"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "listens",
+        "to": "event:yuri-island.com/app.js#window:scroll"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#$(account-button).onclick@28"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#$(auth-close).onclick@28"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#$(auth-form).onsubmit@28"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#$(auth-switch).onclick@28"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#$(back-catalog).onclick@29"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#$(chapter-picker).onchange@29"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#$(clear-filters).onclick@29"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#$(comment-form).onsubmit@23"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#$(contact-form).onsubmit@36"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#$(next).onclick@21"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#$(previous).onclick@21"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#$(reader-exit).onclick@29"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#$(reader-mode).onclick@29"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#$(start-reading).onclick@20"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#$(theme).onclick@12"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#$(toggle-fav).onclick@20"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#$@1"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#api@7"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#b.onclick@20"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#b.onclick@22"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#b.onclick@29"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#card.querySelector(.card-title).onclick@19"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#card.querySelector(.heart).onclick@19"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#change@14"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#document.addEventListener(contextmenu)@5"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#document.addEventListener(dragstart)@6"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#document.addEventListener(keydown)@29"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#esc@2"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#favoriteIds@15"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#img.onerror@21"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#loadCommunity@35"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#openAuth@26"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#progress@16"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#read@21"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#recordVisit@34"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#refresh@18"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#renderCatalog@19"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#renderComments@22"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#renderDetail@20"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#show@14"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#theme@12"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#toast@3"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#toggleFavorite@17"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#updateAccount@25"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#updateAuth@27"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#updateScroll@24"
+      },
+      {
+        "from": "module:yuri-island.com/app.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/app.js#visitorId@33"
+      },
+      {
+        "from": "module:yuri-island.com/community.js",
+        "kind": "listens",
+        "to": "event:yuri-island.com/community.js#theme:click"
+      },
+      {
+        "from": "module:yuri-island.com/community.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/community.js#apply@13"
+      },
+      {
+        "from": "module:yuri-island.com/community.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/community.js#sync@10"
+      },
+      {
+        "from": "module:yuri-island.com/community.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/community.js#theme.onclick@13"
+      },
+      {
+        "from": "module:yuri-island.com/live-demo.js",
+        "kind": "listens",
+        "to": "event:yuri-island.com/live-demo.js#navigator.serviceWorker:controllerchange"
+      },
+      {
+        "from": "module:yuri-island.com/live-demo.js",
+        "kind": "service-worker",
+        "to": "external:live-sw.js"
+      },
+      {
+        "from": "module:yuri-island.com/live-demo.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/live-demo.js#fetch@12"
+      },
+      {
+        "from": "module:yuri-island.com/live-demo.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/live-demo.js#navigator.serviceWorker.addEventListener(controllerchange)@9"
+      },
+      {
+        "from": "module:yuri-island.com/navigation.js",
+        "kind": "listens",
+        "to": "event:yuri-island.com/navigation.js#document:click"
+      },
+      {
+        "from": "module:yuri-island.com/navigation.js",
+        "kind": "listens",
+        "to": "event:yuri-island.com/navigation.js#window:pageshow"
+      },
+      {
+        "from": "module:yuri-island.com/navigation.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/navigation.js#document.addEventListener(click)@9"
+      },
+      {
+        "from": "module:yuri-island.com/navigation.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/navigation.js#enter@6"
+      },
+      {
+        "from": "module:yuri-island.com/navigation.js",
+        "kind": "defines",
+        "to": "fn:yuri-island.com/navigation.js#reduced@3"
+      }
+    ],
+    "effects": [
+      {
+        "api": "crypto.randomUUID",
+        "arg": null,
+        "function": "visitorId",
+        "line": 33,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      }
+    ],
+    "endpoints": [
+      {
+        "api": "fetch",
+        "function": "api",
+        "line": 7,
+        "literal": false,
+        "method": null,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown",
+        "url": "/api/{path}"
+      }
+    ],
+    "entry_points": {
+      "pages": [],
+      "preloads": [],
+      "renderers": [],
+      "workers": []
+    },
+    "exposed": [],
+    "graph_id": "ag_261a8fbcface00bcc5895f2366aaa869b8b912fc4f65a035e7b38474d750c66d",
+    "input_format": "web",
+    "ipc": [],
+    "label": "https://yuri-island.com/",
+    "limitations": [],
+    "modules": [
+      {
+        "bundle_modules": [],
+        "bundlers": [],
+        "bytes": 1813,
+        "chunk_ids": [],
+        "exports": {
+          "cjs": [],
+          "esm": []
+        },
+        "fingerprint": "ec2f62ae82c1e464cd1842a6c1d6f33621c02d5c6b08b8fd47e426b4a4e32127",
+        "functions": [
+          "reduced",
+          "enter",
+          "document.addEventListener(click)"
+        ],
+        "imports": [],
+        "kind": "script",
+        "parse_mode": "parsed",
+        "path": "yuri-island.com/navigation.js",
+        "role": "unknown",
+        "sha256": "24bb3bdeeeaf54a00c7798d2ff72304f6fb7ca8c924cdbad947952741d984807",
+        "strings": [
+          "(prefers-reduced-motion: reduce)",
+          "route-curtain",
+          "page-leaving",
+          "catalog",
+          "curtain-out",
+          "page-arrive",
+          "pageshow",
+          "click",
+          "a[href]",
+          "download",
+          "_self",
+          "http:",
+          "https:",
+          "curtain-in",
+          "[data-page-link]",
+          "active"
+        ]
+      },
+      {
+        "bundle_modules": [],
+        "bundlers": [],
+        "bytes": 2982,
+        "chunk_ids": [],
+        "exports": {
+          "cjs": [],
+          "esm": []
+        },
+        "fingerprint": "c35bc612f21e9548ec7882c54be97de24930f580c67715c9e5bb9776b20e0e3e",
+        "functions": [
+          "navigator.serviceWorker.addEventListener(controllerchange)",
+          "fetch"
+        ],
+        "imports": [
+          {
+            "kind": "service-worker",
+            "line": 6,
+            "specifier": "live-sw.js"
+          }
+        ],
+        "kind": "script",
+        "parse_mode": "parsed",
+        "path": "yuri-island.com/live-demo.js",
+        "role": "unknown",
+        "sha256": "2076ce141e93e88c2da18be2e903f991e86ce40023854673f124b4ec86af7237",
+        "strings": [
+          "demo",
+          "serviceWorker",
+          "Este navegador no admite el modo de prueba de Live Server",
+          "live-sw.js",
+          "./",
+          "none",
+          "No se activó el modo de prueba. Cierra esta pestaña y vuelve a abrir index.html con Live Server.",
+          "controllerchange",
+          "string",
+          "/api/",
+          "yuri-live-session",
+          "X-Yuri-Demo-Session",
+          "/api/auth/logout",
+          "/api/auth/login",
+          "/api/auth/register",
+          "/api/auth/admin-setup",
+          "/api/auth/invite-register",
+          "a[href=\"/admin\"]",
+          "admin.html",
+          "a[href=\"/\"]",
+          "index.html",
+          "div",
+          "live-demo-notice",
+          "Modo de prueba con Live Server · Cuentas, obras y comentarios se guardan solo en este navegador. Clave inicial: escribe una de tu elección.",
+          ".local-notice",
+          "Prueba local: tus datos se guardan en este navegador y no aparecen en la web publicada.",
+          "script",
+          "recovery-links.js?v=20261002",
+          "?v=20261015b",
+          "p",
+          "padding:20px;color:#a12",
+          "No se pudo iniciar la prueba de Live Server: "
+        ]
+      },
+      {
+        "bundle_modules": [],
+        "bundlers": [],
+        "bytes": 4086,
+        "chunk_ids": [],
+        "exports": {
+          "cjs": [],
+          "esm": []
+        },
+        "fingerprint": "9dc1babd65f3ec8c6d93b6a323717e107a7a0bbeef75ca6f4618a5456328eebf",
+        "functions": [
+          "sync",
+          "apply",
+          "theme.onclick"
+        ],
+        "imports": [],
+        "kind": "script",
+        "parse_mode": "parsed",
+        "path": "yuri-island.com/community.js",
+        "role": "unknown",
+        "sha256": "771708fef7a23d0a2278407148e1491b3c0f74f80858a01e421f98aff2c8c90f",
+        "strings": [
+          "/",
+          ".site-header .nav",
+          "[data-page-link=\"comunidad\"]",
+          "a",
+          "comunidad.html",
+          "nav-link",
+          "comunidad",
+          "Comunidad",
+          "yi-social-mount",
+          "catalog",
+          "inicio",
+          "index.html",
+          "div",
+          "afterend",
+          "hidden",
+          ".yi-social",
+          "site-footer",
+          ".yi-social-footer",
+          "yi-social-footer",
+          "<a href=\"https://discord.gg/gWejaAQFSQ\" target=\"_blank\" rel=\"noopener noreferrer\">Discord ↗</a><a href=\"https://www.facebook.com/profile.php?id=61559516623457&amp;mibextid=ZbWKwL\" target=\"_blank\" rel=\"noopener noreferrer\">Facebook ↗</a>",
+          "theme",
+          "yuri-theme",
+          "light",
+          "dark",
+          "☀",
+          "☾"
+        ]
+      },
+      {
+        "bundle_modules": [],
+        "bundlers": [],
+        "bytes": 17631,
+        "chunk_ids": [],
+        "exports": {
+          "cjs": [],
+          "esm": []
+        },
+        "fingerprint": "abc9b0944b0b4006483bec670adeab99ad6dc6bb48f61d900c859d1ceeaa9862",
+        "functions": [
+          "$",
+          "esc",
+          "toast",
+          "document.addEventListener(contextmenu)",
+          "document.addEventListener(dragstart)",
+          "api",
+          "theme",
+          "$(theme).onclick",
+          "show",
+          "change",
+          "favoriteIds",
+          "progress",
+          "toggleFavorite",
+          "refresh",
+          "renderCatalog",
+          "card.querySelector(.card-title).onclick",
+          "card.querySelector(.heart).onclick",
+          "renderDetail",
+          "$(toggle-fav).onclick",
+          "$(start-reading).onclick",
+          "b.onclick",
+          "read",
+          "img.onerror",
+          "$(previous).onclick",
+          "$(next).onclick",
+          "renderComments",
+          "b.onclick",
+          "$(comment-form).onsubmit",
+          "updateScroll",
+          "updateAccount",
+          "openAuth",
+          "updateAuth",
+          "$(account-button).onclick",
+          "$(auth-close).onclick",
+          "$(auth-switch).onclick",
+          "$(auth-form).onsubmit",
+          "b.onclick",
+          "$(clear-filters).onclick",
+          "$(back-catalog).onclick",
+          "$(reader-exit).onclick",
+          "$(chapter-picker).onchange",
+          "$(reader-mode).onclick",
+          "document.addEventListener(keydown)",
+          "visitorId",
+          "recordVisit",
+          "loadCommunity",
+          "$(contact-form).onsubmit"
+        ],
+        "imports": [],
+        "kind": "script",
+        "parse_mode": "parsed",
+        "path": "yuri-island.com/app.js",
+        "role": "unknown",
+        "sha256": "21cf6013cd0ab9521a99268481a0ecdf33b5f3c4f4a47524d52eaa7e9e1d4458",
+        "strings": [
+          "&",
+          "&amp;",
+          "<",
+          "&lt;",
+          ">",
+          "&gt;",
+          "\"",
+          "&quot;",
+          "'",
+          "&#39;",
+          "toast",
+          "show",
+          "contextmenu",
+          ".pages img,.cover img,.detail-cover img",
+          "dragstart",
+          "/api/",
+          "same-origin",
+          "No se recibió una respuesta válida. En Live Server comprueba que aparece el aviso de modo de prueba y recarga con Ctrl + Shift + R.",
+          "Error de conexión",
+          "Todos",
+          "inicio",
+          "login",
+          "yuri-island-demo",
+          "Un paseo por Yuri Island",
+          "Vista de ejemplo",
+          "OLE",
+          "En emisión",
+          "Yuri Island",
+          "Demostración",
+          "Romance",
+          "Una historia breve de muestra para probar las animaciones antes de subir tus obras.",
+          "yuri-island-demo-1",
+          "Capítulo 1 · El comienzo",
+          "demo-1",
+          "demo-2",
+          "demo-3",
+          "yuri-theme",
+          "light",
+          "dark",
+          "theme",
+          "☀",
+          "☾",
+          "(prefers-reduced-motion: reduce)",
+          "span",
+          "petal",
+          "✿",
+          "vw",
+          "s",
+          "petals",
+          "catalog",
+          "detail",
+          "reader",
+          ".site-header",
+          "community",
+          "staff",
+          "acerca",
+          "contacto",
+          "site-footer",
+          "#obra=",
+          "#leer=",
+          "route-curtain",
+          "curtain-in",
+          "view-enter",
+          "curtain-out",
+          "yuri-favorites",
+          "[]",
+          "yuri-progress",
+          "{}",
+          "library",
+          "search",
+          "status",
+          "sort",
+          "Favoritos",
+          "Oel",
+          "OEL",
+          " ",
+          "title",
+          "es",
+          "chapters",
+          "section-title",
+          "Descubre tu próxima historia yuri a leer",
+          "Tus historias favoritas",
+          "Mangas",
+          "Manhuas",
+          "Manhwas",
+          "Ricolinos",
+          "category-label",
+          "Todas las historias",
+          "count",
+          "(",
+          ")",
+          "empty",
+          "grid",
+          "article",
+          "card",
+          "/api/media/",
+          "<span class=\"cover-fallback\">✿</span>",
+          "♥",
+          "♡",
+          " · ",
+          "Sin géneros",
+          "capítulo",
+          "capítulos",
+          ".cover-hit",
+          ".card-title",
+          ".heart",
+          "detail-body",
+          "Sin sinopsis todavía.",
+          "Por ",
+          "disabled",
+          "Continuar leyendo",
+          "Empezar a leer",
+          "♥ En favoritos",
+          "♡ Guardar en favoritos",
+          "<p class=\"muted\">Esta obra aún no tiene capítulos.</p>",
+          "toggle-fav",
+          "start-reading",
+          "[data-chapter]",
+          "reader-work",
+          "reader-chapter",
+          "chapter-picker",
+          "pages",
+          "img",
+          ", página ",
+          "eager",
+          "lazy",
+          "a",
+          "reader-download",
+          "?download=1",
+          "Descargar archivo ",
+          " (no se puede mostrar como imagen)",
+          "<p class=\"reader-empty\">Este capítulo todavía no tiene páginas.</p>",
+          "page-count",
+          " páginas",
+          "previous",
+          "next",
+          "chapter-switch",
+          "comment-form",
+          "comment-signin",
+          "comment-list",
+          "<p>Los comentarios estarán disponibles en los capítulos publicados.</p>",
+          "comment-count",
+          "comments/",
+          " comentarios",
+          "<p>Aún no hay comentarios. ¡Sé la primera persona en comentar!</p>",
+          "[data-delete]",
+          "¿Eliminar comentario?",
+          "DELETE",
+          "comment-body",
+          "comments",
+          "POST",
+          "Content-Type",
+          "application/json",
+          "Comentario publicado",
+          "progress-fill",
+          "%",
+          "scroll",
+          "account-button",
+          " · Salir",
+          "Entrar / Crear cuenta",
+          "auth-dialog",
+          "register",
+          "auth-heading",
+          "Crea tu cuenta",
+          "Entra a tu cuenta",
+          "name-label",
+          "auth-name",
+          "auth-submit",
+          "Crear cuenta",
+          "Entrar",
+          "auth-switch",
+          "Ya tengo una cuenta",
+          "Crear una cuenta",
+          "auth-password",
+          "new-password",
+          "current-password",
+          "auth-error",
+          "auth/logout",
+          "Sesión cerrada",
+          "auth-close",
+          "auth-form",
+          "auth/",
+          "auth-email",
+          "Bienvenida a Yuri Island",
+          "comment-login",
+          "[data-type]",
+          "active",
+          "input",
+          "change",
+          "clear-filters",
+          "back-catalog",
+          "reader-exit",
+          "reader-mode",
+          "reader-light",
+          "keydown",
+          "textarea,input,select",
+          "ArrowRight",
+          "ArrowLeft",
+          "Escape",
+          "auth/me",
+          "La biblioteca no está disponible: ",
+          "yi-visitor",
+          "visits",
+          "site",
+          "site-visits",
+          "[data-work-views=\"",
+          "\"]",
+          " visitas",
+          "staff-objective",
+          "about-copy",
+          "\n",
+          "staff-members",
+          "<article class=\"staff-member\"><span aria-hidden=\"true\">✿</span><strong>",
+          "</strong></article>",
+          "<p>El equipo está preparando su presentación.</p>",
+          "contact-submit",
+          "contact-status",
+          "El correo de contacto estará disponible cuando el equipo lo configure.",
+          "No se pudo cargar el contacto. Recarga la página.",
+          "contact-form",
+          "Nombre: ",
+          "contact-name",
+          "\nCorreo: ",
+          "contact-from",
+          "\n\n",
+          "contact-message",
+          "mailto:",
+          "?subject=",
+          "contact-subject",
+          "&body="
+        ]
+      },
+      {
+        "bundle_modules": [],
+        "bundlers": [],
+        "bytes": 350,
+        "chunk_ids": [],
+        "exports": {
+          "cjs": [],
+          "esm": []
+        },
+        "fingerprint": "46509b0d16d642eeb40ca970c216918901270b74120a2a9d47fc15dedd604e2c",
+        "functions": [],
+        "imports": [],
+        "kind": "script",
+        "parse_mode": "parsed",
+        "path": "yuri-island.com/recovery-links.js",
+        "role": "unknown",
+        "sha256": "76f931ab32ee8b5798bfe3ee449bf32e121c05c15738aac9ab4ae4360258f750",
+        "strings": [
+          "auth-form",
+          "admin-auth-form",
+          "a",
+          "text-button",
+          "recuperar.html",
+          "Olvidé mi contraseña",
+          "display:block;margin-top:14px",
+          "afterend"
+        ]
+      }
+    ],
+    "modules_total": 5,
+    "native_modules": [],
+    "nodes": [
+      {
+        "id": "module:yuri-island.com/navigation.js",
+        "kind": "module",
+        "label": "yuri-island.com/navigation.js",
+        "module": "yuri-island.com/navigation.js",
+        "role": "unknown"
+      },
+      {
+        "id": "module:yuri-island.com/live-demo.js",
+        "kind": "module",
+        "label": "yuri-island.com/live-demo.js",
+        "module": "yuri-island.com/live-demo.js",
+        "role": "unknown"
+      },
+      {
+        "id": "module:yuri-island.com/community.js",
+        "kind": "module",
+        "label": "yuri-island.com/community.js",
+        "module": "yuri-island.com/community.js",
+        "role": "unknown"
+      },
+      {
+        "id": "module:yuri-island.com/app.js",
+        "kind": "module",
+        "label": "yuri-island.com/app.js",
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "module:yuri-island.com/recovery-links.js",
+        "kind": "module",
+        "label": "yuri-island.com/recovery-links.js",
+        "module": "yuri-island.com/recovery-links.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "matchMedia"
+          ],
+          "end": 168,
+          "end_line": 3,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "<anonymous@2>",
+          "start": 110,
+          "strings": [
+            "(prefers-reduced-motion: reduce)"
+          ]
+        },
+        "id": "fn:yuri-island.com/navigation.js#reduced@3",
+        "kind": "function",
+        "label": "reduced",
+        "line": 3,
+        "module": "yuri-island.com/navigation.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "clearTimeout",
+            "document.body.classList.remove",
+            "reduced",
+            "document.body.classList.add",
+            "setTimeout"
+          ],
+          "end": 717,
+          "end_line": 6,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": "<anonymous@2>",
+          "start": 254,
+          "strings": [
+            "page-leaving",
+            "catalog",
+            "curtain-out",
+            "page-arrive"
+          ]
+        },
+        "id": "fn:yuri-island.com/navigation.js#enter@6",
+        "kind": "function",
+        "label": "enter",
+        "line": 6,
+        "module": "yuri-island.com/navigation.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "event.target.closest",
+            "a.hasAttribute",
+            "new URL",
+            "reduced",
+            "event.preventDefault",
+            "clearTimeout",
+            "document.body.classList.add",
+            "setTimeout"
+          ],
+          "end": 1656,
+          "end_line": 19,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "event"
+          ],
+          "parent": "<anonymous@2>",
+          "start": 889,
+          "strings": [
+            "a[href]",
+            "download",
+            "_self",
+            "http:",
+            "https:",
+            "catalog",
+            "curtain-in",
+            "page-leaving"
+          ]
+        },
+        "id": "fn:yuri-island.com/navigation.js#document.addEventListener(click)@9",
+        "kind": "function",
+        "label": "document.addEventListener(click)",
+        "line": 9,
+        "module": "yuri-island.com/navigation.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/navigation.js#window:pageshow",
+        "kind": "event",
+        "label": "window:pageshow",
+        "line": 7,
+        "module": "yuri-island.com/navigation.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/navigation.js#document:click",
+        "kind": "event",
+        "label": "document:click",
+        "line": 9,
+        "module": "yuri-island.com/navigation.js",
+        "role": "unknown"
+      },
+      {
+        "id": "external:live-sw.js",
+        "kind": "external",
+        "label": "live-sw.js"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "clearTimeout",
+            "resolve"
+          ],
+          "end": 854,
+          "end_line": 9,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "<anonymous@9>",
+          "start": 819,
+          "strings": []
+        },
+        "id": "fn:yuri-island.com/live-demo.js#navigator.serviceWorker.addEventListener(controllerchange)@9",
+        "kind": "function",
+        "label": "navigator.serviceWorker.addEventListener(controllerchange)",
+        "line": 9,
+        "module": "yuri-island.com/live-demo.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "new URL",
+            "originalFetch",
+            "new Headers",
+            "localStorage.getItem",
+            "headers.set",
+            "url.includes",
+            "localStorage.removeItem",
+            "response.clone().json().catch",
+            "response.clone().json",
+            "response.clone",
+            "localStorage.setItem"
+          ],
+          "end": 1883,
+          "end_line": 24,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "input",
+            "options"
+          ],
+          "parent": "<anonymous@1>",
+          "start": 1039,
+          "strings": [
+            "string",
+            "/api/",
+            "yuri-live-session",
+            "X-Yuri-Demo-Session",
+            "/api/auth/logout",
+            "/api/auth/login",
+            "/api/auth/register",
+            "/api/auth/admin-setup",
+            "/api/auth/invite-register"
+          ]
+        },
+        "id": "fn:yuri-island.com/live-demo.js#fetch@12",
+        "kind": "function",
+        "label": "fetch",
+        "line": 12,
+        "module": "yuri-island.com/live-demo.js",
+        "role": "unknown"
+      },
+      {
+        "id": "storage:localStorage.getItem yuri-live-session",
+        "kind": "storage",
+        "label": "localStorage.getItem yuri-live-session"
+      },
+      {
+        "id": "storage:localStorage.removeItem yuri-live-session",
+        "kind": "storage",
+        "label": "localStorage.removeItem yuri-live-session"
+      },
+      {
+        "id": "storage:localStorage.setItem yuri-live-session",
+        "kind": "storage",
+        "label": "localStorage.setItem yuri-live-session"
+      },
+      {
+        "id": "event:yuri-island.com/live-demo.js#navigator.serviceWorker:controllerchange",
+        "kind": "event",
+        "label": "navigator.serviceWorker:controllerchange",
+        "line": 9,
+        "module": "yuri-island.com/live-demo.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 3054,
+          "end_line": 10,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "<anonymous@2>",
+          "start": 3021,
+          "strings": []
+        },
+        "id": "fn:yuri-island.com/community.js#sync@10",
+        "kind": "function",
+        "label": "sync",
+        "line": 10,
+        "module": "yuri-island.com/community.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "localStorage.getItem"
+          ],
+          "end": 3935,
+          "end_line": 13,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "<anonymous@2>",
+          "start": 3771,
+          "strings": [
+            "yuri-theme",
+            "light",
+            "dark",
+            "☀",
+            "☾"
+          ]
+        },
+        "id": "fn:yuri-island.com/community.js#apply@13",
+        "kind": "function",
+        "label": "apply",
+        "line": 13,
+        "module": "yuri-island.com/community.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "localStorage.setItem",
+            "apply"
+          ],
+          "end": 4078,
+          "end_line": 13,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "<anonymous@2>",
+          "start": 3967,
+          "strings": [
+            "yuri-theme",
+            "dark",
+            "light"
+          ]
+        },
+        "id": "fn:yuri-island.com/community.js#theme.onclick@13",
+        "kind": "function",
+        "label": "theme.onclick",
+        "line": 13,
+        "module": "yuri-island.com/community.js",
+        "role": "unknown"
+      },
+      {
+        "id": "storage:localStorage.getItem yuri-theme",
+        "kind": "storage",
+        "label": "localStorage.getItem yuri-theme"
+      },
+      {
+        "id": "storage:localStorage.setItem yuri-theme",
+        "kind": "storage",
+        "label": "localStorage.setItem yuri-theme"
+      },
+      {
+        "id": "event:yuri-island.com/community.js#theme:click",
+        "kind": "event",
+        "label": "theme:click",
+        "line": 13,
+        "module": "yuri-island.com/community.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "document.getElementById"
+          ],
+          "end": 39,
+          "end_line": 1,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "id"
+          ],
+          "parent": null,
+          "start": 8,
+          "strings": []
+        },
+        "id": "fn:yuri-island.com/app.js#$@1",
+        "kind": "function",
+        "label": "$",
+        "line": 1,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "String().replace",
+            "String"
+          ],
+          "end": 156,
+          "end_line": 2,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "s"
+          ],
+          "parent": null,
+          "start": 51,
+          "strings": []
+        },
+        "id": "fn:yuri-island.com/app.js#esc@2",
+        "kind": "function",
+        "label": "esc",
+        "line": 2,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "el.classList.add",
+            "setTimeout"
+          ],
+          "end": 297,
+          "end_line": 3,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "message"
+          ],
+          "parent": null,
+          "start": 170,
+          "strings": [
+            "toast",
+            "show"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#toast@3",
+        "kind": "function",
+        "label": "toast",
+        "line": 3,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "event.target.closest",
+            "event.preventDefault"
+          ],
+          "end": 530,
+          "end_line": 5,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "event"
+          ],
+          "parent": null,
+          "start": 432,
+          "strings": [
+            ".pages img,.cover img,.detail-cover img"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#document.addEventListener(contextmenu)@5",
+        "kind": "function",
+        "label": "document.addEventListener(contextmenu)",
+        "line": 5,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "event.target.closest",
+            "event.preventDefault"
+          ],
+          "end": 669,
+          "end_line": 6,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "event"
+          ],
+          "parent": null,
+          "start": 571,
+          "strings": [
+            ".pages img,.cover img,.detail-cover img"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#document.addEventListener(dragstart)@6",
+        "kind": "function",
+        "label": "document.addEventListener(dragstart)",
+        "line": 6,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "fetch",
+            "response.text",
+            "JSON.parse",
+            "Error"
+          ],
+          "end": 1083,
+          "end_line": 7,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "path",
+            "options"
+          ],
+          "parent": null,
+          "start": 672,
+          "strings": [
+            "/api/",
+            "same-origin",
+            "No se recibió una respuesta válida. En Live Server comprueba que aparece el aviso de modo de prueba y recarga con Ctrl + Shift + R.",
+            "Error de conexión"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#api@7",
+        "kind": "function",
+        "label": "api",
+        "line": 7,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "localStorage.getItem",
+            "$"
+          ],
+          "end": 2024,
+          "end_line": 12,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 1852,
+          "strings": [
+            "yuri-theme",
+            "light",
+            "dark",
+            "theme",
+            "☀",
+            "☾"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#theme@12",
+        "kind": "function",
+        "label": "theme",
+        "line": 12,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "localStorage.setItem",
+            "theme"
+          ],
+          "end": 2154,
+          "end_line": 12,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 2043,
+          "strings": [
+            "yuri-theme",
+            "dark",
+            "light"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#$(theme).onclick@12",
+        "kind": "function",
+        "label": "$(theme).onclick",
+        "line": 12,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "clearTimeout",
+            "matchMedia",
+            "change",
+            "curtain.classList.add",
+            "setTimeout"
+          ],
+          "end": 3598,
+          "end_line": 14,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "which"
+          ],
+          "parent": null,
+          "start": 2495,
+          "strings": [
+            "route-curtain",
+            "(prefers-reduced-motion: reduce)",
+            "curtain-in"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#show@14",
+        "kind": "function",
+        "label": "show",
+        "line": 14,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "document.querySelector",
+            "scrollTo",
+            "history.replaceState",
+            "encodeURIComponent"
+          ],
+          "end": 2980,
+          "end_line": 14,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "show",
+          "start": 2529,
+          "strings": [
+            "catalog",
+            "detail",
+            "reader",
+            ".site-header",
+            "community",
+            "staff",
+            "acerca",
+            "contacto",
+            "site-footer",
+            "#obra=",
+            "#leer="
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#change@14",
+        "kind": "function",
+        "label": "change",
+        "line": 14,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "JSON.parse",
+            "localStorage.getItem"
+          ],
+          "end": 3706,
+          "end_line": 15,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 3599,
+          "strings": [
+            "yuri-favorites",
+            "[]"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#favoriteIds@15",
+        "kind": "function",
+        "label": "favoriteIds",
+        "line": 15,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "JSON.parse",
+            "localStorage.getItem"
+          ],
+          "end": 3810,
+          "end_line": 16,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 3707,
+          "strings": [
+            "yuri-progress",
+            "{}"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#progress@16",
+        "kind": "function",
+        "label": "progress",
+        "line": 16,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "favoriteIds",
+            "localStorage.setItem",
+            "JSON.stringify",
+            "ids.includes",
+            "ids.filter",
+            "$",
+            "renderDetail",
+            "renderCatalog"
+          ],
+          "end": 4038,
+          "end_line": 17,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "id"
+          ],
+          "parent": null,
+          "start": 3811,
+          "strings": [
+            "yuri-favorites",
+            "detail"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#toggleFavorite@17",
+        "kind": "function",
+        "label": "toggleFavorite",
+        "line": 17,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "api",
+            "renderCatalog"
+          ],
+          "end": 4210,
+          "end_line": 18,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 4039,
+          "strings": [
+            "library"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#refresh@18",
+        "kind": "function",
+        "label": "refresh",
+        "line": 18,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$(search).value.trim().toLocaleLowerCase",
+            "$(search).value.trim",
+            "$",
+            "favoriteIds",
+            "works.filter",
+            "list.sort",
+            "chapters.filter",
+            "document.createElement",
+            "encodeURIComponent",
+            "esc",
+            "favs.includes",
+            "w.genres.slice().join",
+            "w.genres.slice",
+            "Number().toLocaleString",
+            "Number",
+            "card.querySelector",
+            "$(grid).append"
+          ],
+          "end": 6336,
+          "end_line": 19,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 4211,
+          "strings": [
+            "search",
+            "status",
+            "sort",
+            "section-title",
+            "Todos",
+            "Descubre tu próxima historia yuri a leer",
+            "Favoritos",
+            "Tus historias favoritas",
+            "Mangas",
+            "Manhuas",
+            "Manhwas",
+            "Oel",
+            "Ricolinos",
+            "category-label",
+            "Todas las historias",
+            "count",
+            "(",
+            ")",
+            "empty",
+            "grid",
+            "article",
+            "card",
+            "/api/media/",
+            "<span class=\"cover-fallback\">✿</span>",
+            "Vista de ejemplo",
+            "♥",
+            "♡",
+            " · ",
+            "Sin géneros",
+            "capítulo",
+            "capítulos",
+            "es",
+            ".cover-hit",
+            ".card-title",
+            ".heart"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#renderCatalog@19",
+        "kind": "function",
+        "label": "renderCatalog",
+        "line": 19,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "renderDetail"
+          ],
+          "end": 6249,
+          "end_line": 19,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "renderCatalog",
+          "start": 6227,
+          "strings": []
+        },
+        "id": "fn:yuri-island.com/app.js#card.querySelector(.card-title).onclick@19",
+        "kind": "function",
+        "label": "card.querySelector(.card-title).onclick",
+        "line": 19,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "toggleFavorite"
+          ],
+          "end": 6311,
+          "end_line": 19,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "renderCatalog",
+          "start": 6287,
+          "strings": []
+        },
+        "id": "fn:yuri-island.com/app.js#card.querySelector(.heart).onclick@19",
+        "kind": "function",
+        "label": "card.querySelector(.heart).onclick",
+        "line": 19,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "works.find",
+            "show",
+            "chapters.filter().sort",
+            "chapters.filter",
+            "favoriteIds().includes",
+            "favoriteIds",
+            "progress",
+            "encodeURIComponent",
+            "$",
+            "esc",
+            "Number().toLocaleString",
+            "Number",
+            "chapters.some",
+            "list.map().join",
+            "list.map",
+            "$(detail-body).querySelectorAll([data-chapter]).forEach",
+            "$(detail-body).querySelectorAll",
+            "recordVisit"
+          ],
+          "end": 8366,
+          "end_line": 20,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "id"
+          ],
+          "parent": null,
+          "start": 6337,
+          "strings": [
+            "catalog",
+            "/api/media/",
+            "detail-body",
+            "<span class=\"cover-fallback\">✿</span>",
+            "Sin sinopsis todavía.",
+            "Por ",
+            " · ",
+            "es",
+            "disabled",
+            "Continuar leyendo",
+            "Empezar a leer",
+            "♥ En favoritos",
+            "♡ Guardar en favoritos",
+            "<p class=\"muted\">Esta obra aún no tiene capítulos.</p>",
+            "toggle-fav",
+            "start-reading",
+            "[data-chapter]",
+            "detail"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#renderDetail@20",
+        "kind": "function",
+        "label": "renderDetail",
+        "line": 20,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "toggleFavorite"
+          ],
+          "end": 8122,
+          "end_line": 20,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "renderDetail",
+          "start": 8100,
+          "strings": []
+        },
+        "id": "fn:yuri-island.com/app.js#$(toggle-fav).onclick@20",
+        "kind": "function",
+        "label": "$(toggle-fav).onclick",
+        "line": 20,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "read",
+            "chapters.some"
+          ],
+          "end": 8229,
+          "end_line": 20,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "renderDetail",
+          "start": 8150,
+          "strings": []
+        },
+        "id": "fn:yuri-island.com/app.js#$(start-reading).onclick@20",
+        "kind": "function",
+        "label": "$(start-reading).onclick",
+        "line": 20,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "read"
+          ],
+          "end": 8333,
+          "end_line": 20,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "$(detail-body).querySelectorAll([data-chapter]).forEach callback@20",
+          "start": 8303,
+          "strings": []
+        },
+        "id": "fn:yuri-island.com/app.js#b.onclick@20",
+        "kind": "function",
+        "label": "b.onclick",
+        "line": 20,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "works.find",
+            "chapters.filter().sort",
+            "chapters.filter",
+            "list.find",
+            "list.indexOf",
+            "list.map().join",
+            "list.map",
+            "document.createElement",
+            "encodeURIComponent",
+            "$(pages).append",
+            "progress",
+            "localStorage.setItem",
+            "JSON.stringify",
+            "show",
+            "$(pages).classList.remove",
+            "$(pages).classList.add",
+            "setTimeout",
+            "renderComments",
+            "updateScroll"
+          ],
+          "end": 10709,
+          "end_line": 21,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "workId",
+            "chapterId"
+          ],
+          "parent": null,
+          "start": 8367,
+          "strings": [
+            "reader",
+            "reader-work",
+            "reader-chapter",
+            "chapter-picker",
+            "pages",
+            "img",
+            "/api/media/",
+            ", página ",
+            "eager",
+            "lazy",
+            "<p class=\"reader-empty\">Este capítulo todavía no tiene páginas.</p>",
+            "page-count",
+            " páginas",
+            "previous",
+            "next",
+            "yuri-progress",
+            "chapter-switch"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#read@21",
+        "kind": "function",
+        "label": "read",
+        "line": 21,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "document.createElement",
+            "img.replaceWith"
+          ],
+          "end": 9987,
+          "end_line": 21,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "read",
+          "start": 9775,
+          "strings": [
+            "a",
+            "reader-download",
+            "?download=1",
+            "Descargar archivo ",
+            " (no se puede mostrar como imagen)"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#img.onerror@21",
+        "kind": "function",
+        "label": "img.onerror",
+        "line": 21,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "read"
+          ],
+          "end": 10308,
+          "end_line": 21,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "read",
+          "start": 10275,
+          "strings": []
+        },
+        "id": "fn:yuri-island.com/app.js#$(previous).onclick@21",
+        "kind": "function",
+        "label": "$(previous).onclick",
+        "line": 21,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "read"
+          ],
+          "end": 10360,
+          "end_line": 21,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "read",
+          "start": 10327,
+          "strings": []
+        },
+        "id": "fn:yuri-island.com/app.js#$(next).onclick@21",
+        "kind": "function",
+        "label": "$(next).onclick",
+        "line": 21,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "api",
+            "encodeURIComponent",
+            "data.comments.map().join",
+            "data.comments.map",
+            "$(comment-list).querySelectorAll([data-delete]).forEach",
+            "$(comment-list).querySelectorAll"
+          ],
+          "end": 11937,
+          "end_line": 22,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "chapterId"
+          ],
+          "parent": null,
+          "start": 10710,
+          "strings": [
+            "comment-form",
+            "comment-signin",
+            "comment-list",
+            "<p>Los comentarios estarán disponibles en los capítulos publicados.</p>",
+            "comment-count",
+            "comments/",
+            " comentarios",
+            "<p>Aún no hay comentarios. ¡Sé la primera persona en comentar!</p>",
+            "[data-delete]"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#renderComments@22",
+        "kind": "function",
+        "label": "renderComments",
+        "line": 22,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "confirm",
+            "api",
+            "renderComments",
+            "toast"
+          ],
+          "end": 11885,
+          "end_line": 22,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "$(comment-list).querySelectorAll([data-delete]).forEach callback@22",
+          "start": 11715,
+          "strings": [
+            "¿Eliminar comentario?",
+            "comments/",
+            "DELETE"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#b.onclick@22",
+        "kind": "function",
+        "label": "b.onclick",
+        "line": 22,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "e.preventDefault",
+            "$(comment-body).value.trim",
+            "$",
+            "api",
+            "JSON.stringify",
+            "renderComments",
+            "toast"
+          ],
+          "end": 12312,
+          "end_line": 23,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 11965,
+          "strings": [
+            "comment-body",
+            "comments",
+            "POST",
+            "Content-Type",
+            "application/json",
+            "Comentario publicado"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#$(comment-form).onsubmit@23",
+        "kind": "function",
+        "label": "$(comment-form).onsubmit",
+        "line": 23,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "Math.min"
+          ],
+          "end": 12471,
+          "end_line": 24,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 12314,
+          "strings": [
+            "progress-fill",
+            "%"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#updateScroll@24",
+        "kind": "function",
+        "label": "updateScroll",
+        "line": 24,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$"
+          ],
+          "end": 12745,
+          "end_line": 25,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 12534,
+          "strings": [
+            "account-button",
+            " · Salir",
+            "Entrar / Crear cuenta",
+            "comment-form",
+            "comment-signin"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#updateAccount@25",
+        "kind": "function",
+        "label": "updateAccount",
+        "line": 25,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "updateAuth",
+            "$(auth-dialog).showModal",
+            "$"
+          ],
+          "end": 12825,
+          "end_line": 26,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 12746,
+          "strings": [
+            "login",
+            "auth-dialog"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#openAuth@26",
+        "kind": "function",
+        "label": "openAuth",
+        "line": 26,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$"
+          ],
+          "end": 13274,
+          "end_line": 27,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 12826,
+          "strings": [
+            "register",
+            "auth-heading",
+            "Crea tu cuenta",
+            "Entra a tu cuenta",
+            "name-label",
+            "auth-name",
+            "auth-submit",
+            "Crear cuenta",
+            "Entrar",
+            "auth-switch",
+            "Ya tengo una cuenta",
+            "Crear una cuenta",
+            "auth-password",
+            "new-password",
+            "current-password",
+            "auth-error"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#updateAuth@27",
+        "kind": "function",
+        "label": "updateAuth",
+        "line": 27,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "api",
+            "updateAccount",
+            "renderComments",
+            "toast",
+            "openAuth"
+          ],
+          "end": 13522,
+          "end_line": 28,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 13303,
+          "strings": [
+            "auth/logout",
+            "POST",
+            "Sesión cerrada"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#$(account-button).onclick@28",
+        "kind": "function",
+        "label": "$(account-button).onclick",
+        "line": 28,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$(auth-dialog).close",
+            "$"
+          ],
+          "end": 13575,
+          "end_line": 28,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 13547,
+          "strings": [
+            "auth-dialog"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#$(auth-close).onclick@28",
+        "kind": "function",
+        "label": "$(auth-close).onclick",
+        "line": 28,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "updateAuth"
+          ],
+          "end": 13666,
+          "end_line": 28,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 13601,
+          "strings": [
+            "login",
+            "register"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#$(auth-switch).onclick@28",
+        "kind": "function",
+        "label": "$(auth-switch).onclick",
+        "line": 28,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "e.preventDefault",
+            "api",
+            "JSON.stringify",
+            "$",
+            "updateAccount",
+            "$(auth-dialog).close",
+            "renderComments",
+            "toast"
+          ],
+          "end": 14168,
+          "end_line": 28,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 13691,
+          "strings": [
+            "auth/",
+            "register",
+            "login",
+            "POST",
+            "Content-Type",
+            "application/json",
+            "auth-name",
+            "auth-email",
+            "auth-password",
+            "auth-dialog",
+            "Bienvenida a Yuri Island",
+            "auth-error"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#$(auth-form).onsubmit@28",
+        "kind": "function",
+        "label": "$(auth-form).onsubmit",
+        "line": 28,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "document.querySelectorAll([data-type]).forEach",
+            "document.querySelectorAll",
+            "renderCatalog",
+            "show"
+          ],
+          "end": 14413,
+          "end_line": 29,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "document.querySelectorAll([data-type]).forEach callback@29",
+          "start": 14268,
+          "strings": [
+            "[data-type]",
+            "catalog"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#b.onclick@29",
+        "kind": "function",
+        "label": "b.onclick",
+        "line": 29,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "renderCatalog"
+          ],
+          "end": 14637,
+          "end_line": 29,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 14551,
+          "strings": [
+            "search",
+            "status",
+            "Todos"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#$(clear-filters).onclick@29",
+        "kind": "function",
+        "label": "$(clear-filters).onclick",
+        "line": 29,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "renderCatalog",
+            "show"
+          ],
+          "end": 14701,
+          "end_line": 29,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 14664,
+          "strings": [
+            "catalog"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#$(back-catalog).onclick@29",
+        "kind": "function",
+        "label": "$(back-catalog).onclick",
+        "line": 29,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "renderDetail"
+          ],
+          "end": 14755,
+          "end_line": 29,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 14727,
+          "strings": []
+        },
+        "id": "fn:yuri-island.com/app.js#$(reader-exit).onclick@29",
+        "kind": "function",
+        "label": "$(reader-exit).onclick",
+        "line": 29,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "read"
+          ],
+          "end": 14819,
+          "end_line": 29,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 14785,
+          "strings": []
+        },
+        "id": "fn:yuri-island.com/app.js#$(chapter-picker).onchange@29",
+        "kind": "function",
+        "label": "$(chapter-picker).onchange",
+        "line": 29,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "document.body.classList.toggle"
+          ],
+          "end": 14895,
+          "end_line": 29,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 14845,
+          "strings": [
+            "reader-light"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#$(reader-mode).onclick@29",
+        "kind": "function",
+        "label": "$(reader-mode).onclick",
+        "line": 29,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "e.target.matches",
+            "$(next).click",
+            "$(previous).click",
+            "$(reader-exit).click"
+          ],
+          "end": 15186,
+          "end_line": 29,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 14932,
+          "strings": [
+            "reader",
+            "textarea,input,select",
+            "ArrowRight",
+            "next",
+            "ArrowLeft",
+            "previous",
+            "Escape",
+            "reader-exit"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#document.addEventListener(keydown)@29",
+        "kind": "function",
+        "label": "document.addEventListener(keydown)",
+        "line": 29,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "localStorage.getItem",
+            "crypto.randomUUID",
+            "localStorage.setItem"
+          ],
+          "end": 15939,
+          "end_line": 33,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 15797,
+          "strings": [
+            "yi-visitor"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#visitorId@33",
+        "kind": "function",
+        "label": "visitorId",
+        "line": 33,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "api",
+            "JSON.stringify",
+            "visitorId",
+            "$",
+            "Number().toLocaleString",
+            "Number",
+            "works.find",
+            "document.querySelector",
+            "CSS.escape"
+          ],
+          "end": 16421,
+          "end_line": 34,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "target"
+          ],
+          "parent": null,
+          "start": 15940,
+          "strings": [
+            "visits",
+            "POST",
+            "Content-Type",
+            "application/json",
+            "site",
+            "site-visits",
+            "es",
+            "[data-work-views=\"",
+            "\"]",
+            " visitas"
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#recordVisit@34",
+        "kind": "function",
+        "label": "recordVisit",
+        "line": 34,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "api",
+            "$",
+            "d.settings.members.trim",
+            "d.settings.members.split(\n).filter",
+            "d.settings.members.split",
+            "members.map().join",
+            "members.map",
+            "Number().toLocaleString",
+            "Number",
+            "recordVisit"
+          ],
+          "end": 17290,
+          "end_line": 35,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 16422,
+          "strings": [
+            "site",
+            "staff-objective",
+            "about-copy",
+            "\n",
+            "staff-members",
+            "<p>El equipo está preparando su presentación.</p>",
+            "site-visits",
+            "es",
+            "contact-submit",
+            "contact-status",
+            "El correo de contacto estará disponible cuando el equipo lo configure.",
+            "No se pudo cargar el contacto. Recarga la página."
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#loadCommunity@35",
+        "kind": "function",
+        "label": "loadCommunity",
+        "line": 35,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "e.preventDefault",
+            "$",
+            "encodeURIComponent"
+          ],
+          "end": 17612,
+          "end_line": 36,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 17318,
+          "strings": [
+            "Nombre: ",
+            "contact-name",
+            "\nCorreo: ",
+            "contact-from",
+            "\n\n",
+            "contact-message",
+            "mailto:",
+            "?subject=",
+            "contact-subject",
+            "&body="
+          ]
+        },
+        "id": "fn:yuri-island.com/app.js#$(contact-form).onsubmit@36",
+        "kind": "function",
+        "label": "$(contact-form).onsubmit",
+        "line": 36,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "attrs": {
+          "api": "fetch",
+          "literal": false
+        },
+        "id": "endpoint:/api/{path}",
+        "kind": "endpoint",
+        "label": "/api/{path}"
+      },
+      {
+        "id": "storage:localStorage.getItem yuri-favorites",
+        "kind": "storage",
+        "label": "localStorage.getItem yuri-favorites"
+      },
+      {
+        "id": "storage:localStorage.getItem yuri-progress",
+        "kind": "storage",
+        "label": "localStorage.getItem yuri-progress"
+      },
+      {
+        "id": "storage:localStorage.setItem yuri-favorites",
+        "kind": "storage",
+        "label": "localStorage.setItem yuri-favorites"
+      },
+      {
+        "id": "storage:localStorage.setItem yuri-progress",
+        "kind": "storage",
+        "label": "localStorage.setItem yuri-progress"
+      },
+      {
+        "id": "storage:localStorage.getItem yi-visitor",
+        "kind": "storage",
+        "label": "localStorage.getItem yi-visitor"
+      },
+      {
+        "id": "storage:localStorage.setItem yi-visitor",
+        "kind": "storage",
+        "label": "localStorage.setItem yi-visitor"
+      },
+      {
+        "id": "effect:crypto.randomUUID",
+        "kind": "effect",
+        "label": "crypto.randomUUID"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#document:contextmenu",
+        "kind": "event",
+        "label": "document:contextmenu",
+        "line": 5,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#document:dragstart",
+        "kind": "event",
+        "label": "document:dragstart",
+        "line": 6,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#$(theme):click",
+        "kind": "event",
+        "label": "$(theme):click",
+        "line": 12,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#card.querySelector(.cover-hit):click",
+        "kind": "event",
+        "label": "card.querySelector(.cover-hit):click",
+        "line": 19,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#card.querySelector(.card-title):click",
+        "kind": "event",
+        "label": "card.querySelector(.card-title):click",
+        "line": 19,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#card.querySelector(.heart):click",
+        "kind": "event",
+        "label": "card.querySelector(.heart):click",
+        "line": 19,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#$(toggle-fav):click",
+        "kind": "event",
+        "label": "$(toggle-fav):click",
+        "line": 20,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#$(start-reading):click",
+        "kind": "event",
+        "label": "$(start-reading):click",
+        "line": 20,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#b:click",
+        "kind": "event",
+        "label": "b:click",
+        "line": 20,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#img:error",
+        "kind": "event",
+        "label": "img:error",
+        "line": 21,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#$(previous):click",
+        "kind": "event",
+        "label": "$(previous):click",
+        "line": 21,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#$(next):click",
+        "kind": "event",
+        "label": "$(next):click",
+        "line": 21,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#$(comment-form):submit",
+        "kind": "event",
+        "label": "$(comment-form):submit",
+        "line": 23,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#window:scroll",
+        "kind": "event",
+        "label": "window:scroll",
+        "line": 24,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#$(account-button):click",
+        "kind": "event",
+        "label": "$(account-button):click",
+        "line": 28,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#$(auth-close):click",
+        "kind": "event",
+        "label": "$(auth-close):click",
+        "line": 28,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#$(auth-switch):click",
+        "kind": "event",
+        "label": "$(auth-switch):click",
+        "line": 28,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#$(auth-form):submit",
+        "kind": "event",
+        "label": "$(auth-form):submit",
+        "line": 28,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#$(comment-login):click",
+        "kind": "event",
+        "label": "$(comment-login):click",
+        "line": 28,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#$(clear-filters):click",
+        "kind": "event",
+        "label": "$(clear-filters):click",
+        "line": 29,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#$(back-catalog):click",
+        "kind": "event",
+        "label": "$(back-catalog):click",
+        "line": 29,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#$(reader-exit):click",
+        "kind": "event",
+        "label": "$(reader-exit):click",
+        "line": 29,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#$(chapter-picker):change",
+        "kind": "event",
+        "label": "$(chapter-picker):change",
+        "line": 29,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#$(reader-mode):click",
+        "kind": "event",
+        "label": "$(reader-mode):click",
+        "line": 29,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#document:keydown",
+        "kind": "event",
+        "label": "document:keydown",
+        "line": 29,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "id": "event:yuri-island.com/app.js#$(contact-form):submit",
+        "kind": "event",
+        "label": "$(contact-form):submit",
+        "line": 36,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      }
+    ],
+    "origin": "https://yuri-island.com/",
+    "package": null,
+    "routes": [],
+    "scripts_seen": 6,
+    "source_maps": [],
+    "stats": {
+      "api_operations": 0,
+      "bundle_modules": 0,
+      "edges": 208,
+      "endpoints": 1,
+      "files": 6,
+      "functions": 55,
+      "ipc_channels": 0,
+      "listed": 6,
+      "modules": 5,
+      "nodes": 104,
+      "paired_channels": 0
+    },
+    "storage": [
+      {
+        "api": "localStorage.getItem",
+        "arg": "yuri-live-session",
+        "function": "fetch",
+        "line": 15,
+        "module": "yuri-island.com/live-demo.js",
+        "role": "unknown"
+      },
+      {
+        "api": "localStorage.removeItem",
+        "arg": "yuri-live-session",
+        "function": "fetch",
+        "line": 18,
+        "module": "yuri-island.com/live-demo.js",
+        "role": "unknown"
+      },
+      {
+        "api": "localStorage.setItem",
+        "arg": "yuri-live-session",
+        "function": "fetch",
+        "line": 21,
+        "module": "yuri-island.com/live-demo.js",
+        "role": "unknown"
+      },
+      {
+        "api": "localStorage.getItem",
+        "arg": "yuri-theme",
+        "function": "apply",
+        "line": 13,
+        "module": "yuri-island.com/community.js",
+        "role": "unknown"
+      },
+      {
+        "api": "localStorage.setItem",
+        "arg": "yuri-theme",
+        "function": "theme.onclick",
+        "line": 13,
+        "module": "yuri-island.com/community.js",
+        "role": "unknown"
+      },
+      {
+        "api": "localStorage.getItem",
+        "arg": "yuri-theme",
+        "function": "theme",
+        "line": 12,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "api": "localStorage.setItem",
+        "arg": "yuri-theme",
+        "function": "$(theme).onclick",
+        "line": 12,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "api": "localStorage.getItem",
+        "arg": "yuri-favorites",
+        "function": "favoriteIds",
+        "line": 15,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "api": "localStorage.getItem",
+        "arg": "yuri-progress",
+        "function": "progress",
+        "line": 16,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "api": "localStorage.setItem",
+        "arg": "yuri-favorites",
+        "function": "toggleFavorite",
+        "line": 17,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "api": "localStorage.setItem",
+        "arg": "yuri-progress",
+        "function": "read",
+        "line": 21,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "api": "localStorage.getItem",
+        "arg": "yi-visitor",
+        "function": "visitorId",
+        "line": 33,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      },
+      {
+        "api": "localStorage.setItem",
+        "arg": "yi-visitor",
+        "function": "visitorId",
+        "line": 33,
+        "module": "yuri-island.com/app.js",
+        "role": "unknown"
+      }
+    ],
+    "vendors": [],
+    "windows": []
+  },
+  "summary": "Analysed 6 script(s) from https://yuri-island.com/: 5 module(s), 1 endpoint(s), 0 route(s).",
+  "confidence": "derived",
+  "authority": "earlier-record",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "live_subset",
+      "message": "Only the scripts this live page had loaded during the window were analysed; lazily loaded chunks may be missing."
+    },
+    {
+      "code": "static_only",
+      "message": "Static reading only: code built at run time (eval, computed imports) is invisible."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 5,
+    "total": 5
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://yuri-island.com/"
+    }
+  ],
+  "links": []
+}

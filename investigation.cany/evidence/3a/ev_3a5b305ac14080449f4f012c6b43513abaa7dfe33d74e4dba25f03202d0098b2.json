@@ -1,0 +1,54 @@
+{
+  "id": "ev_3a5b305ac14080449f4f012c6b43513abaa7dfe33d74e4dba25f03202d0098b2",
+  "subject": {
+    "kind": "text",
+    "sha256": "d4247a8f4240d8f5af6e591731059408dc62d840b5a14c668a8adc0fa44106ad",
+    "name": "styles.css"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 60,
+    "offset": 200,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\styles.css"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 23230,
+    "lines": 60,
+    "more": true,
+    "offset": 200,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\styles.css",
+    "replaced_sequences": 0,
+    "text": "  h1 { font-size: 32px; }\n  .brand { font-size: 20px; }\n  .brand-mark { width: 36px; height: 36px; font-size: 27px; }\n  .nav { justify-content: center; }\n  .nav-link { padding-right: 8px; padding-left: 8px; font-size: 14px; }\n  .account-full { display: none; }\n  .account-short { display: inline; }\n  .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }\n  body[data-page=\"mangas\"] .grid, body[data-page=\"manhwas\"] .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 511px; }\n  .library { padding-bottom: 90px; }\n}\n@media (min-width: 761px) and (max-width: 1050px) {\n  .header-inner { min-height: 373px; align-items: flex-start; padding-top: 15px; }\n  .nav { width: 166px; height: 342px; flex: 0 0 166px; align-content: flex-start; justify-content: flex-start; }\n  body[data-page=\"mangas\"] .library, body[data-page=\"manhuas\"] .library, body[data-page=\"manhwas\"] .library { padding-bottom: 0; }\n  body[data-page=\"mangas\"] .card-info, body[data-page=\"manhwas\"] .card-info { padding: 2px 8px 4px; }\n  body[data-page=\"mangas\"] .card-top, body[data-page=\"manhwas\"] .card-top { min-height: 24px; line-height: 1.1; }\n  body[data-page=\"mangas\"] .heart, body[data-page=\"manhwas\"] .heart { width: 24px; height: 24px; }\n  body[data-page=\"mangas\"] .card-info p, body[data-page=\"mangas\"] .card-info small, body[data-page=\"manhwas\"] .card-info p, body[data-page=\"manhwas\"] .card-info small { display: none; }\n  body[data-page=\"mangas\"] .card-title, body[data-page=\"manhwas\"] .card-title { margin: 2px 0; font-size: 14px; line-height: 1.15; }\n  body[data-page=\"mangas\"] .card-info { min-height: 95px; }\n  body[data-page=\"manhwas\"] .card-info { min-height: 52px; }\n  body[data-page=\"mangas\"] .site-footer, body[data-page=\"manhuas\"] .site-footer, body[data-page=\"manhwas\"] .site-footer { padding: 35px 20px; }\n  body[data-page=\"mangas\"] .footer-social, body[data-page=\"manhuas\"] .footer-social, body[data-page=\"manhwas\"] .footer-social { margin-top: 4px; }\n}\n@media (max-width: 760px) {\n  body { font-size: 16px; }\n  .community-heading h2 { font-size: 32px; }\n  .header-inner { min-height: 0; flex-wrap: wrap; justify-content: center; padding: 12px 18px 10px; gap: 8px 14px; }\n  .brand { width: 100%; justify-content: center; }\n  .nav { flex: 1 1 100%; justify-content: center; }\n  .header-actions { position: absolute; top: 13px; right: 16px; }\n  .intro { min-height: 288px; margin-top: 28px; }\n  h1 { font-size: 32px; }\n  .toolbar { align-items: stretch; }\n  .toolbar .search-field { flex-basis: 100%; }\n  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n  body[data-page=\"inicio\"] .grid, body[data-page=\"manhuas\"] .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }\n  .community-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n  .community-card { padding: 22px; }\n  .notes { align-items: flex-start; }\n}\n@media (max-width: 700px) {\n  .toolbar { flex-direction: column; }\n  .toolbar .search-field, .toolbar .select-wrap { flex: 1 1 auto; }\n  .select-wrap { min-height: 42px; }\n  .community-grid { display: flex; flex-direction: column; }\n  .community-card { width: 100%; }\n  .community-card p { min-height: 0; }\n  .info-panels { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; padding: 18px 14px 28px; }\n  .info-panel { padding: 14px; }\n  .community-bottom { align-items: flex-start; flex-direction: column; }\n  .community-actions { align-items: stretch; flex-direction: column; }\n  .notes { flex-direction: column; gap: 18px; }\n}\n@media (min-width: 761px) {\n  body[data-page=\"mangas\"] .cover { height: 329px; aspect-ratio: auto; }\n  body[data-page=\"manhwas\"] .cover { height: 330px; aspect-ratio: auto; }\n}\n@media (max-width: 600px) {\n",
+    "total_lines": 304
+  },
+  "summary": "styles.css: lines 201–260 of 304 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 60,
+    "total": 304,
+    "next_offset": 260
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\app\\styles.css"
+    }
+  ],
+  "links": []
+}

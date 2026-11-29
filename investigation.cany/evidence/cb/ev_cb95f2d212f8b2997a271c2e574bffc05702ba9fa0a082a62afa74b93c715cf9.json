@@ -1,0 +1,54 @@
+{
+  "id": "ev_cb95f2d212f8b2997a271c2e574bffc05702ba9fa0a082a62afa74b93c715cf9",
+  "subject": {
+    "kind": "text",
+    "sha256": "ee9e769323454568e912ad54ae5339e7bd602a076a78c43ae8c13aaffc68f5f6",
+    "name": "1795991293789-copilot-tool-output-34c208f7071e4befba63d31d25b5fa37.txt"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 40,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\AppData\\Local\\Temp\\1795991293789-copilot-tool-output-34c208f7071e4befba63d31d25b5fa37.txt"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 478003,
+    "lines": 40,
+    "more": true,
+    "offset": 0,
+    "path": "C:\\Users\\Quint\\AppData\\Local\\Temp\\1795991293789-copilot-tool-output-34c208f7071e4befba63d31d25b5fa37.txt",
+    "replaced_sequences": 0,
+    "text": "{\n  \"result\": {\n    \"not_loaded\": 0,\n    \"records\": [\n      {\n        \"carries_target_content\": false,\n        \"confidence\": \"observed\",\n        \"coverage\": {\n          \"examined\": 3,\n          \"status\": \"complete\",\n          \"total\": 3\n        },\n        \"evidence_id\": \"ev_9b727a8d7fbd1b4007467bfd69e241ec7f9e4beb4144cf30f736300991789cf1\",\n        \"limitations\": [\n          {\n            \"code\": \"one_state\",\n            \"message\": \"One state of the page: menus, dialogs and content behind interactions are not opened.\"\n          },\n          {\n            \"code\": \"cross_origin_css\",\n            \"message\": \"CSS custom properties and breakpoints from cross-origin stylesheets can't be read.\"\n          }\n        ],\n        \"lists\": {\n          \"backgrounds\": 7,\n          \"files\": 2,\n          \"font_faces\": 20,\n          \"font_sizes\": 12,\n          \"font_weights\": 3,\n          \"fonts\": 2,\n          \"max_widths\": 4,\n          \"radii\": 5,\n          \"screenshots\": 3,\n          \"shadows\": 0,\n          \"spacing\": 19,\n          \"text_colors\": 6\n        },\n        \"operation\": \"web_site_capture\",\n        \"subject\": {\n          \"kind\": \"website\",\n",
+    "total_lines": 13990
+  },
+  "summary": "1795991293789-copilot-tool-output-34c208f7071e4befba63d31d25b5fa37.txt: lines 1–40 of 13990 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 40,
+    "total": 13990,
+    "next_offset": 40
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\AppData\\Local\\Temp\\1795991293789-copilot-tool-output-34c208f7071e4befba63d31d25b5fa37.txt"
+    }
+  ],
+  "links": []
+}

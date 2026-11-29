@@ -1,0 +1,54 @@
+{
+  "id": "ev_738f3986f2bc40a8be2986e34fd91b8055d7a7ead22a35460edd0b7632c673a9",
+  "subject": {
+    "kind": "text",
+    "sha256": "50bb3e9a606c6ba139e6bf178abad0b4105740774936c7c4a3d3564cf495a7a1",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 120,
+    "offset": 1580,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\mangas-html\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 35451,
+    "lines": 120,
+    "more": true,
+    "offset": 1580,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\mangas-html\\capture.json",
+    "replaced_sequences": 0,
+    "text": "      \"text\": \"Manga\"\n    },\n    {\n      \"alt\": \"Portada ilustrada de Lemon Pie Night\",\n      \"box\": {\n        \"h\": 329,\n        \"w\": 224,\n        \"x\": 108,\n        \"y\": 743\n      },\n      \"color\": \"#000000\",\n      \"depth\": 8,\n      \"font\": \"16px 400\",\n      \"src\": \"http://127.0.0.1:63998/covers/cover-rose.svg\",\n      \"tag\": \"img\"\n    },\n    {\n      \"box\": {\n        \"h\": 30,\n        \"w\": 30,\n        \"x\": 290,\n        \"y\": 1084\n      },\n      \"class\": \"heart\",\n      \"color\": \"#ff85d0\",\n      \"depth\": 8,\n      \"font\": \"20px 400\",\n      \"tag\": \"button\",\n      \"text\": \"♡\"\n    },\n    {\n      \"box\": {\n        \"h\": 22,\n        \"w\": 200,\n        \"x\": 120,\n        \"y\": 1118\n      },\n      \"class\": \"card-title\",\n      \"color\": \"#ffffff\",\n      \"depth\": 7,\n      \"font\": \"16px 600\",\n      \"tag\": \"button\",\n      \"text\": \"Lemon Pie Night\"\n    },\n    {\n      \"box\": {\n        \"h\": 22,\n        \"w\": 200,\n        \"x\": 120,\n        \"y\": 1141\n      },\n      \"color\": \"#d7acbe\",\n      \"depth\": 7,\n      \"font\": \"12.48px 400\",\n      \"tag\": \"p\",\n      \"text\": \"Yuri · Drama\"\n    },\n    {\n      \"background\": \"#321b27\",\n      \"box\": {\n        \"h\": 489,\n        \"w\": 226,\n        \"x\": 353,\n        \"y\": 742\n      },\n      \"class\": \"card\",\n      \"color\": \"#fff0f5\",\n      \"depth\": 5,\n      \"display\": \"block\",\n      \"font\": \"16px 400\",\n      \"tag\": \"article\"\n    },\n    {\n      \"box\": {\n        \"h\": 329,\n        \"w\": 224,\n        \"x\": 354,\n        \"y\": 743\n      },\n      \"class\": \"cover-hit\",\n      \"color\": \"#000000\",\n      \"depth\": 6,\n      \"font\": \"16px 400\",\n      \"tag\": \"button\",\n      \"text\": \"Manga\"\n    },\n    {\n      \"alt\": \"Portada ilustrada de With That Forbidden Girl In A Forbidden Place\",\n      \"box\": {\n        \"h\": 329,\n        \"w\": 224,\n        \"x\": 354,\n        \"y\": 743\n      },\n      \"color\": \"#000000\",\n      \"depth\": 8,\n      \"font\": \"16px 400\",\n      \"src\": \"http://127.0.0.1:63998/covers/cover-blue.svg\",\n      \"tag\": \"img\"\n    },\n    {\n      \"box\": {\n        \"h\": 30,\n        \"w\": 30,\n        \"x\": 536,\n        \"y\": 1084\n      },\n      \"class\": \"heart\",\n      \"color\": \"#ff85d0\",\n      \"depth\": 8,\n      \"font\": \"20px 400\",\n      \"tag\": \"button\",\n      \"text\": \"♡\"\n    },\n    {\n      \"box\": {\n        \"h\": 43,\n        \"w\": 200,\n        \"x\": 366,\n        \"y\": 1118\n",
+    "total_lines": 1804
+  },
+  "summary": "capture.json: lines 1581–1700 of 1804 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 120,
+    "total": 1804,
+    "next_offset": 1700
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\checks\\round-0\\routes\\mangas-html\\capture.json"
+    }
+  ],
+  "links": []
+}

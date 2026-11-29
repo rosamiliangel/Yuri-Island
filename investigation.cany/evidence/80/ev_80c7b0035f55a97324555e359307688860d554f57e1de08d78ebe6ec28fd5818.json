@@ -1,0 +1,502 @@
+{
+  "id": "ev_80c7b0035f55a97324555e359307688860d554f57e1de08d78ebe6ec28fd5818",
+  "subject": {
+    "kind": "website",
+    "name": "https://yuri-island.com/manhwas"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": true,
+    "visitor_view": false,
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 3,
+      "headings": 10,
+      "images": 4,
+      "links": 16,
+      "outline": 38
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 6,
+          "value": "#321b27"
+        },
+        {
+          "count": 1,
+          "value": "#211019"
+        },
+        {
+          "count": 1,
+          "value": "#321b27f0"
+        },
+        {
+          "count": 1,
+          "value": "#482535"
+        },
+        {
+          "count": 1,
+          "value": "#322040cf"
+        }
+      ],
+      "css_variables": {
+        "--bg": "#211019",
+        "--line": "#603448",
+        "--muted": "#d7acbe",
+        "--pink": "#f2a6c5",
+        "--purple": "#cc527f",
+        "--purple2": "#ee83a9",
+        "--shadow": "0 12px 38px rgba(0,0,0,.24)",
+        "--surface": "#321b27",
+        "--surface2": "#482535",
+        "--text": "#fff0f5"
+      },
+      "font_faces": [
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Playfair Display",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "700"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 15,
+          "value": "14.4px"
+        },
+        {
+          "count": 7,
+          "value": "16px"
+        },
+        {
+          "count": 2,
+          "value": "24px"
+        },
+        {
+          "count": 2,
+          "value": "12.16px"
+        },
+        {
+          "count": 2,
+          "value": "12px"
+        },
+        {
+          "count": 2,
+          "value": "12.48px"
+        },
+        {
+          "count": 1,
+          "value": "20.8px"
+        },
+        {
+          "count": 1,
+          "value": "48px"
+        },
+        {
+          "count": 1,
+          "value": "23.2px"
+        },
+        {
+          "count": 1,
+          "value": "21.6px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 24,
+          "value": "700"
+        },
+        {
+          "count": 9,
+          "value": "400"
+        },
+        {
+          "count": 1,
+          "value": "500"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 30,
+          "value": "\"DM Sans\", system-ui, sans-serif"
+        },
+        {
+          "count": 3,
+          "value": "\"Playfair Display\", Georgia, serif"
+        },
+        {
+          "count": 1,
+          "value": "\"DM Sans\", sans-serif"
+        }
+      ],
+      "max_widths": [
+        {
+          "count": 2,
+          "value": "1260px"
+        },
+        {
+          "count": 1,
+          "value": "760px"
+        }
+      ],
+      "radii": [
+        {
+          "count": 11,
+          "value": "9px"
+        },
+        {
+          "count": 4,
+          "value": "12px"
+        },
+        {
+          "count": 1,
+          "value": "50%"
+        },
+        {
+          "count": 1,
+          "value": "24px"
+        },
+        {
+          "count": 1,
+          "value": "20px"
+        },
+        {
+          "count": 1,
+          "value": "15px"
+        },
+        {
+          "count": 1,
+          "value": "30px"
+        }
+      ],
+      "shadows": [
+        {
+          "count": 1,
+          "value": "rgba(255, 38, 180, 0.23) 0px 0px 16px 0px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(244, 31, 185, 0.17) 0px 0px 32px 0px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(0, 0, 0, 0.24) 0px 12px 38px 0px"
+        }
+      ],
+      "spacing": [
+        {
+          "count": 28,
+          "value": "12px"
+        },
+        {
+          "count": 24,
+          "value": "9px"
+        },
+        {
+          "count": 8,
+          "value": "14px"
+        },
+        {
+          "count": 8,
+          "value": "10px"
+        },
+        {
+          "count": 7,
+          "value": "28px"
+        },
+        {
+          "count": 6,
+          "value": "1px"
+        },
+        {
+          "count": 6,
+          "value": "6px"
+        },
+        {
+          "count": 6,
+          "value": "3px"
+        },
+        {
+          "count": 4,
+          "value": "15px"
+        },
+        {
+          "count": 4,
+          "value": "24px"
+        },
+        {
+          "count": 4,
+          "value": "8px"
+        },
+        {
+          "count": 4,
+          "value": "20px"
+        },
+        {
+          "count": 3,
+          "value": "13px"
+        },
+        {
+          "count": 2,
+          "value": "5px"
+        },
+        {
+          "count": 2,
+          "value": "36px"
+        },
+        {
+          "count": 2,
+          "value": "26px"
+        },
+        {
+          "count": 2,
+          "value": "16px"
+        },
+        {
+          "count": 2,
+          "value": "4px"
+        },
+        {
+          "count": 2,
+          "value": "35px"
+        },
+        {
+          "count": 2,
+          "value": "22px"
+        },
+        {
+          "count": 1,
+          "value": "30px"
+        },
+        {
+          "count": 1,
+          "value": "90px"
+        },
+        {
+          "count": 1,
+          "value": "17px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 19,
+          "value": "#d7acbe"
+        },
+        {
+          "count": 8,
+          "value": "#ee83a9"
+        },
+        {
+          "count": 3,
+          "value": "#fff0f5"
+        },
+        {
+          "count": 2,
+          "value": "#ffffff"
+        },
+        {
+          "count": 1,
+          "value": "#ff85d0"
+        },
+        {
+          "count": 1,
+          "value": "#e4c9e3"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html",
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 1506,
+        "noise_tiles": 0,
+        "sha256": "8bcbd3185a47218eb94cb5bc66268840507b4248d3dab51faef2d1f1db945041",
+        "width": 1440
+      },
+      {
+        "css_width": 768,
+        "cut": false,
+        "file": "screenshot-768.png",
+        "height": 1554,
+        "noise_tiles": 0,
+        "sha256": "47229a205e400dcc94bd87648e00f4bdf7f688c7d6807c6defec5833638f743f",
+        "width": 768
+      },
+      {
+        "css_width": 390,
+        "cut": false,
+        "file": "screenshot-390.png",
+        "height": 1632,
+        "noise_tiles": 0,
+        "sha256": "330dc0c686e17a8f5cc96ca8fe12ee2510fd3764df06304711846028f85e44e1",
+        "width": 390
+      }
+    ],
+    "title": "Manhwas · Yuri Island",
+    "url": "https://yuri-island.com/manhwas"
+  },
+  "summary": "Captured https://yuri-island.com/manhwas: 3 screenshot(s), 38 outline items, 10 headings, 4 images, 16 links, 3 forms → C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "cross_origin_css",
+      "message": "CSS custom properties and breakpoints from cross-origin stylesheets can't be read."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://yuri-island.com/manhwas"
+    },
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html"
+    }
+  ],
+  "links": []
+}

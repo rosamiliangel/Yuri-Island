@@ -1,0 +1,54 @@
+{
+  "id": "ev_fc21d9d43f19e12b20ca532a079167238db3b39c50b4b72ae2071d89bf36c582",
+  "subject": {
+    "kind": "text",
+    "sha256": "b0dfed8138cfe03f2142cb181c0a4a4cdbf3efee8f3407b99d81a7e6a0e957fe",
+    "name": "capture.json"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 100,
+    "offset": 580,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html\\capture.json"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 35212,
+    "lines": 100,
+    "more": true,
+    "offset": 580,
+    "path": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html\\capture.json",
+    "replaced_sequences": 0,
+    "text": "          \"name\": \"\",\n          \"placeholder\": \"¿Qué te pareció este capítulo?\",\n          \"required\": false,\n          \"tag\": \"textarea\",\n          \"type\": \"textarea\"\n        },\n        {\n          \"label\": \"\",\n          \"name\": \"\",\n          \"placeholder\": \"\",\n          \"required\": false,\n          \"tag\": \"button\",\n          \"type\": \"submit\"\n        }\n      ],\n      \"method\": \"get\"\n    },\n    {\n      \"action\": \"\",\n      \"fields\": [\n        {\n          \"label\": \"Tu nombre\",\n          \"name\": \"\",\n          \"placeholder\": \"\",\n          \"required\": true,\n          \"tag\": \"input\",\n          \"type\": \"text\"\n        },\n        {\n          \"label\": \"Tu correo\",\n          \"name\": \"\",\n          \"placeholder\": \"\",\n          \"required\": true,\n          \"tag\": \"input\",\n          \"type\": \"email\"\n        },\n        {\n          \"label\": \"Asunto\",\n          \"name\": \"\",\n          \"placeholder\": \"\",\n          \"required\": true,\n          \"tag\": \"input\",\n          \"type\": \"text\"\n        },\n        {\n          \"label\": \"Mensaje\",\n          \"name\": \"\",\n          \"placeholder\": \"\",\n          \"required\": true,\n          \"tag\": \"textarea\",\n          \"type\": \"textarea\"\n        },\n        {\n          \"label\": \"\",\n          \"name\": \"\",\n          \"placeholder\": \"\",\n          \"required\": false,\n          \"tag\": \"button\",\n          \"type\": \"submit\"\n        }\n      ],\n      \"method\": \"get\"\n    },\n    {\n      \"action\": \"\",\n      \"fields\": [\n        {\n          \"label\": \"Nombre\",\n          \"name\": \"\",\n          \"placeholder\": \"\",\n          \"required\": false,\n          \"tag\": \"input\",\n          \"type\": \"text\"\n        },\n        {\n          \"label\": \"Correo electrónico\",\n          \"name\": \"\",\n          \"placeholder\": \"\",\n          \"required\": true,\n          \"tag\": \"input\",\n          \"type\": \"email\"\n        },\n        {\n          \"label\": \"Contraseña\",\n          \"name\": \"\",\n          \"placeholder\": \"\",\n          \"required\": true,\n          \"tag\": \"input\",\n          \"type\": \"password\"\n        },\n        {\n          \"label\": \"\",\n          \"name\": \"\",\n          \"placeholder\": \"\",\n          \"required\": false,\n          \"tag\": \"button\",\n          \"type\": \"submit\"\n        }\n      ],\n      \"method\": \"get\"\n",
+    "total_lines": 1766
+  },
+  "summary": "capture.json: lines 581–680 of 1766 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 100,
+    "total": 1766,
+    "next_offset": 680
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Quint\\OneDrive\\Documents\\ISO-Proyecto\\Pagina Web\\capture\\routes\\manhwas-html\\capture.json"
+    }
+  ],
+  "links": []
+}
